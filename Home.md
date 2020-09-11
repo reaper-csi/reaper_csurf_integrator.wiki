@@ -25,4 +25,4 @@ Be aware, CSI is in beta release, and as such, is still changing. We'll try to k
   * [poetnprophet's Getting Started Video](https://youtu.be/T5IC-fuI0E8)
   * [poetnprophet's Workflow Video](https://www.youtube.com/watch?v=CRU6hBRXnUQ)
   * [My configuration](https://github.com/malcolmgroves/reaper_csi)
-* [Recent Doc Changes](/malcolmgroves/reaper_csi/wiki/_history)
+* [Recent Doc Changes](/GeoffAWaddington/reaper_csurf_integrator/wiki/_history)
