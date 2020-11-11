@@ -6,6 +6,8 @@
 * [[Rewind|Transport Actions]]
 * [[FastForward|Transport Actions]]
 * [[Record|Transport Actions]]
+* [[CycleTimeline]]
+* [[CycleTimeDisplayModes]]
 
 ### Tracks
 * [[TrackPan]]
@@ -111,7 +113,7 @@
 * [[Toggle|Modifiers]]
 * [[Invert|Modifiers]]
 * [[Hold|Modifiers]]
-* [[TrackTouch|Modifiers]]
+
 
 
 
