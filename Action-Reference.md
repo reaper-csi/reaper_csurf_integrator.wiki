@@ -75,22 +75,16 @@
 * [[GoPage]]
 * [[GoZone]]
 
-### Paging  
-* [[GoPage|Paging Actions]]
-* [[NextPage|Paging Actions]]
-
-### Zones
-* [[GoZone|Zone Actions]]
-* [[NoAction]]
-
 ### VCA
-* [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
+* [[ToggleVCAMode|VCA's-and-VCA-Spill#togglevcamode]]
+
+### Automation
+* [[TrackAutoMode]]
+* [[GlobalAutoMode]]
+* [[CycleTrackAutoMode]]
 
 ### Other
-* [[SetScrollLink]] 
-* [[TimeDisplay]] 
-* [[EuConTimeDisplay]] 
-* [[GlobalAutoMode]]
+* [[NoAction]]
 * [[FixedTextDisplay]]
 * [[FixedRGBColourDisplay]]
 * [[ClearAllSolo]]
