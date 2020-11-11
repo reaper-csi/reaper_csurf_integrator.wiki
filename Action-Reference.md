@@ -1,12 +1,13 @@
 ## CSI Actions
 
-### Transport
+### Transport and Timeline
 * [[Play|Transport Actions]]
 * [[Stop|Transport Actions]]
 * [[Rewind|Transport Actions]]
 * [[FastForward|Transport Actions]]
 * [[Record|Transport Actions]]
 * [[CycleTimeline]]
+* [[TimeDisplay]]
 * [[CycleTimeDisplayModes]]
 
 ### Tracks
@@ -34,20 +35,14 @@
 * [[TrackOutputMeterAverageLR]]
 * [[TrackOutputMeterMaxPeakLR]]
 
-* [[TrackAutoMode]]
-* [[CycleTrackAutoMode]]
-* [[EuConCycleTrackAutoMode]]
-
 ### Track Sends
 * [[TrackSendVolume]]
-* [[TrackSendMute]]
-* [[TrackSendBank]]
 * [[TrackSendPan]]
-* [[TrackSendInvertPolarity]] 
+* [[TrackSendMute]]
 * [[TrackSendPrePost]] 
+* [[TrackSendInvertPolarity]] 
 * [[TrackSendNameDisplay]] 
 * [[TrackSendVolumeDisplay]]
-* [[ToggleMapSelectedTrackSends]] 
 * [[MapSelectedTrackSendsToWidgets]]
 
 ### FX
@@ -71,13 +66,14 @@
 * [[MapFocusedFXToWidgets]] 
 * [[GoFXSlot]]
 
-### Banking
+### Navigation
 * [[TrackBank]]
-* [[TrackSendBank]]
-* [[PinSelectedTracks|Pinning]]
-* [[UnpinSelectedTracks|Pinning]]
 * [[TogglePin|Pinning]] 
 * [[ToggleScrollLink]]
+* [[ForceScrollLink]]
+* [[NextPage]]
+* [[GoPage]]
+* [[GoZone]]
 
 ### Paging  
 * [[GoPage|Paging Actions]]
@@ -87,9 +83,8 @@
 * [[GoZone|Zone Actions]]
 * [[NoAction]]
 
-### VCAs
-* [[ToggleVCAMode|VCA's-and-VCA-Spill#togglevcamode]]
-* [[TrackToggleVCASpill|VCA's-and-VCA-Spill#tracktogglevcaspill]]
+### VCA
+* [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
 
 ### Other
 * [[SetScrollLink]] 
