@@ -79,6 +79,17 @@
 * [[GlobalAutoMode]]
 * [[CycleTrackAutoMode]]
 
+### EuCon Specific
+* [[TrackVolumeDB]]
+* [[TrackPanPercent]]
+* [[TrackPanWidthPercent]]
+* [[TrackPanLPercent]]
+* [[TrackPanRPercent]]
+* [[TrackSendVolumeDB]]
+* [[TrackSendPanPercent]]
+* [[EuConTimeDisplay]]
+* [[EuConCycleTrackAutoMode]]
+
 ### Other
 * [[NoAction]]
 * [[FixedTextDisplay]]
