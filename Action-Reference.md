@@ -81,14 +81,14 @@
 
 ### EuCon Specific
 * [[TrackVolumeDB|EuCon]]
-* [[TrackPanPercent]]
-* [[TrackPanWidthPercent]]
-* [[TrackPanLPercent]]
-* [[TrackPanRPercent]]
-* [[TrackSendVolumeDB]]
-* [[TrackSendPanPercent]]
-* [[EuConTimeDisplay]]
-* [[EuConCycleTrackAutoMode]]
+* [[TrackPanPercent|EuCon]]
+* [[TrackPanWidthPercent|EuCon]]
+* [[TrackPanLPercent|EuCon]]
+* [[TrackPanRPercent|EuCon]]
+* [[TrackSendVolumeDB|EuCon]]
+* [[TrackSendPanPercent|EuCon]]
+* [[EuConTimeDisplay|EuCon]]
+* [[EuConCycleTrackAutoMode|EuCon]]
 
 ### Other
 * [[NoAction]]
