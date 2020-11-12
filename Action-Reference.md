@@ -1,10 +1,10 @@
 ## CSI Actions
 
 ### Transport and Timeline
-* [[Play|Transport Actions]]
-* [[Stop|Transport Actions]]
 * [[Rewind|Transport Actions]]
 * [[FastForward|Transport Actions]]
+* [[Play|Transport Actions]]
+* [[Stop|Transport Actions]]
 * [[Record|Transport Actions]]
 * [[CycleTimeline]]
 * [[TimeDisplay]]
