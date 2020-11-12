@@ -25,7 +25,6 @@
 * [[TrackSolo]]
 * [[TrackMute]]
 * [[TrackRecordArm]]
-* [[TrackOutputMeter]]
 * [[TrackNameDisplay]]
 * [[TrackVolumeDisplay]]
 * [[MCUTrackPanDisplay]]
