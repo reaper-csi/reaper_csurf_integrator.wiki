@@ -72,6 +72,7 @@
 
 ### VCA
 * [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
+* [[ToggleVCAMode |VCA's-and-VCA-Spill#togglevcamode]]
 
 ### Automation
 * [[TrackAutoMode]]
