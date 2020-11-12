@@ -32,7 +32,7 @@ You should now be able to turn a knob, push a button or move a fader and see the
 2. Start Reaper, and setup CSI as outlined above [this is a pre-condition for Eucon to work, so do the above first]
 3. Now navigate to your CSI preferences and click Add Eucon
 4. Enter the number of channels you'd like to make available (e.g. if your typical project size is around 40 tracks, maybe select 48 tracks here to leave yourself some extra channels - if you added too many channels you will be wasting resources. Think of this like purchasing a console where you're custom ordering a fixed number of channels. You can always change it mid-session if necessary)
-5. Enter the number of Sends and FX you would like to have available, as above if you choose too many you will be wasting resources.
+5. Enter the number of Sends and FX you would like to have available, as above if you choose too many you will be wasting resources, the default for both is 8.
 6. Click OK to save the surface then close out the CSI preferences
 7. Go back to Reaper's main Preferences -> Control/OSC/Web screen
 8. Click Add
