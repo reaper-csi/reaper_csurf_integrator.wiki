@@ -71,7 +71,7 @@
 * [[GoZone]]
 
 ### VCA
-* [[ToggleVCAMode|VCA's-and-VCA-Spill#togglevcamode]]
+* [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
 
 ### Automation
 * [[TrackAutoMode]]
