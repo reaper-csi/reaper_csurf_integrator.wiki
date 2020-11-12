@@ -80,7 +80,7 @@
 * [[CycleTrackAutoMode]]
 
 ### EuCon Specific
-* [[TrackVolumeDB]]
+* [[TrackVolumeDB|EuCon]]
 * [[TrackPanPercent]]
 * [[TrackPanWidthPercent]]
 * [[TrackPanLPercent]]
