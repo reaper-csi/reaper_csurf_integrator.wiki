@@ -3,11 +3,17 @@ As mentioned on the [[Installation]] page, the configuration of your CSI install
 Here's a typical CSI.ini:
 ```
 Page "HomePage" FollowMCP NoSynchPages UseScrollLink NoTrackColoring { 39 255 45 }
+
 MidiSurface "Console1" 7 6 "Console1.mst" "Console1" 0 0 0 0 
+
 MidiSurface "LaunchPad" 6 7 "LaunchPadMiniMK3.mst" "LaunchPadMiniMK3" 0 0 0 0 
+
 OSCSurface "iPad" 8001 9001 "TouchOSCPad.ost" "TouchOSCPad" 0 0 0 0  192.168.2.19
+
 OSCSurface "iPhone" 8000 9000 "TouchOSCPhone.ost" "TouchOSCPhone" 0 0 0 0  192.168.2.11
+
 MidiSurface "A800" 10 8 "RolandA800.mst" "RolandA800" 0 0 0 0 
+
 EuConSurface "EuCon" "EuCon" 64 8 8 0 
 ```
 
