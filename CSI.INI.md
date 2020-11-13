@@ -19,18 +19,16 @@ The order in which the surfaces appear governs how the channels display. Suppose
 
 Let's look look at one of them:
 
-`MidiSurface "FCB1010" 1 2 "FCB1010.mst" FCB1010 UseZoneLink NoAutoMapSends AutoMapFX NoAutoMapFXMenu NoAutoMapFocusedFX`
+`MidiSurface "Console1" 7 6 "Console1.mst" "Console1" 0 0 0 0 `
 
 From left to right, this states that:
-* I have a control surface named FCB1010
-* It sends MIDI into Reaper on port 1
-* It receives MIDI from Reaper on port 2
-* The controls it contains are defined in a file called FCB1010.mst (see [[Defining Control Surface Capabilities]])
-* The zones it contains are in a directory called FCB1010 under the Zones directory (see [[Defining Control Surface Behaviour]]
-* UseZoneLink means if you use GoZone "someZone" it will send GoZone "someZone" to all surfaces -- this allows you to spread out complex plugins across multiple surfaces -- in this case, each surface has a Zone named "someZone", sending GoZone "someZone" on any surface sends GoZone "someZone" to all surfaces.
-* AutoMapFX [[MapSelectedTrackFXToWidgets]]
-* AutoMapFocusedFX [[MapFocusedFXToWidgets]]
-* AutoMapFXMenu - TBD
-* AutoMapSends - TBD
-
+* I have a control surface named Console1
+* It sends MIDI into Reaper on port 7
+* It receives MIDI from Reaper on port 6
+* The controls it contains are defined in a file called Console1.mst (see [[Defining Control Surface Capabilities]])
+* The zones it contains are in a folder called Console1 under the Zones folder (see [[Defining Control Surface Behaviour]]
+* 0 - Number of Channels - Console 1 has no Channels, an MCU has 8, etc.
+* 0 - Number of Sends - Console 1 has no Sends, an MCU has 8, etc.
+* 0 - Number of FX Menu Items - Console 1 has no FX Menu Items, an MCU has 8, etc.
+* 0 - Options - Console 1 has no options
 
