@@ -101,8 +101,7 @@
 * [[Option|Modifiers]]
 * [[Control|Modifiers]]
 * [[Alt|Modifiers]]
-* [[Toggle|Modifiers]]
-* [[Invert|Modifiers]]
+* [[InvertFB|Modifiers]]
 * [[Hold|Modifiers]]
 
 
