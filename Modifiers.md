@@ -73,14 +73,7 @@ etc., but note that Shift+Control is the same as Control+Shift
 
 There are also some modifiers that don't need to be defined in your .mst:
 
-### Toggle
-The toggle modifier alternates between min and max values. This is useful for things like mapping buttons to effect bypass parameters such as:
-
-```` 
-Toggle+SomeButton FXParam 0 "Bypass"
-````    
-
-### Invert 
+### InvertFB 
 Up is down, down is up, on is off, and off is on. Example: Reaper EQ FX bypass On means control surface EQ Active light should be Off.
 
 ```` 
@@ -94,16 +87,6 @@ A one-second hold of a button will result in a different action. For instance, p
 Click				Reaper 40364 		//Toggle metronome
 Hold+Click			Reaper 40363		//Show metronome settings
 ````    
-
-### TrackTouch
-Touching a Fader for the Track will result in a different action. For instance, the display shows the Track Pan normally, but when the Fader is touched the display shows the Track Volume. When the Fader is released, the Track Pan is again shown.
-
-```` 
-FaderTouch|  			TrackTouch
-DisplayLower| 			TrackPanDisplay
-TrackTouch+DisplayLower| 	TrackVolumeDisplay
-````    
-
 ### Stepping Through Parameters
 If you want to step through a parameter using button presses, that can be done similar to how we can map [[Encoders|Encoder]] to stepped parameters. The VST parameters are in a range of 0 to 1, and the parameter steps can be entered in brackets (with a space after the opening bracket and before the closing one).
 
