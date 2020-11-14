@@ -1,5 +1,5 @@
 ## Download CSI
-You can find the most recent version of CSI here: https://stash.reaper.fm/v/40613/CSI%20v0_91.zip
+You can find the most recent version of CSI here: https://stash.reaper.fm/v/40621/CSI%20v0_92.zip
 
 ## CSI Installation
 1. Find the Reaper resource path by running the Reaper Action: Show REAPER resource path in finder (or Windows equivalent). This is important as the folder may be different between different installs, Portable installs, etc.
