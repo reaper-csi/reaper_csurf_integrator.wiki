@@ -59,7 +59,7 @@ Lastly, to save you the time and effort, here are approximations of the MIDI Fig
 Navy Blue	       0	75	255
 Dodger Blue	       0	145	255
 Deep Sky Blue	       0	215	255
-Aqua	               0	255	255
+Aqua	               0	250	255
 Spring Green	       0	255	135
 Lime Green	       25	255	0
 Bright Green	       90	255	0
