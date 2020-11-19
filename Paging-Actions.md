@@ -5,8 +5,7 @@ The Pages are already setup in CSI's preferences, buttons on surface are assigne
 
 ````
 Zone "Buttons|"
-	Previous 	GoPage "Home" // goes directly to a named Page
-	Next 		GoPage "Mix"
+	HomeButton 	GoPage "Home" // goes directly to a named Page
         Cycle           NextPage // cycles through the Pages
 ZoneEnd
 ````
