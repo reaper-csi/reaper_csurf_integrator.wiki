@@ -13,6 +13,7 @@ Here's a snippet from one of my .mst files:
 Widget Rotary8
 	Fader7Bit b0 20 7f
 	FB_Fader7Bit b0 20 00
+        Toggle 90 1f 7f
 WidgetEnd
 
 Widget RotaryPush8 
@@ -27,6 +28,7 @@ WidgetEnd
 Widget Fader1 
     Fader14Bit e0 7f 7f
     FB_Fader14Bit e0 7f 7f
+    Touch 90 68 7f 90 68 00
 WidgetEnd   
 ```    
 
