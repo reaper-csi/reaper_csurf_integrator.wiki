@@ -14,7 +14,7 @@ So at the start I may have Tracks 1-16 mapped to my surfaces. If I my RightButto
 
 It will also deal with irregular numbers of tracks. If I have 36 tracks in Reaper. I'll start with tracks 1-16, then RightButton will take me to 17-32. RightButton again will map 21-36, as there are no more tracks to map. Pressing LeftButton a this point will map 5-20, and LeftButton again will take me back to 1-16.
 
-You can also set up buttons that just inc/dec by one like this:
+You can also set up buttons that just adjust by one like this:
 
 ````
 Shift+LeftButton TrackBank "-1" 
