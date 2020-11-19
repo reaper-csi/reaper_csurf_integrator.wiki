@@ -15,29 +15,30 @@ The numbers are for the LED ring displays on the MCU style encoders:
 * 3 - spread -- good for Q
 
 ### TrackPan + RotaryPush to Switch Between Pan and PanWidth Zones
-The below example (from the MCU.zon) is a little more involved. It shows us how we'd use TrackPan by default on the encoders of an 8-channel surface, then use the RotaryPush widget to flip each channel's rotary encoder between Pan and PanWidth zones. This allows you to use the one Rotary to control both Pan and PanWidth by simply toggling a button.
+
+Use this all-in-one approach if you have a pushtop rotary.
 
 ```
-Zone Home
-	IncludedZones
-		"Channel|1-8"
-	IncludedZonesEnd
-ZoneEnd
-
-Zone "Channel|"
-	RotaryPush| 			GoZone PanWidth|
-	Rotary| 			TrackPan "0"
-ZoneEnd
-
-Zone "Pan|1-8"
-	TrackNavigator
-	Rotary| 	TrackPan "0"
-	RotaryPush| 	GoZone PanWidth|
-ZoneEnd
-
-Zone "PanWidth|1-8"
-	TrackNavigator
-	Rotary| 	TrackPanWidth "1"
-	RotaryPush| 	GoZone Pan|
-ZoneEnd
+ Rotary|                     MCUTrackPan
 ```
+
+and in the mst
+
+''''
+Widget Rotary1
+	Encoder b0 10 7f [ > 01-0f < 41-4f ]
+	FB_Encoder b0 10 7f
+	Toggle 90 20 7f
+WidgetEnd
+
+''''
+
+You can still define and use the RotaryPush widget for other tasks -- e.g. FXMenu.
+
+''''
+Widget RotaryPush1
+	Press 90 20 7f
+WidgetEnd
+''''
+
+
