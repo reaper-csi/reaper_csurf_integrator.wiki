@@ -2,7 +2,7 @@ Encoders are typically referred to as "Endless Rotary" knobs (i.e. knobs with no
 
 One large benefit of encoders versus traditional Rotary knobs that would use a [[Fader7Bit]] widget, is that encoders typically allow for much higher resolution than 7bit MIDI.
 
-In support the widest possible range of hardware encoders, CSI now allows users to customize which values their encoders transmit as well as define acceleration ranges for encoders that support it. EncoderPlain and EncoderPlainReverse can be considered legacy widgets and are best avoided.
+In order to support the widest possible range of hardware encoders, CSI now allows users to customize which values their encoders transmit as well as define acceleration ranges for encoders that support it. EncoderPlain and EncoderPlainReverse are available if your surface has no acceleration.
 
 # Encoder Types
 
@@ -44,9 +44,6 @@ Widget Rotary1
 	FB_Encoder b0 10 7f
 WidgetEnd
 ```
-
-## EncoderPlain and EncoderPlainReverse (Legacy)
-As of April 27, 2020, EncoderPlain and EncoderPlainReverse are being depreciated and should be replaced in your .mst's with one of the encoder definitions above. Please begin transitioning these widgets in your .mst files with one of the definitions above. 
 
 # Custom Parameter Ranges, Deltas, and Acceleration
 CSI now also allows you to customize the parameter ranges for a given control, how quickly an encoder will step through a parameter (the delta), and even customize the acceleration curve for an encoder. All on a per-parameter basis!
