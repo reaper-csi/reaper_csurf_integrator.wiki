@@ -13,3 +13,10 @@ If that's a bit confusing, let me give you an example. I have two BCF2000 surfac
 So at the start I may have Tracks 1-16 mapped to my surfaces. If I my RightButton above, it'll shift to map tracks 17 - 32 across my surfaces. If I then press LeftButton, it'll shift back to map tracks 1-16 across the surfaces.
 
 It will also deal with irregular numbers of tracks. If I have 36 tracks in Reaper. I'll start with tracks 1-16, then RightButton will take me to 17-32. RightButton again will map 21-36, as there are no more tracks to map. Pressing LeftButton a this point will map 5-20, and LeftButton again will take me back to 1-16.
+
+You can also set up buttons that just inc/dec by one like this:
+
+````
+Shift+LeftButton TrackBank "-1" 
+Shift+RightButton TrackBank "+1"
+````
