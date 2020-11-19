@@ -58,8 +58,7 @@ Zone "Channel"
 	TrackNavigator
 	DisplayUpper|  TrackNameDisplay
 	TrackTouch+DisplayUpper|  TrackVolumeDisplay
-	RotaryPush| GoZone PanWidth|
-	Rotary| TrackPan "0"
+	Rotary| MCUTrackPan
 	RecordArm|  TrackRecordArm
 	Solo|  TrackSolo
 	Mute| TrackMute
@@ -72,65 +71,27 @@ Zone "Channel"
 ZoneEnd
 ````
 
-Note the | character after the name of the zone. This indicates that it is a Template zone, meaning it will be instantiated as a child of another zone. 
+Note the | character after the name of the widgets. These will get replaced with the actual number derived from the number of channels you entered during setup. It is simply a shorthand way of reducing typing. So for example if you specified 8 channels this line:
 
-For example, here I'm defining some widget/action mappings in my Home zone, while also pulling in the MasterButtons and Channel zones from earlier:
+Fader|  TrackVolume
 
-````
-Zone "Home"
-	OnTrackSelection MapSelectedTrackSendsToWidgets
-	OnTrackSelection MapSelectedTrackFXToMenu
-	IncludedZones
-		"MasterButtons" 
-		"Channel"
-	IncludedZonesEnd
-ZoneEnd
-````
+will cause this to be generated automatically by CSI
 
-## Zones with the | character
-The control surface probably has a number of faders, so we really want one of these Channel zones instantiated for each one. Instead of defining Channel1, Channel2, etc, we can specify the number we want when we include the zone.
-
-In this case we'll end up with Channel1 through Channel8 instantiated, and everywhere in the Channel Zone definition that you see the | character, it will get substituted the relevant value (1 through 8). 
-
-So conceptually, we'll end up with something like this:
-
-- Home  
-  - MasterButtons
-  - Channel1
-  - Channel2
-  - Channel3
-  - Channel4
-  - Channel5
-  - Channel6
-  - Channel7
-  - Channel8
-
-
-That's great for Template Zones, but we can also do this with stand-alone zones (ie, zones not instantiated as a child of another zone). We still use the | character, but for these we need to specify how many we want when we define them:
-
-````
-Zone "Send|1-8" 
-   ...
-ZoneEnd
-````   
+Fader1  TrackVolume
+Fader2  TrackVolume
+Fader3  TrackVolume
+Fader4  TrackVolume
+Fader5  TrackVolume
+Fader6  TrackVolume
+Fader7  TrackVolume
+Fader8  TrackVolume
 
 ## Changing Zones
-We can also change which zones are active at the moment. Notice in my Channel zone definition above, the RotaryPush widgets are mapped to an Action called GoZone:
+We can also change which zones are active at the moment using an Action called GoZone:
 
-`RotaryPush| GoZone PanWidth|`
+`someButton GoZone anotherZone`
 
-That is telling CSI to "overlay" that zone over the currently active zones. Any widgets used in the new PanWidth zone that were previously mapped in the currently active zones  will now trigger the actions defined in the PanWidth zone. Any that aren't used in the PanWidth zone will keep performing the actions they were before we triggered [[GoZone|Zone Actions]]. 
-
-````
-Zone "PanWidth|1-8"
-	TrackNavigator
-	ParentZone Channel|
-	Rotary| TrackPanWidth 1
-	RotaryPush| GoZone Pan|
-ZoneEnd
-````
-
-This zone could of course jump to another zone, as you can see with the call to [[GoZone|Zone Actions]] Pan on the second last line. 
+That is telling CSI to "overlay" that zone over the currently active zones. Any widgets used in anotherZone that were previously mapped in the currently active zones  will now trigger the actions defined in the anotherZone. Any that aren't used in anotherZonewill keep performing the actions they were before we triggered [[GoZone|Zone Actions]]. 
 
 This results in a very flexible system where can temporarily change certain control's behaviour in response to whatever widgets and/or [[Virtual Widgets]] we like.  
 
