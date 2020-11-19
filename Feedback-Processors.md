@@ -18,7 +18,7 @@ Here's the best case flow of what happens when we press the button on the surfac
 * The surface sends the 90 20 7f message to CSI
 * CSI attempts to mute the track in Reaper
 * CSI then queries Reaper to see if the track is currently muted (eg. if the attempt to mute it worked)
-* assuming it is muted, it then sends the 90 20 7f message back to the surface, instructing it to turn the light on
+* Assuming it is muted, it then sends the 90 20 7f message back to the surface, instructing it to turn the light on
 
 At some point in the future, the track becomes unmuted (either by pressing the button again as above, or through the Reaper GUI)
 
@@ -30,6 +30,7 @@ At some point in the future, the track becomes unmuted (either by pressing the b
 ## Included Feedback Processors 
 
 * [[FB_TwoState]]
+
 * [[FB_ Fader14Bit]]
 * [[FB_ Fader7Bit]]
 * [[FB_ Encoder]]
