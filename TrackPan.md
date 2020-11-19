@@ -24,21 +24,21 @@ Use this all-in-one approach if you have a pushtop rotary.
 
 and in the mst
 
-''''
+```
 Widget Rotary1
 	Encoder b0 10 7f [ > 01-0f < 41-4f ]
 	FB_Encoder b0 10 7f
 	Toggle 90 20 7f
 WidgetEnd
 
-''''
+```
 
 You can still define and use the RotaryPush widget for other tasks -- e.g. FXMenu.
 
-''''
+```
 Widget RotaryPush1
 	Press 90 20 7f
 WidgetEnd
-''''
+```
 
 
