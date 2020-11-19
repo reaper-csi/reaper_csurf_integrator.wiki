@@ -36,5 +36,5 @@ From left to right, this states that:
 * 0 - Number of Channels - Console 1 has no Channels, an MCU has 8, etc.
 * 0 - Number of Sends - Console 1 has no Sends, an MCU has 8, etc.
 * 0 - Number of FX Menu Items - Console 1 has no FX Menu Items, an MCU has 8, etc.
-* 0 - Options - Console 1 has no options
+* 0 - Options - Currently there are no options -- this is for future expansion
 
