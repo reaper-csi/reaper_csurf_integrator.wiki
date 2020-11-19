@@ -35,7 +35,7 @@ WidgetEnd
 
 In case you're still not sure about when to use Press versus AnyPress, try this:
 
-1. Run the Reaper Cation "CSI Toggle Show Input from Surfaces"
+1. Run the Reaper Action "CSI Toggle Show Input from Surfaces"
 2. Press the button on your surface once
 
 **Result:**
