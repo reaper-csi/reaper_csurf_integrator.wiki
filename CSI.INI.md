@@ -32,7 +32,7 @@ From left to right, this states that:
 * It sends MIDI into Reaper on port 7
 * It receives MIDI from Reaper on port 6
 * The controls it contains are defined in a file called Console1.mst (see [[Defining Control Surface Capabilities]])
-* The zones it contains are in a folder called Console1 under the Zones folder (see [[Defining Control Surface Behaviour]]
+* The zones it contains are in a folder called Console1 under the Zones folder (see [[Defining Control Surface Behaviour]])
 * 0 - Number of Channels - Console 1 has no Channels, an MCU has 8, etc.
 * 0 - Number of Sends - Console 1 has no Sends, an MCU has 8, etc.
 * 0 - Number of FX Menu Items - Console 1 has no FX Menu Items, an MCU has 8, etc.
