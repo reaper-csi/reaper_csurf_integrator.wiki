@@ -34,6 +34,7 @@ At some point in the future, the track becomes unmuted (either by pressing the b
 * [[FB_ Fader14Bit]]
 * [[FB_ Fader7Bit]]
 * [[FB_ Encoder]]
+* [[FB_NovationLaunchpadMiniRGB7Bit]]
 * [[FB_VUMeter]] 
 * [[FB_GainReductionMeter]] 
 * [[FB_QConProXMasterVUMeter]] 
