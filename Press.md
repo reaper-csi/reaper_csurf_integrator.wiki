@@ -22,10 +22,7 @@ Widget Shift
 WidgetEnd
 ````
 
-The Shift Widget has been declared with a Release message -- good for Buttons you plan to use for Shift/Option/Control/Alt, etc.
-
-### When to Declare Release Messages?
-The current recommendation is to only declare release messages for buttons you plan on using as Shift, Alt, Ctrl, or Option modifiers. For all other press widgets, including a release modifier can result in a double triggering of an action (e.g. Reaper and FX.zon actions) and is therefore not recommended.
+The Shift Widget has been declared with a Release message -- good for Buttons you plan to use for Shift/Option/Control/Alt, etc. or if you wish to use the "Hold" modifier.
 
 ### What is AnyPress ?
 A Message Generator for use with surfaces whose buttons alternate between a press message (7f) on press, and on second press, a release message (00). Use AnyPress widgets for these types of surfaces. 
@@ -38,9 +35,8 @@ WidgetEnd
 
 In case you're still not sure about when to use Press versus AnyPress, try this:
 
-1. Open the CSI Learn mode in Reaper's Actions
-2. Check the box to open the Input Monitor
-3. Press the button on your surface once
+1. Run the Reaper Cation "CSI Toggle Show Input from Surfaces"
+2. Press the button on your surface once
 
 **Result:**
 
