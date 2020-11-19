@@ -78,13 +78,21 @@ Fader|  TrackVolume
 will cause this to be generated automatically by CSI
 
 Fader1  TrackVolume
+
 Fader2  TrackVolume
+
 Fader3  TrackVolume
+
 Fader4  TrackVolume
+
 Fader5  TrackVolume
+
 Fader6  TrackVolume
+
 Fader7  TrackVolume
+
 Fader8  TrackVolume
+
 
 ## Changing Zones
 We can also change which zones are active at the moment using an Action called GoZone:
