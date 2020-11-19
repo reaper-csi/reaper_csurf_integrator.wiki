@@ -87,15 +87,3 @@ A one-second hold of a button will result in a different action. For instance, p
 Click				Reaper 40364 		//Toggle metronome
 Hold+Click			Reaper 40363		//Show metronome settings
 ````    
-### Stepping Through Parameters
-If you want to step through a parameter using button presses, that can be done similar to how we can map [[Encoders|Encoder]] to stepped parameters. The VST parameters are in a range of 0 to 1, and the parameter steps can be entered in brackets (with a space after the opening bracket and before the closing one).
-
-In this example, each "SomeButton" press will increment the tape type in IK Multimedia's Tape machines forward. And just to illustrate, when combined with a Shift modifier, you can increment the buttons in the opposite direction. 
-```` 
-SomeButton FXParam "3" "TapeType" [ 0.0 0.33 0.67 1.0 ]
-Shift+SomeButton FXParam "3" "TapeType" [ 1.0 0.67 0.33 0.0 ] 
-````
-
-The parameter steps can even be in any order you want!  You could group like items together, like if you had ValhallaVintage verbs and wanted all the hall modes next to one another. You could even skip steps: let's say there's a mode in a plugin you hate, you could leave that step out entirely!    
-
-Note: When incrementing steps upwards, CSI will return to the bottom of the list after the highest step. When incrementing downwards, CSI will stop at the bottom step. This behavior exists to prevent unwanted, potential jumps in volume. 
