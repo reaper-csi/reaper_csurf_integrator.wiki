@@ -2,7 +2,7 @@ We define what behaviour should occur when particular widgets are pressed/turned
 
 If you remember in our [[CSI.INI]] file, for each surface we listed a number of things:
 
-`MidiSurface AlphaTrack 8 8 AlphaTrack.mst AlphaTrack UseZoneLink  NoAutoMapSends AutoMapFX NoAutoMapFXMenu NoAutoMapFocusedFX `
+`MidiSurface AlphaTrack 8 8 AlphaTrack.mst AlphaTrack 1 0 0 0 `
 
 In this example, the AlphaTrack.mst was where we defined what widgets were on the surface. 
 
