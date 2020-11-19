@@ -77,7 +77,7 @@ There are also some modifiers that don't need to be defined in your .mst:
 Up is down, down is up, on is off, and off is on. Example: Reaper EQ FX bypass On means control surface EQ Active light should be Off.
 
 ```` 
-Invert+SomeButton FXParam 16 "Bypass"
+InvertFB+SomeButton FXParam 16 "Bypass"
 ```` 
 
 ### Hold
