@@ -33,7 +33,7 @@ If your Zone name has a space in it, you'll need to wrap all references to it in
 As great as it is to get that first action happening when you press a Surface button, let’s look at a slightly more interesting example. I might group a bunch of widgets together into a zone called MasterButtons, because the actions I am assigning to them are conceptually related:
 
 ````
-Zone "MasterButtons|"
+Zone "MasterButtons"
 	Track ToggleMapSelectedTrackFXMenu
 	Send ToggleMapSelectedTrackSends
 	Pan ToggleMapSelectedTrackFX
@@ -54,7 +54,7 @@ ZoneEnd
 
 As another example, I might define a zone called Channels which collects all my track faders and related widgets into a single group, again because for me they are all related to controlling my tracks. 
 ````
-Zone "Channel|"
+Zone "Channel"
 	TrackNavigator
 	DisplayUpper|  TrackNameDisplay
 	TrackTouch+DisplayUpper|  TrackVolumeDisplay
@@ -81,14 +81,14 @@ Zone "Home"
 	OnTrackSelection MapSelectedTrackSendsToWidgets
 	OnTrackSelection MapSelectedTrackFXToMenu
 	IncludedZones
-		"MasterButtons|" 
-		"Channel|1-8"
+		"MasterButtons" 
+		"Channel"
 	IncludedZonesEnd
 ZoneEnd
 ````
 
-## Zones vs Template Zones
-Notice with Template Zones, at the point we include them into the parent zone, we can decide how many instances we want. In the case of MasterButtons, we just want the one. However, for Channel, the control surface probably has a number of faders, so we really want one of these Channel zones instantiated for each one. Instead of defining Channel1, Channel2, etc, we can specify the number we want when we inlcude the zone.
+## Zones with the | character
+The control surface probably has a number of faders, so we really want one of these Channel zones instantiated for each one. Instead of defining Channel1, Channel2, etc, we can specify the number we want when we include the zone.
 
 In this case we'll end up with Channel1 through Channel8 instantiated, and everywhere in the Channel Zone definition that you see the | character, it will get substituted the relevant value (1 through 8). 
 
