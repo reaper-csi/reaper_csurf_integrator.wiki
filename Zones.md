@@ -119,7 +119,7 @@ Zone "SelChannelButtons|"
 	F1 				TrackAutoMode 1 	//Read
 	F2 				TrackAutoMode 3 	//Write
 	F3 				TrackAutoMode 0 	//Trim
-	F4 				TrackAutoMode 2 	//touch
+	F4 				TrackAutoMode 2 	//Touch
 	F5				TrackAutoMode 4 	//Latch
 
 ZoneEnd
