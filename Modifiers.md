@@ -71,7 +71,7 @@ etc., but note that Shift+Control is the same as Control+Shift
 
 ## Built-in Modifiers
 
-There are also some modifiers that don't need to be defined in your .mst:
+There are also some built in CSI modifiers:
 
 ### InvertFB 
 Up is down, down is up, on is off, and off is on. Example: Reaper EQ FX bypass On means control surface EQ Active light should be Off.
