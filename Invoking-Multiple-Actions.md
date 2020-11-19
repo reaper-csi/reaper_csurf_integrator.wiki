@@ -6,3 +6,5 @@ Button1 Reaper "40455"
 ```
 
 Ref: [Example from Geoff](https://forum.cockos.com/showpost.php?p=2079725&postcount=2300)
+
+The actions will be executed in the order they appear in the zone definition.
