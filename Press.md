@@ -44,6 +44,6 @@ If you see two messages like 90 2e 7f and 90 2e 00, then use a Press widget.
 
 If you only see one message like 90 2e 7f, then press the button a second time...
 
-* If the next message is also 90 2e 7f, then you can use a Press widget.
+* If the next message is also 90 2e 7f, then use a Press widget with a single message defined.
 
 * If the next message is 90 2e 00, then you should use an AnyPress widget.
