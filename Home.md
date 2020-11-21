@@ -10,7 +10,7 @@ If you find something out of date, either comment to let us know, or even better
   * [[CSI.INI]]
 * [[Conceptual Overview]]
 * [[Defining Control Surface Capabilities]]
-  * [[Message Generators (AKA 'Widgets')]]
+  * [[Message Generators]]
   * [[Feedback Processors]]
   * [[Virtual Widgets]]
 * [[Defining Control Surface Behaviour]]
