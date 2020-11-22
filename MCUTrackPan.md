@@ -31,7 +31,7 @@ WidgetEnd
 ```` 
 
 ## Setup MCUTrackPan and MCUTrackPanDisplay in your .Zon
-Now that the rotary widgets we'll be using for Pan have the added toggle message in place, we just need to add the MCUTrackPan message to the correct action. Here's an example below from a typical MCU type setup.
+Now that the rotary widgets we'll be using for Pan have the added toggle message in place, we just need to add the MCUTrackPan message to the correct action. Of course, if your surface has displays, you'll probably want to see those pan values so we also have MCUTrackPanDisplay to cover that. Here's an example below from a typical MCU type setup.
 
 ```` 
 Zone "Channel"
