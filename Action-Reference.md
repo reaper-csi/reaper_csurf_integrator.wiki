@@ -88,7 +88,6 @@
 * [[TrackSendVolumeDB|EuCon]]
 * [[TrackSendPanPercent|EuCon]]
 * [[EuConTimeDisplay|EuCon]]
-* [[EuConCycleTrackAutoMode|EuCon]]
 
 ### Other
 * [[NoAction]]
