@@ -27,7 +27,7 @@
 * [[TrackRecordArm]]
 * [[TrackNameDisplay]]
 * [[TrackVolumeDisplay]]
-* [[MCUTrackPanDisplay]]
+* [[MCUTrackPanDisplay|MCUTrackPan]]
 * [[TrackPanDisplay]]
 * [[TrackPanWidthDisplay]]
 * [[TrackOutputMeter]]
