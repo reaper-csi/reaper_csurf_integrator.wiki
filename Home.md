@@ -20,6 +20,8 @@ If you find something out of date, either comment to let us know, or even better
   * [[Modifiers]]
   * [[Navigators]]
   * [[Invoking Multiple Actions]]
+* Step By Step Guides
+  * [[Setting Up Your Phone or Tablet as an OSC Device in CSI ]]
 * Examples
   * [Examples that come with the beta download](https://stash.reaper.fm/v/38349/CSI%20beta.zip)
   * [poetnprophet's Getting Started Video](https://youtu.be/T5IC-fuI0E8)
