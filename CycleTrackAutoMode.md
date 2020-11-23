@@ -1,6 +1,6 @@
 Use the CSI action CycleTrackAutoMode when you're looking to cycle through the various automation modes in Reaper.
 
-Here Shift+RecordArm will select the track and cycle through the various automation modes.
+Here Shift+RecordArm will cycle through the various automation modes.
 ```` 
 	Shift+RecordArm|	CycleTrackAutoMode
 ```` 
