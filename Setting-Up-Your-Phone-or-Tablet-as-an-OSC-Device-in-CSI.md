@@ -71,4 +71,4 @@ Here we are going to take the Local IP address from the prior screen, and enter 
 If everything went according to plan, you’ve just mapped your phone or tablet to act as a control surface in Reaper+CSI.
 
 ## Ok, Now what?
-All we’ve done so far is connected your phone or tablet to Raeper+CSI. You still have to create .zon files for any FX or Reaper actions you’d like to control. See the rest of the Wiki for guidance on how to go about that.
+All we’ve done so far is connected your phone or tablet to Reaper+CSI. You still have to create .zon files for any FX or Reaper actions you’d like to control. See the rest of the Wiki for guidance on how to go about that.
