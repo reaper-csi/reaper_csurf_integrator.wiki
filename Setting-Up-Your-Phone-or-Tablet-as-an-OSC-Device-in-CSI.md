@@ -29,7 +29,7 @@ CSI comes with some TouchOSC templates, so we’re going to open the C4Emu templ
 
 You should now have successfully loaded the C4Emu.touchosc template to your device.
 
-## Step 3 : Let’s Found Out Our Computer Host/Local IP Address
+## Step 3 : Let’s Find Out Our Computer Host/Local IP Address
 The first thing we should do is find out what our Host Computer’s IP address (if you don’t already know). Lucky for us, Reaper can just tell us. So…
 
 1.	Open Reaper’s Preferences -> Control/OSC/WEB
