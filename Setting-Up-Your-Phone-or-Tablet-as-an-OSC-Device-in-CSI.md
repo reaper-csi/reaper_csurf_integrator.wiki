@@ -36,7 +36,7 @@ The first thing we should do is find out what our Host Computer’s IP address (
 2.	Click Add
 3.	Select OSC (Open Sound Control)
 4.	In the Mode dropdown select “Configure device IP+local port)
-5.	See where it says “Local IP:” followed by a number like 192.1.0.163? That’s your Local IP address. Make note of this.
+5.	See where it says “Local IP:” followed by a number? Example: 192.1.0.124 That’s your Local IP address. Make note of this.
 6.	Click CANCEL – we don’t actually want to create the OSC device in here, we just wanted to know what our IP address was.
 
 ## Step 4: Open the TouchOSC App on Your Phone or Tablet and Enter Your IP Address
