@@ -5,8 +5,8 @@ There are OSC compatible applications that you can download on your phone or tab
 The exact instructions may vary from device to device, or depending on the OSC application you're using, but the high-level concepts should be similar regardless of device or application.
 
 ## Pre-Condition: 
-1.	You’ve already setup CSI according to the Installation Instructions
-2.	Your phone or tablet must Be on the same network as your PC or Mac
+1.	You’ve already setup CSI according to the Installation Instructions (including the OSC related folders and files)
+2.	Your phone or tablet must be on the same network as your PC or Mac
 
 ## Step 1: Download TouchOSC On Your Phone or Tablet
 First things first, go to the Android or iOS app store and download TouchOSC to the device you’d like to use.
