@@ -60,9 +60,9 @@ Here we are going to take the Local IP address from the prior screen, and enter 
 5.	Click the “Add OSC” button
 6.	Name your device, example: iPad C4
 7.	Enter 8 channels, 8 sends, and 8 FX menus – this will give some flexibility later
-8.	Where it says “Remote device IP” this is the IP address of your Phone or Tablet from Step 4 above
-9.	CSI Receives On will be the Outgoing Port from Step 4 (8000)
-10.	CSI Sends on Port will be the Incoming Port from Step 4 (9000)
+8.	Where it says “Remote device IP” this is the IP address of your Phone or Tablet from Step 4.7 above
+9.	"CSI Receives On Port" will be the Outgoing Port from Step 4.5 above (8000)
+10.	"CSI Sends on Port" will be the Incoming Port from Step 4.6 above (9000)
 11.	Where it says surface select MackieC4Emu.ost
 12.	Where it says zone select C4Emu
 13.	Hit ok to save and apply all changes
