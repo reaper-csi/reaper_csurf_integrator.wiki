@@ -2,7 +2,7 @@
 CSI is compatible with MIDI, EuCon, and Open Sound Control (OSC) devices. OSC allows you to use a phone or tablet to interact with your CSI setup; essentially acting like another control surface. 
 
 There are OSC compatible applications that you can download on your phone or tablet, and you can create OSC templates that can be programed to interact with CSI like any other program. This guide will focus on setting up the included Mackie C4 emulator OSC template using TouchOSC on an iPad.
-The exact instruments may vary from device to device, but the high-level concepts should be similar for other OSC applications.
+The exact instructions may vary from device to device, or depending on the OSC application you're using, but the high-level concepts should be similar regardless of device or application.
 
 ## Pre-Condition: 
 1.	You’ve already setup CSI according to the Installation Instructions
