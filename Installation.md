@@ -43,4 +43,4 @@ You can find the most recent version of CSI here: https://stash.reaper.fm/v/4063
 
 ![Eucon added to Control/OSC/Web preferences](https://i.imgur.com/MM9mz4h.png)
 
-Eucon should now be setup. If your EuCon surface it should begin working. You may need to use the "Restart All Eucon Applications" in the EuControl app if the surface doesn't come immediately to life.
+Eucon should now be setup. Your EuCon surface should just begin working. If not, you may need to use the "Restart All Eucon Applications" in the EuControl app if the surface doesn't come immediately to life.
