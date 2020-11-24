@@ -1,4 +1,4 @@
-Use the CSI action CycleTrackAutoMode when you're looking to cycle through the various automation modes in Reaper.
+Use the CSI action CycleTrackAutoMode when you're looking to cycle through the various automation modes in Reaper. Note: "Write" mode is left out by design in order to prevent accidental writing or over-writing of automation while cycling through modes.
 
 Here Shift+RecordArm will cycle through the various automation modes.
 ```` 
@@ -10,4 +10,3 @@ Now, if your surface has displays and you'd like to see the name of the automati
 ```` 
 	Shift+RecordArm|	CycleTrackAutoMode DisplayLower|
 ```` 
- 
