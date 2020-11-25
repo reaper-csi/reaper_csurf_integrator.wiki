@@ -45,11 +45,11 @@
 * [[MapSelectedTrackSendsToWidgets]]
 
 ### FX
-* [[FXParam]] 
+* [[FXParam|FX Parameter Mapping Actions#FXParam]] 
 * [[FXParamRelative]] 
-* [[FXNameDisplay]] 
-* [[FXParamNameDisplay]] 
-* [[FXParamValueDisplay]] 
+* [[FXNameDisplay|FX Parameter Mapping Actions#FXParamValueDisplay]] 
+* [[FXParamNameDisplay|FX Parameter Mapping Actions#FXParamNameDisplay]] 
+* [[FXParamValueDisplay|FX Parameter Mapping Actions#FXParamValueDisplay]] 
 * [[FXMenuNameDisplay]]
 * [[FocusedFXParam]]
 * [[FocusedFXParamNameDisplay|FocusedFXParam#focusedfxparamnamedisplay-and-focusedfxparamvaluedisplay]]
