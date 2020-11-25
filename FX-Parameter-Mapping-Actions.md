@@ -74,7 +74,7 @@ RotaryA4 FXParam 3
 
 You may notice in the above example I broke up each set of widgets with an empty row with a single / character. This essentially "comments out" the empty line, but will make your .zon file easier to read and troubleshoot later on, so I recommend this as a best practice when grouping together multiple widgets for a single FX parameter. 
 
-#FXNameDisplay
+## FXNameDisplay
 If you want your display to show the FX Name, you could simply add a line to one of your display widgets such as:
 ```
 DisplayUpperA1 FXNameDisplay
