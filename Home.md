@@ -22,6 +22,7 @@ If you find something out of date, either comment to let us know, or even better
   * [[Invoking Multiple Actions]]
 * Step By Step Guides
   * [[Setting Up Your Phone or Tablet as an OSC Device in CSI ]]
+  * [[How To: Creating a Touch OSC Template, .ost File, and Zone for Use in CSI]]
 * Examples
   * [Examples that come with the beta download](https://stash.reaper.fm/v/38349/CSI%20beta.zip)
   * [poetnprophet's Getting Started Video](https://youtu.be/T5IC-fuI0E8)
