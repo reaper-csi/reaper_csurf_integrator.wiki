@@ -2,9 +2,9 @@
 Here, I’m going to show you how to create a simple single channel setup for a phone using TouchOSC Editor, that we’ll then create an .ost and .zon files for use in CSI.
 
 ## Pre-Conditions:
-•	You’ve got TouchOSC Editor installed on your computer
-•	You’ve got TouchOSC installed on your phone
-•	They’re all talking to each other and Reaper (see my other guide on setting up a similar configuration)
+* You’ve got TouchOSC Editor installed on your computer
+* You’ve got TouchOSC installed on your phone
+* They’re all talking to each other and Reaper (see my other guide on setting up a similar configuration)
 
 ## Step 1: Create the Template in TouchOSC Editor
 Let’s create a very simple template in Touch OSC Editor. I want a remote control where I can record myself remotely, and use my phone for Play, Record, Stop, with Volume and Pan on the selected channel. I also want a display to show me the Selected Track Name. So 6 controls total.
