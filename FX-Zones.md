@@ -49,7 +49,7 @@ Let's walk through the key pieces:
 * We then have one line for each widget/plugin parameter mapping we want to create. As an example, the first one looks like this ``RotaryG11 FXParam 0 "Freq-Band 1"`` and breaks down as:
   * ``RotaryG11`` - the name of the widget
   * ``FX Param 0`` - the index of the plugin's parameter (I'll show you how to find that in a second)
-  * ``"Freq-Band 1"`` - this can be whatever name you want to give the parameter. If your surface has scribble strips displays above the controls, this is the name that will be displayed.  
+  * ``"Freq-Band 1"`` - this can be whatever name you want to give the parameter. Use this for your own reference in the .zon file. If you have a surface with displays and would like to learn how to see the FX Parameter Name and Parameter Values on the surface itself, see [[FX-Parameter-Mapping-Actions]].
 
 Once you've created your .zon file, put it in the Zone directory for whatever Surface it refers to (the same folder you have your other Zone definitions for that surface. In theory you could even put it in the same file as the other zones for that surface, but this is not recommended. It's much easier, clearer and more reusable to go with one file per plugin.
 
