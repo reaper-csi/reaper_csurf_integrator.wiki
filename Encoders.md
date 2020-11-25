@@ -45,6 +45,16 @@ Widget Rotary1
 WidgetEnd
 ```
 
+# MIDI Fighter Twister Encoders (MFTEncoder)
+The MIDI Fighter Twister by DJ Tech Tools can be configured to work as an Encoder with Velocity Acceleration. However, because it uses a non-standard set of values when turning the knob clockwise and counter-clockwise, a special widget was developed for the MIDI Fighter Twister. The correct syntax for a MFTwister encoder is shown below, including the full set of acceleration steps when using the Velocity Sensitive encoder setting. As you can see, there are 11 acceleration levels in each direction.
+
+```
+Widget RotaryA1
+	MFTEncoder b0 00 7f [ < 3f 3e 3d 3c 3b 3a 39 38 36 33 2f > 41 42 43 44 45 46 47 48 4a 4d 51 ]
+	FB_Fader7Bit b0 00 00
+WidgetEnd
+```
+
 # Custom Parameter Ranges, Deltas, and Acceleration
 CSI now also allows you to customize the parameter ranges for a given control, how quickly an encoder will step through a parameter (the delta), and even customize the acceleration curve for an encoder. All on a per-parameter basis!
 
