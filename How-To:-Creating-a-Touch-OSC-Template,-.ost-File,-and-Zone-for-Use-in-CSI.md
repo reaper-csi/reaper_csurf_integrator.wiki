@@ -1,5 +1,5 @@
 ## Creating a Simple OSC Template and .OST
-Here, I’m going to show you how to create a simple single channel setup for a phone using TouchOSC Editor, that we’ll then create an .ost and .zon files for use in CSI.
+Here, I’m going to show you how to create a simple single channel setup for a phone using TouchOSC Editor, that we’ll then create an .ost and .zon files for use in CSI. The goal of this guide is not to create the best TouchOSC layout ever, but rather, just expose you to the concepts so you can create your own TouchOSC devices in the future by expanding on what you learn here.
 
 ## Pre-Conditions:
 * You’ve got TouchOSC Editor installed on your computer
