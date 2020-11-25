@@ -1,11 +1,13 @@
-A Message Generator that represents a control that measures its current position using a 7bit value (ie. 128 possible values). 
+A Message Generator that represents a control that measures its current position using a 7bit value (ie. 128 possible values). While the name includes the word "Fader" this type of message would be used for both faders AND knobs with absolute values (i.e. a knob with a defined start and end location).
 
-It's defined using the following syntax:     
-```Fader7Bit b0 09 7f b0 09 00```      
+An example of a Fader7Bit widget with feedback would look like this:
 
-where:
-* b0 09 7f is the maximum value in the range of positions
-* b0 09 00 is the minimum value in the range of positions
+```
+Widget RotaryA1
+     Fader7Bit b0 21 7f
+     FB_Fader7Bit b0 21 7f
+WidgetEnd
+```
 
 A message will be sent between b0 09 00 and b0 09 7f representing the current position of the fader.
 
