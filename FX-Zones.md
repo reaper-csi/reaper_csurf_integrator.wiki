@@ -6,7 +6,9 @@ As an example, I have one of my BCF2000's mapped to control ReaEQ. For each band
 [[images/reaeq.png]] 
 
 ## The .zon file
-To achieve this, I defined the following zon file: 
+You'll need to create an "[plugin name].zon" file for each plugin you map. These are just .txt files with the extension changed to .zon and can be edited and created in any text editor. Do not put spaces or special characters in the .zon filenames. Using the example below, our file name would ultimately be: VST__ReaEQ__Cockos_.zon
+
+And here's an example of the contents of the following zon file: 
 ````
 Zone "VST: ReaEQ (Cockos)" ReaEQ 
     FocusedFXNavigator
@@ -38,8 +40,12 @@ ZoneEnd
 ````
 
 Let's walk through the key pieces:
-* The first line ``Zone "VST: ReaEQ (Cockos)" ReaEQ`` defines the plugin that this zone is for, and needs to match the name of the plugin as it appears in caption of the plugin window (see the first screenshot above, before the hyphen)
+* The first line ``Zone "VST: ReaEQ (Cockos)" ReaEQ`` defines the plugin that this zone is for, and needs to **exactly** match the name of the plugin as it appears in caption of the plugin window (see the first screenshot above, before the hyphen). 
+
+* Note: If you rename a plugin in Reaper, your FX zone will need to be updated to match exactly. Anyone you share the FX .zon file with would either also have to rename their plugin in Reaper to match, or edit the .zon file to go back to the original name.
+
 * Don't worry about the second line above, we'll deal with that below in the [[How to activate an FX Zone|FX-Zones#how-to-activate-an-fx-zone]] section.
+
 * We then have one line for each widget/plugin parameter mapping we want to create. As an example, the first one looks like this ``RotaryG11 FXParam 0 "Freq-Band 1"`` and breaks down as:
   * ``RotaryG11`` - the name of the widget
   * ``FX Param 0`` - the index of the plugin's parameter (I'll show you how to find that in a second)
@@ -58,13 +64,19 @@ Note I said "as it is currently setup" just then. If you add another band to Rea
 
 ### Generating a Raw FX zon file
 
-* Run the Reaper action "CSI Edit Mode".
-* Check "Show Params when FX inserted"
+* Run the Reaper action "CSI Toggle Write Params to /CSI/Zones/ZoneRawFXFiles when FX inserted"
 * Insert the FX of interest
 
-A window will open with a .zon file ready to go -- just add Navigator and Widgets.
+Result: if you navigate to your CSI\Zones\ZoneRawFXFiles folder, you should now see a "[plugin_name].txt" file. Open that file up, and you will see a list of all the FX Param numbers for every parameter in that plugin, along with the parameter name for easy reference. Here's an abbreviated example of what ReaEQ looks like...
 
-Note: Some FX and VSTi plugins will enable you to take a coffee break while waiting for the list of 2387 params to be generated.
+```
+Zone "VST: ReaEQ (Cockos)"
+	SelectedTrackNavigator
+	FXParam 0 "Freq-Low Shelf"
+	FXParam 1 "Gain-Low Shelf"
+	FXParam 2 "Q-Low Shelf"
+ZoneEnd
+```
 
 ## How to activate an FX Zone
 
