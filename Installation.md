@@ -22,6 +22,10 @@ You can find the most recent version of CSI here: https://stash.reaper.fm/v/4063
 18. "OK" everything.
 19. While still in Options|Preferences, if your device is MIDI, go to MIDI Devices and make sure the Surfaces you wish to use with CSI are Disabled for both Input and Output. 
 
+## Installing CSI Updates
+If you're already running a 1.x release of CSI or later **and currently have a working configuration**, do **NOT** overwrite your current CSI.ini with the one in the .zip folder when installing updates to CSI. By the same token, do not overwrite any .zon files or zone folders you may have customized as you would be replacing your customized files and going back to stock.
+
+Unless instructed otherwise, updates usually involve no more than copying over the .dll or dylib to the appropriate UserPlugins folder. 
 
 ## Notes
 * The information entered in steps 11 through 17 are stored in CSI.ini in your CSI folder. Once you're comfortable, it's sometimes easier to edit this information directly in this file. 
