@@ -14,4 +14,4 @@ Zone "SelctedChannel"
 ZoneEnd
 ```` 
 
-Now, if you had a surface or console with dedicated buttons automation buttons for each channel on the surface, you could then put them in a zone using the standard TrackNavigator, and using the pipe syntax. These are not very common though.
+Now, if you had a surface or console with dedicated buttons automation buttons for each channel on the surface, you could then put them in a zone using the standard TrackNavigator, and using the pipe character syntax to map each button to each channel. These types of surfaces are not very common though.
