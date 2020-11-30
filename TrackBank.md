@@ -2,7 +2,7 @@ When we have multiple faders set up to map to our tracks (such as we have in our
 
 ````
 LeftButton TrackBank "-16" 
-RightButton TrackBank "+16"
+RightButton TrackBank "16"
 ````
 
 The parameter (16 in the example above) indicates how may tracks left (-) or right (+) you'd like to shift.
@@ -18,5 +18,5 @@ You can also set up buttons that just adjust by one like this:
 
 ````
 Shift+LeftButton TrackBank "-1" 
-Shift+RightButton TrackBank "+1"
+Shift+RightButton TrackBank "1"
 ````
