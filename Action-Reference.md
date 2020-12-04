@@ -30,6 +30,8 @@
 * [[MCUTrackPanDisplay|MCUTrackPan]]
 * [[TrackPanDisplay]]
 * [[TrackPanWidthDisplay]]
+* [[TrackPanLeftDisplay]]
+* [[TrackPanRightDisplay]]
 * [[TrackOutputMeter]]
 * [[TrackOutputMeterAverageLR]]
 * [[TrackOutputMeterMaxPeakLR]]
@@ -42,6 +44,8 @@
 * [[TrackSendInvertPolarity]] 
 * [[TrackSendNameDisplay]] 
 * [[TrackSendVolumeDisplay]]
+* [[TrackSendPanDisplay]]
+* [[TrackSendPrePostDisplay]]
 * [[MapSelectedTrackSendsToWidgets]]
 
 ### FX
@@ -69,6 +73,7 @@
 * [[NextPage]]
 * [[GoPage]]
 * [[GoZone]]
+* [[PageNameDisplay]]
 
 ### VCA
 * [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
