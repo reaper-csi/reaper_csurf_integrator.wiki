@@ -4,7 +4,8 @@ You can find the most recent version of CSI here: https://stash.reaper.fm/v/4063
 ## CSI Installation
 1. Find the Reaper resource path by running the Reaper Action: Show REAPER resource path in finder (or Windows equivalent). This is important as the folder may be different between different installs, Portable installs, etc.
 2. Close Reaper.
-3. Put the CSI folder in the Reaper resource path.
+3. Put the entire CSI folder in the Reaper resource path. Your CSI folder contents should look like this...
+![CSI Folder Structure](https://i.imgur.com/4lyVisr.png)
 4. **Windows:** Put the reaper_csurf_integrator.dll (either 32 or 64 bit according to your Reaper installation) in the folder named UserPlugins in the Reaper resource path. **Mac:** put the .dylib file in the same UserPlugins folder (requires Mac OS 10.12 or later).
 5. Start Reaper. 
 6. In Reaper go to Options>Preferences (or just Ctrl+P) (a new window will appear).
