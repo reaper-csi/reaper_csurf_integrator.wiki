@@ -7,6 +7,7 @@ If you'd like to contribute to the docs, let us know on the Reaper forums.
 If you find something out of date, either comment to let us know, or even better, edit the page and fix it. Comments/Corrections/Additions are very welcome. 
 
 * [[Installation]]
+  * [[Updating CSI|Installation#Installing CSI Updates]]
   * [[CSI.INI]]
 * [[Conceptual Overview]]
 * [[Defining Control Surface Capabilities]]
