@@ -55,11 +55,11 @@ RotaryA3 FXParam 4
 And if you wanted to use one of your displays to show the actual parameter value (e.g. "32ms" or "220hz") on your displays, there is a CSI action for that as well. Combining all three examples together you'd end up with the following:
 
 ``` 
-DisplayUpperA1 FXParamNameDisplay 0 "Ratio"
+DisplayUpperA1 FXParamNameDisplay 0 "Thresh"
 DisplayLowerA1 FXParamValueDisplay 0 
 RotaryA1 FXParam 0
 /
-DisplayUpperA2 FXParamNameDisplay 1 "Thresh"
+DisplayUpperA2 FXParamNameDisplay 1 "Ratio"
 DisplayLowerA2 FXParamValueDisplay 1 
 RotaryA2 FXParam 1
 /
