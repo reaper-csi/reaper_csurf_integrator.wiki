@@ -9,7 +9,7 @@ Zone "VST: ReaComp"
 	FXParam 0 "Thresh"
 	FXParam 1 "Ratio"
 	FXParam 2 "Attack"
-	FXParam 3 "Release"
+	FXParam 4 "Release"
 ...
 ZoneEnd
 ```
@@ -69,7 +69,7 @@ RotaryA3 FXParam 2
 /
 DisplayUpperA4 FXParamNameDisplay 3 "Release"
 DisplayLowerA4 FXParamValueDisplay 3 
-RotaryA4 FXParam 3
+RotaryA4 FXParam 4
 ```
 
 You may notice in the above example I broke up each set of widgets with an empty row with a single / character. This essentially "comments out" the empty line, but will make your .zon file easier to read and troubleshoot later on, so I recommend this as a best practice when grouping together multiple widgets for a single FX parameter. 
