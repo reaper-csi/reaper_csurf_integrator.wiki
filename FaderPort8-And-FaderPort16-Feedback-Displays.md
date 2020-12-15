@@ -40,3 +40,6 @@ Widget FPScribbleLower1
 	FB_FP16DisplayLower "0"
 WidgetEnd
 ```
+
+**Note:** FB_FP8Display and FB_FP16Display are legacy feedback processors that now correspond to FB_FP8DisplayUpper and FB_FP16DisplayUpper respectively. The legacy versions will continue working for any .mst files where they already exist, but if you're creating a new set of files, you are encouraged to use the newer feedback processors.
+
