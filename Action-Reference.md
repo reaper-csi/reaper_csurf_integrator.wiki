@@ -83,6 +83,7 @@
 * [[TrackAutoMode]]
 * [[GlobalAutoMode]]
 * [[CycleTrackAutoMode]]
+* [[TrackAutoModeDisplay]]
 
 ### EuCon Specific
 * [[TrackVolumeDB|EuCon]]
