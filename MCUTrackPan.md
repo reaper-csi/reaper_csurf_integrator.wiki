@@ -37,7 +37,7 @@ Now that the rotary widgets we'll be using for Pan have the added toggle message
 Zone "Channel"
      TrackNavigator
      DisplayUpper|                      TrackNameDisplay
-     DisplayLower|               	MCUTrackPanDisplay
+     DisplayLower|               	MCUTrackPanDisplay Rotary|
      Rotary|                    	MCUTrackPan  
 ZoneEnd
 ```` 
