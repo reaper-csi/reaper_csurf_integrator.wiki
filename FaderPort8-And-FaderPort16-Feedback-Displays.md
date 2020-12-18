@@ -9,7 +9,7 @@ FB_FP8DisplayUpperMiddle
 
 FB_FP8DisplayLowerMiddle
 
-FB_FP8DisplayLower
+FB_FP8DisplayLower // DisplayLower not implemented as of Dec 18 2020 - do not use.
 
 
 
@@ -19,7 +19,7 @@ FB_FP16DisplayUpperMiddle
 
 FB_FP16DisplayLowerMiddle
 
-FB_FP16DisplayLower
+FB_FP16DisplayLower // DisplayLower not implemented as of Dec 18 2020 - do not use.
 ```
 
 And here is an example of how the .mst would be mapped out for Display 1 on the Faderport16.
