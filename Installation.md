@@ -21,7 +21,7 @@ You can find the most recent version of CSI here: https://stash.reaper.fm/v/4063
 16. Choose an mst template for your Midi surface or an OSC template for your OSC surface.
 17. Choose the folder where your Zone files are located, CSI will attempt to guess based on your mst/osc choice, but you can override this. 
 18. "OK" everything.
-19. While still in Options|Preferences, if your device is MIDI, go to MIDI Devices and make sure the Surfaces you wish to use with CSI are Disabled for both Input and Output. 
+19. **While still in Options|Preferences, if your device is MIDI, go to MIDI Devices and make sure the Surfaces you wish to use with CSI are Disabled for both Input and Output.** 
 
 ## Notes
 * The information entered in steps 11 through 17 are stored in CSI.ini in your CSI folder. Once you're comfortable, it's sometimes easier to edit this information directly in this file. 
