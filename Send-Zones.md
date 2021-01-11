@@ -1,4 +1,4 @@
-You can use CSI to create zones for the Sends on the selected track in Reaper. The CSI action MapSelectedTrackSendsToWidgets needs to be assigned to a widget (e.g. a button on your surface) or virtual widget (e.g. OnTrackSelection) to engage the sends. Then you a GoZone "Home" somewhere in your surface zone file to unmap sends and get back home.
+You can use CSI to create zones for the Sends on the selected track in Reaper. The CSI action MapSelectedTrackSendsToWidgets needs to be assigned to a widget (e.g. a button on your surface) or virtual widget (e.g. OnTrackSelection) to engage the sends. Then you'll also need a GoZone "Home" somewhere in your surface zone file to un-map sends and get back Home.
 
 **Note:** Sends are a special type of zone so your send zone must be named "Send" and must use the SendNavigator as shown below. Sends will then engage for the selected track in Reaper.
 
