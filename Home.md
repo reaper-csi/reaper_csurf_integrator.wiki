@@ -16,6 +16,7 @@ If you find something out of date, either comment to let us know, or even better
   * [[Virtual Widgets]]
 * [[Defining Control Surface Behaviour]]
   * [[Zones]]
+  * [[Send Zones]]
   * [[FX Zones]]
   * [[Action Reference]]
   * [[Modifiers]]
