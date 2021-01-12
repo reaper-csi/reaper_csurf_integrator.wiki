@@ -93,6 +93,13 @@
 * [[TrackPanRPercent|EuCon]]
 * [[TrackSendVolumeDB|EuCon]]
 * [[TrackSendPanPercent|EuCon]]
+* [[EuConTrackSendMute|EuCon]]
+* [[EuConTrackSendInvertPolarity|EuCon]]
+* [[EuConTrackSendPrePost|EuCon]]
+* [[EuConTrackSendNameDisplay|EuCon]]
+* [[EuConTrackSendVolumeDisplay|EuCon]]
+* [[EuConTrackSendPanDisplay|EuCon]]
+* [[EuConTrackSendPrePostDisplay|EuCon]]
 * [[EuConTimeDisplay|EuCon]]
 
 ### Other
