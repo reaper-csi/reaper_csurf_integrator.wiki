@@ -2,7 +2,7 @@ As mentioned on the [[Installation]] page, the configuration of your CSI install
 
 Here's a typical CSI.ini:
 ```
-Page "HomePage" FollowMCP NoSynchPages UseScrollLink NoTrackColoring { 39 255 45 }
+Page "HomePage" FollowMCP NoSynchPages UseScrollLink
 
 MidiSurface "Console1" 7 6 "Console1.mst" "Console1" 0 0 0 0 
 
@@ -17,7 +17,14 @@ MidiSurface "A800" 10 8 "RolandA800.mst" "RolandA800" 0 0 0 0
 EuConSurface "EuCon" "EuCon" 64 8 8 0 
 ```
 
-The line starting with "Page" defines, funnily enough, a Page. In this case I have one called HomePage, which is set to follow the Master Control Panel (MCP) visibility. This let's me set up bankable tracks, so my 16 faders on my BCF2000's can bank across many more tracks in Reaper. TrackColoring is not currently implemented.
+The line starting with "Page" defines a Page.
+
+From left to right, this states that:
+
+* There is a Page surface named "HomePage"
+* It follows the MCP (mixer control panel) track visibility
+* NoSynchPages means that this Page banks "by itself" -- if you go to another Page it will not be banked to the same location
+* UseScrollLink ensures that when you bank Tracks on the surface, they are made visible in the Reaper GUI
 
 All the lines that come after that, starting with MidiSurface, represent each of my control surfaces. 
 
@@ -36,5 +43,5 @@ From left to right, this states that:
 * 0 - Number of Channels - Console 1 has no Channels, an MCU has 8, etc.
 * 0 - Number of Sends - Console 1 has no Sends, an MCU has 8, etc.
 * 0 - Number of FX Menu Items - Console 1 has no FX Menu Items, an MCU has 8, etc.
-* 0 - Options - Currently there are no options -- this is for future expansion
+* 0 - ChannelOffset -- this tells CSI how far form the left edge of the CSI virtual console you want your surface to start
 
