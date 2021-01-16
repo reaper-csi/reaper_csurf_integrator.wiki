@@ -21,7 +21,7 @@ The line starting with "Page" defines a Page.
 
 From left to right, this states that:
 
-* There is a Page surface named "HomePage"
+* There is a Page named "HomePage"
 * It follows the MCP (mixer control panel) track visibility
 * NoSynchPages means that this Page banks "by itself" -- if you go to another Page it will not be banked to the same location
 * UseScrollLink ensures that when you bank Tracks on the surface, they are made visible in the Reaper GUI
