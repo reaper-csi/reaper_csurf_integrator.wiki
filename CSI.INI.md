@@ -26,9 +26,9 @@ From left to right, this states that:
 * NoSynchPages means that this Page banks "by itself" -- if you go to another Page it will not be banked to the same location
 * UseScrollLink ensures that when you bank Tracks on the surface, they are made visible in the Reaper GUI
 
-All the lines that come after that, starting with MidiSurface, represent each of my control surfaces. 
+All the lines that come after that, starting with MidiSurface, represent each of the control surfaces. 
 
-The order in which the surfaces appear governs how the channels display. Suppose you had a surface with 8 Faders and an extender with 8 Faders. If the surface is listed first it gets 1-8 and the extender gets 9-16, If you put the extender first the extender gets 1-8 and the surface gets 9-16.
+The Channel Offset governs how the channels display. Suppose you had a Surface with 8 Faders and an Extender with 8 Faders. You could set the Surface Channel Offset to 0, and the Extender Channel Offset to 8, to get Channels 1-8 to show up on the Surface and channels 9-16 to show up on the Extender.
 
 Let's look look at one of them:
 
@@ -43,5 +43,5 @@ From left to right, this states that:
 * 0 - Number of Channels - Console 1 has no Channels, an MCU has 8, etc.
 * 0 - Number of Sends - Console 1 has no Sends, an MCU has 8, etc.
 * 0 - Number of FX Menu Items - Console 1 has no FX Menu Items, an MCU has 8, etc.
-* 0 - ChannelOffset -- this tells CSI how far form the left edge of the CSI virtual console you want your surface to start
+* 0 - Channel Offset -- this tells CSI how far from the left edge of the CSI virtual console you want your surface to start
 
