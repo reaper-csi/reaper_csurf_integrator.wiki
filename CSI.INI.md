@@ -35,7 +35,7 @@ Let's look look at one of them:
 `MidiSurface "Console1" 7 6 "Console1.mst" "Console1" 0 0 0 0 `
 
 From left to right, this states that:
-* I have a control surface named Console1
+* There is a control surface named Console1
 * It sends MIDI into Reaper on port 7
 * It receives MIDI from Reaper on port 6
 * The controls it contains are defined in a file called Console1.mst (see [[Defining Control Surface Capabilities]])
