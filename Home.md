@@ -29,6 +29,7 @@ If you find something out of date, either comment to let us know, or even better
   * [Examples that come with the beta download](https://stash.reaper.fm/v/38349/CSI%20beta.zip)
   * [poetnprophet's Getting Started Video](https://youtu.be/T5IC-fuI0E8)
   * [poetnprophet's Workflow Video](https://www.youtube.com/watch?v=CRU6hBRXnUQ)
+  * [UNdark's download, install, configure video](https://www.youtube.com/watch?v=U7idVWp7WV0)
   * [My configuration](https://github.com/malcolmgroves/reaper_csi)
   * [Some config files courtesy siniarch](https://siniarch.wixsite.com/csiconfigfiles)
 * [Recent Doc Changes](/GeoffAWaddington/reaper_csurf_integrator/wiki/_history)
