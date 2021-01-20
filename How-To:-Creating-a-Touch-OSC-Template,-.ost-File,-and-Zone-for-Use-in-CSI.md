@@ -19,7 +19,7 @@ Let’s create a very simple template in Touch OSC Editor. I want a remote contr
 6.	Select “Push Button”
 7.	Drag that button towards the bottom right and resize it to your liking being careful not to make it so small the control will be difficult to operate. 
 8.	With the button selected and highlighted, let’s change the color to Green. Check the box for Local Feedback Off. 
-9.	Now, with the button still selected, enter the name “Play” at the top then go down to the OSC tab, uncheck the “Auto” button, and provide a name for this control of: /Play
+9.	Now, with the button still selected, enter the name “Play” at the top then go down to the OSC tab, uncheck the “Auto” button, and provide a name for this control of: /Play. **Note:** If you were going to use multiple pages on your TouchOSC template, you can include a page number or page name in the control name by using an extra set of slashes. Example: let's say you want to call it page 1, play widget. That would look like this /1/Play. Then on page 2 you wanted a rotary, that might look like /2/Rotary1. And so forth. But let's not do multiple pages and keep it simple with just /Play for now.
  
 ![CSI Phone Remote Play Button](https://i.imgur.com/JvW7dRN.png)
 
