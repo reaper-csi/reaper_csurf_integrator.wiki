@@ -16,12 +16,12 @@ Let’s create a very simple template in Touch OSC Editor. I want a remote contr
 3.	Below that where it says Page, then Name, pick a name for your page. It’s a best practice to name your pages.
 4.	If you want to make that name visible on the template, click on “Label” and you can enter the page name in the Text field, and pick a color.
 5.	Now, right click on the black background that represents the phone screen. This opens a dropdown menu of available controls/displays/etc. 
-6.	Select “Toggle Button”
+6.	Select “Push Button”
 7.	Drag that button towards the bottom right and resize it to your liking being careful not to make it so small the control will be difficult to operate. 
-8.	With the button selected and highlighted, let’s change the color to Green
+8.	With the button selected and highlighted, let’s change the color to Green. Check the box for Local Feedback Off. 
 9.	Now, with the button still selected, enter the name “Play” at the top then go down to the OSC tab, uncheck the “Auto” button, and provide a name for this control of: /Play
  
-![CSI Phone Remote Play Button](https://i.imgur.com/bmq4IpV.png)
+![CSI Phone Remote Play Button](https://i.imgur.com/JvW7dRN.png)
 
 10.	Now right click a blank area and select “Label H.” 
 11.	Drag this label over the middle of our button. 
