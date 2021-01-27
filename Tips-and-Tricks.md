@@ -19,11 +19,11 @@ Did you know that you can use modifiers on your displays? Here is an example whe
      Shift+DisplayLower|                MCUTrackPanDisplay
 ```
 
-## You Can Chain Actions For CSI Macros
+## You Can Chain Actions For CSI "Macros"
 Want to run a few actions in a set sequence? Just create multiple lines in your .zon files with the actions in the order you want. CSI will trigger each action in the order from the .zon file similar to running a custom action (or macro). In this example, holding select will 1) select the track, 2) toggle the mixer setting to show/hide children in folders (which would only apply if a parent folder track), and 3) toggle VCA spill (which would only apply if a VCA master track).
 
 ```
      Hold+Select|                       TrackUniqueSelect
-     Hold+Select|                       Reaper 41665                            //Mixer: Toggle show tracks in folders in mixer
+     Hold+Select|                       Reaper 41665             //Mixer: Toggle show tracks in folders in mixer
      Hold+Select|                       TrackToggleVCASpill
 ```
