@@ -22,6 +22,7 @@ If you find something out of date, either comment to let us know, or even better
   * [[Modifiers]]
   * [[Navigators]]
   * [[Invoking Multiple Actions]]
+* [[Tips and Tricks|Tips-and-Tricks]]
 * Step By Step Guides
   * [[Setting Up Your Phone or Tablet as an OSC Device in CSI ]]
   * [[How To: Creating a Touch OSC Template, .ost File, and Zone for Use in CSI]]
