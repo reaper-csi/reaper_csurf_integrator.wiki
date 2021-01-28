@@ -27,3 +27,12 @@ Want to run a few actions in a set sequence? Just create multiple lines in your 
      Hold+Select|                       Reaper 41665             //Mixer: Toggle show tracks in folders in mixer
      Hold+Select|                       TrackToggleVCASpill
 ```
+
+## Run the "Refresh All Surfaces" Reaper Action to Refresh Your CSI Config and Test Changes
+When you're modifying .zon files with Reaper open, CSI needs to rescan the changes. The most efficient way to do this (i.e. without needing to close and restart Reaper) is to run the Reaper action:
+
+```
+Control surface: Refresh all surfaces
+```
+
+...this will allow CSI's parser to rescan your .zon files. Just remember to actually save the changes to your .zon files before you run it (speaking from experience)!
