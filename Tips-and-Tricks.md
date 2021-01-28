@@ -28,7 +28,7 @@ Want to run a few actions in a set sequence? Just create multiple lines in your 
      Hold+Select|                       TrackToggleVCASpill
 ```
 
-## Run the "Refresh All Surfaces" Reaper Action to Refresh Your CSI Config and Test Changes
+## "Refresh All Surfaces" Reaper Action to Test Changes to Your .zon Files
 When you're modifying .zon files with Reaper open, CSI needs to rescan the changes. The most efficient way to do this (i.e. without needing to close and restart Reaper) is to run the Reaper action:
 
 ```
