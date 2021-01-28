@@ -29,7 +29,7 @@ Want to run a few actions in a set sequence? Just create multiple lines in your 
 ```
 
 ## "Refresh All Surfaces" Reaper Action to Test Changes to Your .zon Files
-When you're modifying .zon files with Reaper open, and want to check out the changes, CSI will need to rescan the files. The most efficient way to do this (i.e. without needing to close and restart Reaper) is to run the Reaper action:
+If you're creating or modifying .zon files with Reaper open, and want to check out the changes, CSI will need to rescan the files. The most efficient way to do this (i.e. without needing to close and restart Reaper) is to run the Reaper action:
 
 ```
 Control surface: Refresh all surfaces
