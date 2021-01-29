@@ -29,12 +29,20 @@ WidgetEnd
 ```
 RotaryA1
 ```
-is the name we give this encoder control source.
+The name we give this encoder control source.
+
 
 ```
-MFTEncoder   b0 00 7f [ < 3f 3e 3d 3c 3b 3a 39 38 36 33 2f > 41 42 43 44 45 46 47 48 4a 4d 51 ]
+MFTEncoder
 ```
-Describes the data it sends.
+The message generator.
+
+
+```
+b0 00 7f
+```
+
+The data it sends.
 
 To know what to place in the three bytes afer the _MFTEncoder_ statement, you can easily look at the data the encoder sends by using MIDI monitor software, such as Midi OX for Windows or an equivalent tool for OSX or Linux. The first two bytes will always be identical for each encoder. The third byte is always the data. CSI expects the value **7F** in the widget description.
 
