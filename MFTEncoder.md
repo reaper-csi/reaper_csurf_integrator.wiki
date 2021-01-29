@@ -40,6 +40,12 @@ To know what to place in the three bytes afer the _MFTEncoder_ statement, you ca
 ```
 This describes the acceleration values the encoder can send and whether they represent an increase in value or decrease for the intended parameter. 
 
+```
+FB_Fader7Bit b0 00 7f
+```
+The feedback generated from the value of the parmeter being controlled. The Midi Fighter Twister expects 7-bit midi data for the value, on the same channel (0 as midi data counts midi channels from 0 to 15) and for the save CC value ( 00 in this case). 7f is a place holder.
+
+
 With the message generator in place in the MST file, the zone file will make proper use of this data.
 
 # Using MFTEncoder data in a ZONE file
