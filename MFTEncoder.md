@@ -71,7 +71,7 @@ RotaryA1 FXParam 0 "Thresh" [ 0<0.8 (0.001,0.001,0.001,0.001,0.002,0.002,0.002,0
 
 ```0``` - the first parameter is to be controlled. Parameters are counted starting with zero.
 
-```"Thresh"``` - a name we can arbitraily call this parameter. It is optional.
+```"Thresh"``` - a name we can arbitrarily call this parameter. It is optional but useful to keep them apart.
 
 ```[ ]``` - encloses any range and acceleration handling
 
