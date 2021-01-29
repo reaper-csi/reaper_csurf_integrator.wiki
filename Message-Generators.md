@@ -6,6 +6,7 @@ Message Generators allow you to define what MIDI messages the surface sends to C
 * [[Fader14Bit]] - like [[Fader7Bit]], but has a larger (or more fine grained) set of values.
 * [[Encoders]] - unlike the Faders, an Encoder sends a relative value (increase/decrease) 
 * [[MFTEncoder]] - encoders specific to the Midi Fighter Twister
+
 The general pattern here is to use the [[MIDI Monitor]] to observe what values are sent when your widget is manipulated. So for example, when I press one of the buttons on my controller I see this:
 
 [[images/MIDIMonitor.png]]
