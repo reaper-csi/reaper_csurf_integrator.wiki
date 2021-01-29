@@ -61,6 +61,8 @@ With the message generator in place in the MST file, the zone file will make pro
 
 # Using MFTEncoder data in a ZONE file
 ## FX Zones
+Using encoders in general is described in great detail on the [[Encoders]] page.
+
 An example
 ```
 RotaryA1 FXParam 0 "Thresh" [ 0<0.8 (0.001,0.001,0.001,0.001,0.002,0.002,0.002,0.003,0.003,0.004,0.004) ]
