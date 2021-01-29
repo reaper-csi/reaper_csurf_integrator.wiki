@@ -26,7 +26,10 @@ Widget RotaryA1
 WidgetEnd
 ```
 ***
-RotaryA1 is the name we give this encoder control source.
+```
+RotaryA1
+```
+is the name we give this encoder control source.
 
 ```
 MFTEncoder   b0 00 7f [ < 3f 3e 3d 3c 3b 3a 39 38 36 33 2f > 41 42 43 44 45 46 47 48 4a 4d 51 ]
