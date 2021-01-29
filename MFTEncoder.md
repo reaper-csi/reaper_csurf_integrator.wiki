@@ -75,8 +75,10 @@ RotaryA1 FXParam 0 "Thresh" [ 0<0.8 (0.001,0.001,0.001,0.001,0.002,0.002,0.002,0
 
 ```[ ]``` - encloses any range and acceleration handling
 
-```0<0.8``` - the value of the parameter should stay between 0 and 0.8. All VST/AU/VST3/LV2 plugin parameters usually go from 0 to 1.0. The plugin may present them differently but that's what goes on in the background.
+```0<0.8``` - the value of the parameter should stay between 0 and 0.8. All VST/AU/VST3/LV2 plugin parameters usually go from 0 to 1.0. The plugin may present them differently but that's what goes on in the background. This is optional. Without such a range statement CSI will assume a range of 0 to 1.0.
 
 ```(0.001,0.001,0.001,0.001,0.002,0.002,0.002,0.003,0.003,0.004,0.004)```
 This assigns a step value for each acceleration value for either direction described in the MFTEncoder widget in the MST file. There are 11 values described for the left turning on the knob and 11 values for the right turning on the knob. Thus we need to provide 11 values in this zone file.
 At this time the minimum step value is 0.001. This may change in the future.
+
+The step values assignemnt for each acceleration value is optional. If none is provided, a default step value is used.
