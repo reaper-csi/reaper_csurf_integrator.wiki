@@ -12,7 +12,7 @@ You can find the most recent version of CSI here: https://stash.reaper.fm/v/4063
 7. Scroll down to the bottom and click on Control/OSC/web.
 8. In the window click on "Add" (a new window will open).
 9. Click on the empty dropdown beside "control surface mode" and select Control Surface Integrator - this will now show the settings for CSI. If Control Surface Integrator is not visible, you might have to install the Microsoft Visual C++ 2019 runtime [32bit](https://aka.ms/vs/16/release/VC_redist.x86.exe) | [64bit](https://aka.ms/vs/16/release/VC_redist.x64.exe) and restart Reaper.
-10. There is a default Page ("HomePage") already defined to get you started.
+10. There is a default Page ("HomePage") already defined to get you started. Click on the word HomePage to activate the page and see the contents.
 11. Click "Add Midi", "Add OSC", or "Add EuCon". -- see more detailed instructions for EuCon below.
 12. Enter the number of channels on your surface -- e.g. MCU has 8 channels
 13. Enter the number of Sends you would like to display -- must be no more than number of channels -- e.g. for MCU 8 Sends is maximum.
