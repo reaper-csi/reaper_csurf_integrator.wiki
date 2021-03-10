@@ -32,19 +32,20 @@ If you're already running a 1.x release of CSI or later **and currently have a w
 Unless instructed otherwise, updates usually involve no more than copying over the .dll or dylib to the appropriate UserPlugins folder. 
 
 ## EuCon Installation
-1. With Reaper closed, install the reaper_csurf_eucon dylib/dll to the same location as the reaper_csurf_integrator.dylib/dll (e.g. UserPlugins\) 
-2. Start Reaper, and setup CSI as outlined above [this is a pre-condition for Eucon to work, so do the above first]
-3. Now navigate to your CSI preferences and click Add Eucon
-4. Enter the number of channels you'd like to make available (e.g. if your typical project size is around 40 tracks, maybe select 48 tracks here to leave yourself some extra channels - if you added too many channels you will be wasting resources. Think of this like purchasing a console where you're custom ordering a fixed number of channels. You can always change it mid-session if necessary)
-5. Enter the number of Sends and FX you would like to have available, as above if you choose too many you will be wasting resources, the default for both is 8.
-6. Click OK to save the surface. Should look like this (ignore the other devices in my setup)...
+1. You can find the most recent version of CSI EuCon support here: https://stash.reaper.fm/v/37947/reaper_csurf_EuCon.zip -- for Catalina, Big Sur, etc., you will need a signed version: https://stash.reaper.fm/v/41218/reaper_csurf_eucon.dylib.zip
+2. With Reaper closed, install the reaper_csurf_eucon dylib/dll to the same location as the reaper_csurf_integrator.dylib/dll (e.g. UserPlugins\) 
+3. Start Reaper, and setup CSI as outlined above [this is a pre-condition for Eucon to work, so do the above first]
+4. Now navigate to your CSI preferences and click Add Eucon
+5. Enter the number of channels you'd like to make available (e.g. if your typical project size is around 40 tracks, maybe select 48 tracks here to leave yourself some extra channels - if you added too many channels you will be wasting resources. Think of this like purchasing a console where you're custom ordering a fixed number of channels. You can always change it mid-session if necessary)
+6. Enter the number of Sends and FX you would like to have available, as above if you choose too many you will be wasting resources, the default for both is 8.
+7. Click OK to save the surface. Should look like this (ignore the other devices in my setup)...
 
 ![Eucon device in CSI setup](https://i.imgur.com/Zs9ZOiX.png)
 
-7. Now close out the CSI preferences...
-8. Go back to Reaper's main Preferences -> Control/OSC/Web screen
-9. Click Add
-10. Select Eucon from the dropdown and click ok to save. Should look like something this...
+8. Now close out the CSI preferences...
+9. Go back to Reaper's main Preferences -> Control/OSC/Web screen
+10. Click Add
+11. Select Eucon from the dropdown and click ok to save. Should look like something this...
 
 ![Eucon added to Control/OSC/Web preferences](https://i.imgur.com/MM9mz4h.png)
 
