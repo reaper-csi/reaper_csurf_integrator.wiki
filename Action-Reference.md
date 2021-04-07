@@ -67,7 +67,7 @@
 
 ### Navigation
 * [[TrackBank]]
-* [[TogglePin|Pinning]] 
+* [[TogglePin|TogglePin-(Pinning-Tacks)]] 
 * [[ToggleScrollLink]]
 * [[ForceScrollLink]]
 * [[NextPage]]
