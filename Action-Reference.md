@@ -61,7 +61,7 @@
 * [[MapFocusedFXToWidgets]] 
 * [[MapSelectedTrackFXToWidgets]]
 * [[MapSelectedTrackFXToMenu]] 
-* [[GoFXSlot]]
+* [[GoFXSlot|MapSelectedTrackFXToMenu]]
 * [[FXGainReductionMeter]]
 
 
