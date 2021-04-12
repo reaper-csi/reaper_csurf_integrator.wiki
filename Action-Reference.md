@@ -54,7 +54,7 @@
 * [[FXNameDisplay|FX Parameter Mapping Actions#FXParamValueDisplay]] 
 * [[FXParamNameDisplay|FX Parameter Mapping Actions#FXParamNameDisplay]] 
 * [[FXParamValueDisplay|FX Parameter Mapping Actions#FXParamValueDisplay]] 
-* [[FXMenuNameDisplay]]
+* [[FXMenuNameDisplay|MapSelectedTrackFXToMenu]]
 * [[FocusedFXParam]]
 * [[FocusedFXParamNameDisplay|FocusedFXParam#focusedfxparamnamedisplay-and-focusedfxparamvaluedisplay]]
 * [[FocusedFXParamValueDisplay|FocusedFXParam#focusedfxparamnamedisplay-and-focusedfxparamvaluedisplay]]
