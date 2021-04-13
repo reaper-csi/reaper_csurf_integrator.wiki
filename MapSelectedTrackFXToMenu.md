@@ -10,7 +10,7 @@ ZoneEnd
 
 Now, you need to also add the FXMenu zone in your surface .zon file as well. Note: FXMenu is a special type of zone and do not rename it.
 
-This is what a typical MCU FXMenu zone looks like. The upper display will show the name of the FX in each slot of the selected track. Pressing the corresponding RotaryPush will engage the .zon for that FXSlot via the GoFXSlot action. 
+This is what a typical MCU FXMenu zone looks like. The upper display will show the name of the FX in each slot of the selected track. Pressing the corresponding RotaryPush will engage the fx.zon for that FXSlot via the GoFXSlot action. GoFXSlot says "for this track, activate whatever FX Zone (e.g. Pro-C_fabfilter.zon) is located at this slot."  
 
 ```
 Zone "FXMenu"
