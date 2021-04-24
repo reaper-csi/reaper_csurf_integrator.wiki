@@ -36,3 +36,19 @@ Control surface: Refresh all surfaces
 ```
 
 ...this will allow CSI's parser to rescan your .zon files. Just remember to actually save the changes to your .zon files before you run it (speaking from experience)!
+
+## Cycling Through Hardware Inputs From Your Control Surface
+Nos402 from the Reaper forums posted this trick which allows you to set the hardware input on your channel using SWS Cycle Actions. To do this, first setup a new SWS Cycle Action that looks like the one shown below:
+
+![](https://i.imgur.com/4YF68mH.png)
+
+Save that cycle action, and locate it in Reaper's Action List. Select it and Copy the Command ID. Now, we just have to add it to your [surface].zon file inside a zone with a selected track navigator similar to what's shown below. In my case, I'm using a one channel surface and have this linked to the Control modifier when used with the RecordArm button. Your Cycle Action number will likely differ than mine so be sure to copy yours from the Reaper Action List:
+
+```
+Zone "SelectedChannel"
+     SelectedTrackNavigator
+     Control+RecordArm1                 Reaper _S&M_CYCLACTION_12
+ZoneEnd
+```
+
+That's it!
