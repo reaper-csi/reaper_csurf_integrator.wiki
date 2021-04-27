@@ -57,7 +57,7 @@ Widget RotaryA1
 WidgetEnd
 ```
 
-# Custom Parameter Ranges, Deltas, and Acceleration
+# Zone File Custom Parameter Ranges, Deltas, and Acceleration
 CSI now also allows you to customize the parameter ranges for a given control, how quickly an encoder will step through a parameter (the delta), and even customize the acceleration curve for an encoder. All on a per-parameter basis!
 
 ## Default Range, Default Step Size, Default Acceleration
