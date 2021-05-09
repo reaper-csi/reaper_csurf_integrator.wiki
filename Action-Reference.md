@@ -67,6 +67,9 @@
 
 ### Navigation
 * [[TrackBank]]
+* [[SendSlotBank]]
+* [[ReceiveSlotBank]]
+* [[FXMenuSlotBank]]
 * [[TogglePin|TogglePin-(Pinning-Tacks)]] 
 * [[ToggleScrollLink]]
 * [[ForceScrollLink]]
