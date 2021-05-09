@@ -48,6 +48,18 @@
 * [[TrackSendPrePostDisplay]]
 * [[MapSelectedTrackSendsToWidgets]]
 
+### Track Receives
+* [[TrackReceiveVolume]]
+* [[TrackReceivePan]]
+* [[TrackReceiveMute]]
+* [[TrackReceivePrePost]] 
+* [[TrackReceiveInvertPolarity]] 
+* [[TrackReceiveNameDisplay]] 
+* [[TrackReceiveVolumeDisplay]]
+* [[TrackReceivePanDisplay]]
+* [[TrackReceivePrePostDisplay]]
+* [[MapSelectedTrackReceivesToWidgets]]
+
 ### FX
 * [[FXParam|FX Parameter Mapping Actions#FXParam]] 
 * [[FXParamRelative]] 
