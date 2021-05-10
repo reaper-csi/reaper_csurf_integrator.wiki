@@ -33,6 +33,7 @@ If you find something out of date, either comment to let us know, or even better
   * [EpicSound's BCF 2000 Video](https://youtu.be/aFIC9A_MwY0)
   * [Navelpluisje's BCF 2000 config files](https://navelpluisje.github.io/reapinger-bcf2000/)
   * [UNdark's download, install, configure video](https://www.youtube.com/watch?v=U7idVWp7WV0)
+  * [UNdark's FX video](https://www.youtube.com/watch?v=dOyxuHGOuS4)
   * [My configuration](https://github.com/malcolmgroves/reaper_csi)
   * [Some config files courtesy siniarch](https://siniarch.wixsite.com/csiconfigfiles)
 * [Recent Doc Changes](/GeoffAWaddington/reaper_csurf_integrator/wiki/_history)
