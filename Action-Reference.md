@@ -115,6 +115,15 @@
 * [[EuConTrackSendVolumeDisplay|EuCon]]
 * [[EuConTrackSendPanDisplay|EuCon]]
 * [[EuConTrackSendPrePostDisplay|EuCon]]
+* [[TrackReceiveVolumeDB|EuCon]]
+* [[TrackReceivePanPercent|EuCon]]
+* [[EuConTrackReceiveMute|EuCon]]
+* [[EuConTrackReceiveInvertPolarity|EuCon]]
+* [[EuConTrackReceivePrePost|EuCon]]
+* [[EuConTrackReceiveNameDisplay|EuCon]]
+* [[EuConTrackReceiveVolumeDisplay|EuCon]]
+* [[EuConTrackReceivePanDisplay|EuCon]]
+* [[EuConTrackReceivePrePostDisplay|EuCon]]
 * [[EuConTimeDisplay|EuCon]]
 
 ### Other
