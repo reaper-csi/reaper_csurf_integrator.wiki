@@ -47,6 +47,7 @@
 * [[TrackSendPanDisplay]]
 * [[TrackSendPrePostDisplay]]
 * [[MapSelectedTrackSendsToWidgets]]
+* [[UnmapSelectedTrackSendsFromWidgets]]
 
 ### Track Receives
 * [[TrackReceiveVolume]]
@@ -59,6 +60,7 @@
 * [[TrackReceivePanDisplay]]
 * [[TrackReceivePrePostDisplay]]
 * [[MapSelectedTrackReceivesToWidgets]]
+* [[UnmapSelectedTrackReceivesFromWidgets]]
 
 ### FX
 * [[FXParam|FX Parameter Mapping Actions#FXParam]] 
@@ -73,6 +75,9 @@
 * [[MapFocusedFXToWidgets]] 
 * [[MapSelectedTrackFXToWidgets]]
 * [[MapSelectedTrackFXToMenu]] 
+* [[UnmapFocusedFXFromWidgets]] 
+* [[UnmapSelectedTrackFXFromWidgets]]
+* [[UnmapSelectedTrackFXFromMenu]] 
 * [[GoFXSlot|MapSelectedTrackFXToMenu]]
 * [[FXGainReductionMeter]]
 
