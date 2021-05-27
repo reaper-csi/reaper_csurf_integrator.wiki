@@ -84,6 +84,7 @@
 
 ### Navigation
 * [[TrackBank]]
+* [[SelectedTrackBank]]
 * [[SendSlotBank]]
 * [[ReceiveSlotBank]]
 * [[FXMenuSlotBank]]
