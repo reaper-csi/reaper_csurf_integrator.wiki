@@ -24,6 +24,7 @@
 * [[TrackRangeSelect|TrackSelect]]
 * [[TrackSolo]]
 * [[TrackMute]]
+* [[TrackInvertPolarity]]
 * [[TrackRecordArm]]
 * [[TrackNameDisplay]]
 * [[TrackVolumeDisplay]]
