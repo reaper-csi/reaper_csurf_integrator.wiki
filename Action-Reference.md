@@ -96,6 +96,10 @@
 * [[GoPage]]
 * [[GoZone]]
 * [[PageNameDisplay]]
+* [[SetBroadcastGoZone]]
+* [[SetReceiveGoZone]]
+* [[SetBroadcastGoFXSlot]]
+* [[ SetReceiveGoFXSlot]]
 
 ### VCA
 * [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
