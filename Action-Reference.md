@@ -100,7 +100,15 @@
 * [[SetBroadcastGoZone]]
 * [[SetReceiveGoZone]]
 * [[SetBroadcastGoFXSlot]]
-* [[ SetReceiveGoFXSlot]]
+* [[SetReceiveGoFXSlot]]
+* [[SetBroadcastMapSelectedTrackSendsToWidgets]]
+* [[SetReceiveMapSelectedTrackSendsToWidgets]]
+* [[SetBroadcastMapSelectedTrackReceivesToWidgets]]
+* [[SetReceiveMapSelectedTrackReceivesToWidgets]]
+* [[SetBroadcastMapSelectedTrackFXToWidgets]]
+* [[SetReceiveMapSelectedTrackFXToWidgets]]
+* [[SetBroadcastMapSelectedTrackFXToMenu]]
+* [[SetReceiveMapSelectedTrackFXToMenu]]
 
 ### VCA
 * [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
