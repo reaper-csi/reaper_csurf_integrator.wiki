@@ -95,6 +95,7 @@
 * [[NextPage]]
 * [[GoPage]]
 * [[GoZone]]
+* [[GoSubZone]]
 * [[PageNameDisplay]]
 * [[SetBroadcastGoZone]]
 * [[SetReceiveGoZone]]
