@@ -62,6 +62,8 @@ Zone "Send"
 ZoneEnd
 ```` 
 
+## ReceiveNavigator
+
 ````
 Zone "Receive"
     ReceiveNavigator
