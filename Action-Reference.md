@@ -51,17 +51,17 @@
 * [[UnmapSelectedTrackSendsFromWidgets]]
 
 ### Track Receives
-* [[TrackReceiveVolume]]
-* [[TrackReceivePan]]
-* [[TrackReceiveMute]]
-* [[TrackReceivePrePost]] 
-* [[TrackReceiveInvertPolarity]] 
-* [[TrackReceiveNameDisplay]] 
-* [[TrackReceiveVolumeDisplay]]
-* [[TrackReceivePanDisplay]]
-* [[TrackReceivePrePostDisplay]]
-* [[MapSelectedTrackReceivesToWidgets]]
-* [[UnmapSelectedTrackReceivesFromWidgets]]
+* [[TrackReceiveVolume|Track-Receive-Mapping#track-receives]]
+* [[TrackReceivePan|Track-Receive-Mapping#track-receives]]
+* [[TrackReceiveMute|Track-Receive-Mapping#track-receives]]
+* [[TrackReceivePrePost|Track-Receive-Mapping#track-receives]] 
+* [[TrackReceiveInvertPolarity|Track-Receive-Mapping#track-receives]] 
+* [[TrackReceiveNameDisplay|Track-Receive-Mapping#track-receives]] 
+* [[TrackReceiveVolumeDisplay|Track-Receive-Mapping#track-receives]]
+* [[TrackReceivePanDisplay|Track-Receive-Mapping#track-receives]]
+* [[TrackReceivePrePostDisplay|Track-Receive-Mapping#track-receives]]
+* [[MapSelectedTrackReceivesToWidgets|Track-Receive-Mapping#track-receives]]
+* [[UnmapSelectedTrackReceivesFromWidgets|Track-Receive-Mapping#track-receives]]
 
 ### FX
 * [[FXParam|FX Parameter Mapping Actions#FXParam]] 
