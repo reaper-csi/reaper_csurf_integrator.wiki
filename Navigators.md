@@ -62,6 +62,16 @@ Zone "Send"
 ZoneEnd
 ```` 
 
+````
+Zone "Receive"
+    ReceiveNavigator
+    DisplayUpper|               Track ReceiveNameDisplay
+    DisplayLower|               Track ReceiveVolumeDisplay
+    Mute|                       TrackReceiveMute
+    Fader|                      TrackReceiveVolume
+ZoneEnd
+```` 
+
 ## FXMenuNavigator
 
 ````
