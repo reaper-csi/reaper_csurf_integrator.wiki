@@ -67,8 +67,8 @@ ZoneEnd
 ````
 Zone "Receive"
     ReceiveNavigator
-    DisplayUpper|               Track ReceiveNameDisplay
-    DisplayLower|               Track ReceiveVolumeDisplay
+    DisplayUpper|               TrackReceiveNameDisplay
+    DisplayLower|               TrackReceiveVolumeDisplay
     Mute|                       TrackReceiveMute
     Fader|                      TrackReceiveVolume
 ZoneEnd
