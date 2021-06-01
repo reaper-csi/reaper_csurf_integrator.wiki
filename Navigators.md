@@ -16,6 +16,7 @@ Well, the answer depends on which Navigator we associate with the Zone:
 * MasterTrackNavigator
 * FocusedFxNavigator - See [[MapFocusedFXToWidgets]] for details
 * SendNavigator
+* ReceiveNavigator
 * FXMenuNavigator
 
 ## SelectedTrackNavigator
