@@ -20,7 +20,7 @@ SomeButton UnmapSelectedTrackReceivesFromWidgets
 ```
 
 ## Receive Zone Example
-A Receive zone requires a "ReceiveNavigator" and mused be named "Receive" [exactly]. A typical example of a Receive zone is shown below.
+A Receive zone requires a "ReceiveNavigator" and the zone must be named "Receive" [exactly]. A typical example of a Receive zone is shown below.
 ```
 Zone "Receive"
     ReceiveNavigator
