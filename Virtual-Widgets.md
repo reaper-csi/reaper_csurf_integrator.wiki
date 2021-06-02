@@ -6,7 +6,7 @@ These are called Virtual Widgets.
 
 We don't have to define them in our MST files, as they are not coming from a control surface. We just need to use them in our zone files like any other Widget.
 
-ChannelTouch Widgets use number of Channels form config to figure out how many ChannelTouch Widgets to make, e.g. Channel1 - Channel8.
+The number of Channels from config is used to figure out how many ChannelTouch Widgets to make, e.g. Channel1 - Channel8.
 
 The Virtual Widgets currently defined are:
 * OnTrackSelection - fires when a track is selected in Reaper. 
