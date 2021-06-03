@@ -157,6 +157,7 @@
 * [[Option|Modifiers]]
 * [[Control|Modifiers]]
 * [[Alt|Modifiers]]
+* [[FaderTouch|Modifiers]]
 * [[InvertFB|Modifiers]]
 * [[Hold|Modifiers]]
 
