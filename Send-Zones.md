@@ -36,7 +36,7 @@ Or, if you'd want to manually unmap the sends, you could assign the Unmap action
 ## Send Zone Example
 **Note:** Sends are a special type of zone so your send zone must be named "Send" (exactly) and must use the SendNavigator as shown below. Sends will then engage for the selected track in Reaper.
 
-Here's an example of a typical MCU send zone...
+Here's an example of a typical MCU send zone.
 ```
 Zone "Send"
      SendNavigator
@@ -50,7 +50,7 @@ ZoneEnd
 ```
 
 ## Send Actions
-The available receive actions are shown below.
+The available send zone actions are shown below.
 ```
 TrackSendVolume
 TrackSendPan
