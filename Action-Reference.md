@@ -38,17 +38,17 @@
 * [[TrackOutputMeterMaxPeakLR]]
 
 ### Track Sends
-* [[TrackSendVolume]]
-* [[TrackSendPan]]
-* [[TrackSendMute]]
-* [[TrackSendPrePost]] 
-* [[TrackSendInvertPolarity]] 
-* [[TrackSendNameDisplay]] 
-* [[TrackSendVolumeDisplay]]
-* [[TrackSendPanDisplay]]
-* [[TrackSendPrePostDisplay]]
-* [[MapSelectedTrackSendsToWidgets]]
-* [[UnmapSelectedTrackSendsFromWidgets]]
+* [[TrackSendVolume|Send-Zones#send-actions]]
+* [[TrackSendPan|Send-Zones#send-actions]]
+* [[TrackSendMute|Send-Zones#send-actions]]
+* [[TrackSendPrePost|Send-Zones#send-actions]]
+* [[TrackSendInvertPolarity|Send-Zones#send-actions]]
+* [[TrackSendNameDisplay|Send-Zones#send-actions]]
+* [[TrackSendVolumeDisplay|Send-Zones#send-actions]]
+* [[TrackSendPanDisplay|Send-Zones#send-actions]]
+* [[TrackSendPrePostDisplay|Send-Zones#send-actions]]
+* [[MapSelectedTrackSendsToWidgets|Send-Zones#send-mapping-and-unmapping]]
+* [[UnmapSelectedTrackSendsFromWidgets|Send-Zones#send-mapping-and-unmapping]]
 
 ### Track Receives
 * [[TrackReceiveVolume|Track-Receive-Mapping#track-receives]]
