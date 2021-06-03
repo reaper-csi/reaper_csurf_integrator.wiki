@@ -11,7 +11,7 @@ Zone "Buttons"
 ZoneEnd
 ```
 
-Or...
+Or, if you want the act of selecting a track to automatically map your sends, you could set that up like this...
 ```
 Zone Home
      IncludedZones
