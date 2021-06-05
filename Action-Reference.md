@@ -49,6 +49,8 @@
 * [[TrackSendPrePostDisplay|Send-Zones#send-actions]]
 * [[MapSelectedTrackSendsToWidgets|Send-Zones#send-mapping-and-unmapping]]
 * [[UnmapSelectedTrackSendsFromWidgets|Send-Zones#send-mapping-and-unmapping]]
+* [[MapTrackSendsSlotToWidgets|Send-Zones#send-mapping-and-unmapping]]
+* [[UnmapTrackSendsSlotFromWidgets|Send-Zones#send-mapping-and-unmapping]]
 
 ### Track Receives
 * [[TrackReceiveVolume|Track-Receive-Mapping#track-receives]]
@@ -62,6 +64,8 @@
 * [[TrackReceivePrePostDisplay|Track-Receive-Mapping#track-receives]]
 * [[MapSelectedTrackReceivesToWidgets|Track-Receive-Mapping#track-receives]]
 * [[UnmapSelectedTrackReceivesFromWidgets|Track-Receive-Mapping#track-receives]]
+* [[MapTrackReceivesSlotToWidgets|Track-Receive-Mapping#track-receives]]
+* [[UnmapTrackReceivesSlotFromWidgets|Track-Receive-Mapping#track-receives]]
 
 ### FX
 * [[FXParam|FX Parameter Mapping Actions#FXParam]] 
@@ -74,11 +78,13 @@
 * [[FocusedFXParamNameDisplay|FocusedFXParam#focusedfxparamnamedisplay-and-focusedfxparamvaluedisplay]]
 * [[FocusedFXParamValueDisplay|FocusedFXParam#focusedfxparamnamedisplay-and-focusedfxparamvaluedisplay]]
 * [[MapFocusedFXToWidgets]] 
-* [[MapSelectedTrackFXToWidgets]]
-* [[MapSelectedTrackFXToMenu]] 
 * [[UnmapFocusedFXFromWidgets]] 
-* [[UnmapSelectedTrackFXFromWidgets]]
+* [[MapSelectedTrackFXToWidgets]]
 * [[UnmapSelectedTrackFXFromMenu]] 
+* [[MapSelectedTrackFXToMenu]] 
+* [[UnmapSelectedTrackFXFromMenu]] 
+* [[MapTrackFXMenusSlotToWidgets]] 
+* [[UnmapTrackFXMenusSlotFromWidgets]] 
 * [[GoFXSlot|MapSelectedTrackFXToMenu]]
 * [[FXGainReductionMeter]]
 
@@ -109,6 +115,12 @@
 * [[SetReceiveMapSelectedTrackFXToWidgets]]
 * [[SetBroadcastMapSelectedTrackFXToMenu]]
 * [[SetReceiveMapSelectedTrackFXToMenu]]
+* [[SetBroadcastMapTrackSendsSlotToWidgets]]
+* [[SetReceiveMapTrackSendsSlotToWidgets]]
+* [[SetBroadcastMapTrackReceivesSlotToWidgets]]
+* [[SetReceiveMapTrackReceivesSlotToWidgets]]
+* [[SetBroadcastMapTrackFXMenusSlotToWidgets]]
+* [[SetReceiveMapTrackFXMenusSlotToWidgets]]
 
 ### VCA
 * [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
