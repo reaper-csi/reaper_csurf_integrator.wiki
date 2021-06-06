@@ -21,6 +21,9 @@ Well, the answer depends on which Navigator we associate with the Zone:
 * SendSlotNavigator
 * ReceiveSlotNavigator
 * FXMenuSlotNavigator
+* SelectedTrackSendSlotNavigator
+* SelectedTrackReceiveSlotNavigator
+* SelectedTrackFXSlotNavigator
 
 ## SelectedTrackNavigator
 ````
