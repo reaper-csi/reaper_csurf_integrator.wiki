@@ -51,6 +51,8 @@
 * [[UnmapSelectedTrackSendsFromWidgets|Send-Zones#send-mapping-and-unmapping]]
 * [[MapTrackSendsSlotToWidgets|Send-Zones#send-mapping-and-unmapping]]
 * [[UnmapTrackSendsSlotFromWidgets|Send-Zones#send-mapping-and-unmapping]]
+* [[MapSelectedTrackSendsSlotToWidgets|Send-Zones#send-mapping-and-unmapping]]
+* [[UnmapSelectedTrackSendsSlotFromWidgets|Send-Zones#send-mapping-and-unmapping]]
 
 ### Track Receives
 * [[TrackReceiveVolume|Track-Receive-Mapping#track-receives]]
@@ -66,6 +68,8 @@
 * [[UnmapSelectedTrackReceivesFromWidgets|Track-Receive-Mapping#track-receives]]
 * [[MapTrackReceivesSlotToWidgets|Track-Receive-Mapping#track-receives]]
 * [[UnmapTrackReceivesSlotFromWidgets|Track-Receive-Mapping#track-receives]]
+* [[MapSelectedTrackReceivesSlotToWidgets|Track-Receive-Mapping#track-receives]]
+* [[UnmapSelectedTrackReceivesSlotFromWidgets|Track-Receive-Mapping#track-receives]]
 
 ### FX
 * [[FXParam|FX Parameter Mapping Actions#FXParam]] 
@@ -85,6 +89,8 @@
 * [[UnmapSelectedTrackFXFromMenu]] 
 * [[MapTrackFXMenusSlotToWidgets]] 
 * [[UnmapTrackFXMenusSlotFromWidgets]] 
+* [[MapSelectedTrackFXSlotToWidgets]] 
+* [[UnmapSelectedTrackFXSlotFromWidgets]] 
 * [[GoFXSlot|MapSelectedTrackFXToMenu]]
 * [[FXGainReductionMeter]]
 
