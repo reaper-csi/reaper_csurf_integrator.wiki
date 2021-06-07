@@ -23,7 +23,6 @@ Well, the answer depends on which Navigator we associate with the Zone:
 * FXMenuSlotNavigator
 * SelectedTrackSendSlotNavigator
 * SelectedTrackReceiveSlotNavigator
-* SelectedTrackFXSlotNavigator
 
 ## SelectedTrackNavigator
 ````
