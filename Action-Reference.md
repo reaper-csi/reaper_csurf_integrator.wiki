@@ -89,8 +89,6 @@
 * [[UnmapSelectedTrackFXFromMenu]] 
 * [[MapTrackFXMenusSlotToWidgets]] 
 * [[UnmapTrackFXMenusSlotFromWidgets]] 
-* [[MapSelectedTrackFXSlotToWidgets]] 
-* [[UnmapSelectedTrackFXSlotFromWidgets]] 
 * [[GoFXSlot|MapSelectedTrackFXToMenu]]
 * [[FXGainReductionMeter]]
 
