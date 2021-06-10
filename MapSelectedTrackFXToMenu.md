@@ -16,7 +16,7 @@ This is what a typical MCU FXMenu zone looks like. The upper display will show t
 Zone "FXMenu"
     FXMenuNavigator
     DisplayUpper|               FXMenuNameDisplay
-    RotaryPush|                 GoFXSlot
+    RotaryPush|                 GoFXSlot |
 ZoneEnd
 ```
 
