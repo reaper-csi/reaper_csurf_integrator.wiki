@@ -17,12 +17,12 @@ Well, the answer depends on which Navigator we associate with the Zone:
 * TrackNavigator
 * MasterTrackNavigator
 * FocusedFxNavigator - See [[MapFocusedFXToWidgets]] for details
-* SendNavigator
-* ReceiveNavigator
-* FXMenuNavigator
-* SendSlotNavigator
-* ReceiveSlotNavigator
-* FXMenuSlotNavigator
+* SelectedTrackSendNavigator
+* SelectedTrackReceiveNavigator
+* SelectedTrackFXMenuNavigator
+* TrackSendSlotNavigator
+* TrackReceiveSlotNavigator
+* TrackFXMenuSlotNavigator
 * SelectedTrackSendSlotNavigator
 * SelectedTrackReceiveSlotNavigator
 
