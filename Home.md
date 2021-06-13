@@ -8,6 +8,7 @@ If you find something out of date, either comment to let us know, or even better
 
 * [[Installation]]
   * [[Updating CSI|Installation#Installing CSI Updates]]
+  * [[Eucon Installation|Installation#eucon-installation]]
   * [[CSI.INI]]
 * [[Conceptual Overview]]
 * [[Defining Control Surface Capabilities]]
