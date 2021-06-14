@@ -52,3 +52,27 @@ ZoneEnd
 ```
 
 That's it!
+
+## Centering Pan and FX Input/Output Gain Parameters
+You can use stepped parameters, or rather, a single-step parameter to center your pans or reset things like input/output gain on plugins. In the below example, I've got Input and Output Gain (plugin parameters 27 and 28 respectively) mapped to widgets RotaryB5 and B6 respectively. Now, in case I ever move them by accident or want to quickly reset them back to 0db, I'm utilizing the RotaryPush press with a single-step value of "[ 0.5 ]" to center the Input and Output gain parameters of this plugin.
+
+```
+DisplayUpperB5 FXParamNameDisplay 27 "Input"
+DisplayLowerB5 FXParamValueDisplay 27 
+RotaryB5 FXParam 27
+RotaryPushB5 FXParam 27 [ 0.5 ]
+Property+RotaryPushB5 NoFeedback   
+/  
+DisplayUpperB6 FXParamNameDisplay 28 "Output"
+DisplayLowerB6 FXParamValueDisplay 28 
+RotaryB6 FXParam 28
+RotaryPushB6 FXParam 28 [ 0.5 ]
+```
+
+The same would work for pan as shown below...
+```
+Rotary|               TrackPan
+Shift+RotaryPush|     TrackPan [ 0.5 ]
+```
+
+...this tip could of course be expanded to any plugin parameter.
