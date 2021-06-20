@@ -35,6 +35,7 @@ If you find something out of date, either comment to let us know, or even better
   * [Navelpluisje's BCF 2000 config files](https://navelpluisje.github.io/reapinger-bcf2000/)
   * [UNdark's download, install, configure video](https://www.youtube.com/watch?v=U7idVWp7WV0)
   * [UNdark's FX video](https://www.youtube.com/watch?v=dOyxuHGOuS4)
+  * [Another great UNdark FX video](https://www.youtube.com/watch?v=7Rt-iAnuP9o)
   * [My configuration](https://github.com/malcolmgroves/reaper_csi)
   * [Some config files courtesy siniarch](https://siniarch.wixsite.com/csiconfigfiles)
 * [Recent Doc Changes](/GeoffAWaddington/reaper_csurf_integrator/wiki/_history)
