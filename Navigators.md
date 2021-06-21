@@ -13,18 +13,7 @@ EndZone
 Well, the answer depends on which Navigator we associate with the Zone:
 
 ## Available Navigators
-* TrackNavigator
-* TrackSendSlotNavigator
-* TrackReceiveSlotNavigator
-* TrackFXMenuSlotNavigator
-* MasterTrackNavigator
-* FocusedFxNavigator - See [[MapFocusedFXToWidgets]] for details
-* SelectedTrackNavigator
-* SelectedTrackSendNavigator
-* SelectedTrackReceiveNavigator
-* SelectedTrackFXMenuNavigator
-* SelectedTrackSendSlotNavigator
-* SelectedTrackReceiveSlotNavigator
+![img](https://imgur.com/USwSnEE.png)
 
 ## SelectedTrackNavigator
 ````
