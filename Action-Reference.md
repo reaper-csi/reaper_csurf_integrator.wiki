@@ -132,10 +132,10 @@
 * [[ToggleVCAMode |VCA's-and-VCA-Spill#togglevcamode]]
 
 ### Automation
-* [[TrackAutoMode]]
-* [[GlobalAutoMode]]
-* [[CycleTrackAutoMode]]
-* [[TrackAutoModeDisplay]]
+* [[TrackAutoMode|Automation-Actions#trackautomode]]
+* [[GlobalAutoMode|Automation-Actions#globalautomode]]
+* [[CycleTrackAutoMode|Automation-Actions#cycletrackautomode]]
+* [[TrackAutoModeDisplay|Automation-Actions#trackautomodedisplay]]
 
 ### EuCon Specific
 * [[TrackVolumeDB|EuCon]]
