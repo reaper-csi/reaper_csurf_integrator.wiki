@@ -46,38 +46,4 @@ EndZone
 
 Alternatively, using a MasterTrackNavigator means all those same actions act in the context of the Master Track. TrackVolume, TrackPan, etc will all affect the Master Track, regardless of which tracks are selected.
 
-## SendNavigator
-
-````
-Zone "Send"
-    SendNavigator
-    DisplayUpper|               TrackSendNameDisplay
-    DisplayLower|               TrackSendVolumeDisplay
-    Mute|                       TrackSendMute
-    Fader|                      TrackSendVolume
-ZoneEnd
-```` 
-
-## ReceiveNavigator
-
-````
-Zone "Receive"
-    ReceiveNavigator
-    DisplayUpper|               TrackReceiveNameDisplay
-    DisplayLower|               TrackReceiveVolumeDisplay
-    Mute|                       TrackReceiveMute
-    Fader|                      TrackReceiveVolume
-ZoneEnd
-```` 
-
-## FXMenuNavigator
-
-````
-Zone "FXMenu"
-    FXMenuNavigator
-    DisplayUpper|               FXMenuNameDisplay
-    DisplayLower|               NoAction
-    Rotary|                     NoAction
-    RotaryPush|                 GoFXSlot
-ZoneEnd
-````
+See the table above for the Send/Receive/FX Navigator variations
