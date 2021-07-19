@@ -15,7 +15,7 @@ WidgetEnd
 Also, make sure you specify Left (0) and Right (1) in the.zon file.
 
 ```` 
-Zone "MasterTrack|"
+Zone "MasterTrack"
 MasterTRackNavigator
     MasterChannelMeterLeft TrackOutputMeter  0
     MasterChannelMeterRight TrackOutputMeter  1
