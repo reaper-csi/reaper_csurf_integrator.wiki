@@ -130,18 +130,16 @@ WidgetEnd
 
 ```
 
-## Step 4. Create a Zone Folder and .Zon File
-Now we need to tell CSI what to do with this new device by creating a zone folder and .zon file.
+## Step 4. Create a Zone Folder and .zon Files
+Now we need to tell CSI what to do with this new device by creating a Zone folder and .zon files.
 
 •	Create a new sub-folder under CSI\Zones for your device (Example: CSI\Zones\TouchOSC Remote)
 
 •	Open up a Text Editor
 
-•	Use standard CSI syntax for creating a zone file with 3 buttons, and a SelectedTrackNavigator zone with a Fader, Rotary, and Display.
+•	Use standard CSI syntax for creating zone files 
 
-•	Save this as a .zon folder in your new folder
-
-Your .zon file should look like this…
+Your .zon files should look like this -- they are shown together below but each Zone is in its own file …
 ```
 Zone Home
      IncludedZones
