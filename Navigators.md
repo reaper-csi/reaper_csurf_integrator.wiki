@@ -83,6 +83,100 @@ Zone "TrackReceiveSlot"
 ZoneEnd
 ```
 
+## TrackFXMenuSlotNavigator
+Navigate FX Menu slots for each channel on your surface (e.g. slot 1 on Channel 1, slot 1 on Channel 2, slot 1 on channel 3). Use the appropriate slot bank action to see the next set of FX Menu slots.  
+
+```
+Zone "TrackFXMenuSlot"
+     TrackFXMenuSlotNavigator
+     DisplayUpper|      TrackNameDisplay
+     DisplayLower|      FXNameDisplay
+     RotaryPush|        GoFXSlot
+     BankLeft           FXMenuSlotBank "-1"
+     BankRight          FXMenuSlotBank "1"
+ZoneEnd
+```
+
+## SelectedTrackSendNavigator
+Selected channel's sends  mapped across surface channels (e.g. slot 1 for selected track, slot 2 for selected track). Select a different track to see that track's sends.
+
+```
+Zone "SelectedTrackSend"
+     SelectedTrackSendNavigator
+     DisplayUpper|	TrackSendNameDisplay
+     DisplayLower|	TrackSendVolumeDisplay
+     Rotary|            TrackSendVolume
+ZoneEnd
+```
+
+## SelectedTrackReceiveNavigator
+Selected channel's receives mapped across surface channels (e.g. slot 1 for selected track, slot 2 for selected track). Select a different track to see that track's receives.
+
+```
+Zone "SelectedTrackReceive"
+     SelectedTrackReceiveNavigator
+     DisplayUpper|	TrackReceiveNameDisplay
+     DisplayLower|	TrackReceiveVolumeDisplay
+     RotaryE|           TrackReceiveVolume
+ZoneEnd
+```
+
+## SelectedTrackFXMenuNavigator
+Selected channel's FX Menu mapped across surface channels (e.g. slot 1 for selected track, slot 2 for selected track).
+
+```
+Zone "SelectedTrackFXMenu"
+    SelectedTrackFXMenuNavigator
+    DisplayUpper|               FXMenuNameDisplay
+    RotaryPushA|                GoFXSlot
+ZoneEnd
+```
+
+## SelectedTrackSendSlotNavigator
+Navigate up/down Selected Track Send Slots. This is particularly useful for single fader surfaces where you've got one fader and one menu, but still want to be able to use that fader or rotary to control sends. Use the appropriate SendSlotBank action to navigate sends.
+
+```
+Zone "SelectedTrackSendSlot"
+     SelectedTrackSendSlotNavigator
+     DisplayUpper1                      TrackNameDisplay
+     DisplayLower1                      TrackSendNameDisplay
+     Fader1Touch+DisplayLower1          TrackSendVolumeDisplay
+     Fader1                             TrackSendVolume
+     Mute1                              TrackSendMute
+     Rotary1                            TrackSendPan
+     BankLeft                           SendSlotBank -1
+     BankRight                          SendSlotBank 1
+ZoneEnd
+```
+
+## SelectedTrackReceiveSlotNavigator
+Navigate up/down Selected Track Receive Slots. This is particularly useful for single fader surfaces where you've got one fader and one menu, but still want to be able to use that fader or rotary to control receives. Use the appropriate ReceiveSlotBank action to navigate receives.
+
+```
+Zone "SelectedTrackReceiveSlot"
+     SelectedTrackReceiveSlotNavigator
+     DisplayUpper1                      TrackNameDisplay
+     DisplayLower1                      TrackReceiveNameDisplay
+     Fader1Touch+DisplayLower1          TrackReceiveVolumeDisplay
+     Fader1                             TrackReceiveVolume
+     Mute1                              TrackReceiveMute
+     Rotary1                            TrackReceivePan
+     BankLeft                           ReceiveSlotBank -1
+     BankRight                          ReceiveSlotBank 1
+ZoneEnd
+```
+
+## FocusedFXNavigator
+Use this navigator for mapping FX when they gain focus in Reaper. See [MapFocusedFXToWidgets](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/MapFocusedFXToWidgets) for more details.
+
+```
+Zone "VST: SPL Transient Designer Plus (Plugin Alliance)"
+FocusedFXNavigator 
+     RotaryA1 FXParam 2 "Attack"
+     RotaryA2 FXParam 3 "Sustain"
+ZoneEnd
+```
+
 ## MasterTrackNavigator
 ````
 Zone “MyWidgets”
