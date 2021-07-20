@@ -179,11 +179,11 @@ ZoneEnd
 ```
 
 ## MasterTrackNavigator
+Using a MasterTrackNavigator means all those same actions act in the context of the Master Track. TrackVolume, TrackPan, etc will all affect the Master Track, regardless of which tracks are selected.
+
 ````
 Zone “MyWidgets”
     MasterTrackNavigator
     Fader TrackVolume
 EndZone
 ````
-
-Alternatively, using a MasterTrackNavigator means all those same actions act in the context of the Master Track. TrackVolume, TrackPan, etc will all affect the Master Track, regardless of which tracks are selected.
