@@ -15,19 +15,20 @@ Well, the answer depends on which Navigator we associate with the Zone:
 ## Available Navigators
 The full list of available navigators in CSI is as follows:
 
+ 
+* [TrackNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#tracknavigator)
+* [SelectedTrackNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtracknavigator)
+* [TrackSendSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#tracksendslotnavigator)
+* [TrackReceiveSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#trackreceiveslotnavigator)
+* [TrackFXMenuSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#trackfxmenuslotnavigator)
+* [SelectedTrackSendNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtracksendnavigator)
+* [SelectedTrackReceiveNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackreceivenavigator)
+* [SelectedTrackFXMenuNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackfxmenunavigator)
+* [SelectedTrackSendSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtracksendslotnavigator)
+* [SelectedTrackReceiveSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackreceiveslotnavigator)
+* [FocusedFXNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#focusedfxnavigator)
+* [MasterTrackNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#mastertracknavigator)
 
-[TrackNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#tracknavigator)
-[SelectedTrackNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtracknavigator)
-[TrackSendSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#tracksendslotnavigator)
-[TrackReceiveSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#trackreceiveslotnavigator)
-[TrackFXMenuSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#trackfxmenuslotnavigator)
-[SelectedTrackSendNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtracksendnavigator)
-[SelectedTrackReceiveNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackreceivenavigator)
-[SelectedTrackFXMenuNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackfxmenunavigator)
-[SelectedTrackSendSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtracksendslotnavigator)
-[SelectedTrackReceiveSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackreceiveslotnavigator)
-[FocusedFXNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#focusedfxnavigator)
-[MasterTrackNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#mastertracknavigator)
 
 The below chart (view in a new tab to see full screen) is meant to help provide a quick reference guide for each navigator and how/when to use them.
 ![img](https://imgur.com/USwSnEE.png)
