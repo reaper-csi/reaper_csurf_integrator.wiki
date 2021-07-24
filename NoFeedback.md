@@ -15,11 +15,11 @@ This very same approach also works with modifiers as shown below:
 
 ```
 Zone "Buttons"
-     Marker                             Reaper 40171     // Insert marker at current or edit position
-     Property+Marker                    NoFeedback       // Turns off feedback
-     Option+Marker                      Reaper 40173     // Go to next marker or project end
-     Property+Option+Marker             NoFeedback       // Turns off feedback	
-     Shift+Marker                       Reaper 40172     // Go to previous marker or project start
-     Property+Shift+Marker              NoFeedback       // Turns off feedback
+     Marker                     Reaper 40171     // Insert marker at current or edit position
+     Property+Marker            NoFeedback       // Turns off feedback
+     Option+Marker              Reaper 40173     // Go to next marker or project end
+     Property+Option+Marker     NoFeedback       // Turns off feedback	
+     Shift+Marker               Reaper 40172     // Go to previous marker or project start
+     Property+Shift+Marker      NoFeedback       // Turns off feedback
 ZoneEnd
 ```
