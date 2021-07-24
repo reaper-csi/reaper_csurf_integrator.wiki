@@ -157,13 +157,13 @@
 * [[NoFeedback]]
 
 ## Modifiers
-* [[Shift|Modifiers]]
-* [[Option|Modifiers]]
-* [[Control|Modifiers]]
-* [[Alt|Modifiers]]
-* [[Touch|Modifiers]]
-* [[InvertFB|Modifiers]]
-* [[Hold|Modifiers]]
+* [[Shift|Modifiers#global-modifiers]]
+* [[Option|Modifiers#global-modifiers]]
+* [[Control|Modifiers#global-modifiers]]
+* [[Alt|Modifiers#global-modifiers]]
+* [[Touch|Modifiers#touch]]
+* [[InvertFB|Modifiers#invertfb]]
+* [[Hold|ModifiersModifiers#hold]]
 
 
 
