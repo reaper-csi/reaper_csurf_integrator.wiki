@@ -71,6 +71,49 @@ etc., but note that Shift+Control is the same as Control+Shift
 
 ## Built-in Modifiers
 
+### Touch
+Touch messages can be used to tell CSI "when I'm touching this parameter, do this other thing." But Touch is a special kind of modifier in that a few things need to exist for it to work. 
+
+First, you need a control surface that's capable of sending Touch and Touch Release messages for a given control. Examples: fader touch messages on an MCU device, rotary touch messages on a Eucon surface, or an OSC parameter set to work with touch messages. If you have a surface that supports touch message for certain controls, you need to define the touch messages in your .mst/.ost files. Here is an example using an MCU's fader1.
+
+```
+Widget Fader1
+	Fader14Bit e0 7f 7f
+	FB_Fader14Bit e0 7f 7f
+	Touch 90 68 7f 90 68 00
+WidgetEnd
+```
+
+Now you need to actually create the touch modifier. The modifier name is not actually "touch." The syntax for a touch modifier is **[WidgetName]Touch**. So the widget name in the above example was Fader1. So the modifier name for the touch message is:
+
+```
+Fader1Touch+DisplayLower1
+```
+
+Which in the context of a SelectedTrackNavigator could allow us to do something like this where the track pan display always appears on the lower display, unless you're actually touching the fader, at which point, the track volume display will appear in the lower display.
+
+```
+Zone "SelectedChannel"
+     SelectedTrackNavigator
+     DisplayUpper1                      TrackNameDisplay
+     DisplayLower1                      TrackPanDisplay
+     Fader1Touch+DisplayLower1          TrackVolumeDisplay
+     Fader1                             TrackVolume
+ZoneEnd
+```
+
+Touch modifiers also work with the | character in a TrackNavigator context if you want all channels in the .zon to respond similarly. Here's the same zone as above with a TrackNavigator. Notice that the modifier is now **Fader|Touch**.
+
+```
+Zone "Channel"
+     TrackNavigator
+     DisplayUpper|                      TrackNameDisplay
+     DisplayLower|                      TrackPanDisplay
+     Fader|Touch+DisplayLower|          TrackVolumeDisplay
+     Fader|                             TrackVolume
+ZoneEnd
+```
+
 ### InvertFB 
 Up is down, down is up, on is off, and off is on. Example: Reaper EQ FX bypass On means control surface EQ Active light should be Off.
 
