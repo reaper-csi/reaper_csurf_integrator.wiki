@@ -154,6 +154,7 @@
 * [[FixedTextDisplay]]
 * [[FixedRGBColourDisplay]]
 * [[ClearAllSolo]]
+* [[NoFeedback]]
 
 ## Modifiers
 * [[Shift|Modifiers]]
