@@ -163,7 +163,7 @@
 * [[Alt|Modifiers#global-modifiers]]
 * [[Touch|Modifiers#touch]]
 * [[InvertFB|Modifiers#invertfb]]
-* [[Hold|ModifiersModifiers#hold]]
+* [[Hold|Modifiers#hold]]
 
 
 
