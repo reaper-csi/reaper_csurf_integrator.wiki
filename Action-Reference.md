@@ -161,7 +161,7 @@
 * [[Option|Modifiers]]
 * [[Control|Modifiers]]
 * [[Alt|Modifiers]]
-* [[FaderTouch|Modifiers]]
+* [[Touch|Modifiers]]
 * [[InvertFB|Modifiers]]
 * [[Hold|Modifiers]]
 
