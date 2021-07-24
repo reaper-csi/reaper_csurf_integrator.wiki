@@ -84,7 +84,7 @@ Widget Fader1
 WidgetEnd
 ```
 
-Now you need to actually create the touch modifier. The modifier name is not actually "touch." The syntax for a touch modifier is **[WidgetName]Touch**. So the widget name in the above example was Fader1. So the modifier name for the touch message is:
+Next, you will need to actually create the touch modifier in your .zon file. The modifier name is not actually **Touch**; it's variable. The syntax for a touch modifier is **[WidgetName]Touch**. So the widget name in the above example was Fader1 and therefore, the modifier name for the touch message is:
 
 ```
 Fader1Touch+DisplayLower1
