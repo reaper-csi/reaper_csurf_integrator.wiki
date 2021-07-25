@@ -8,6 +8,8 @@ As of CSI version 1.1, there are 2 different types of FXMenu zones to choose fro
 
 **TrackFXMenuSlot** is best used when you have a multiple channel surface, but you only want to see FX Slot for the channel that corresponds to the track navigator. Example: you have an 8 channel MCU type device. Using the TrackFXMenuSlot will show you FXMenu Slot #1 for channels 1-8. If you want to see the FX loaded in FXMenu Slot #2, you will use FXMenuSlotBank action to navigate to the next slot, at which point, you'll be looking at FXMenu Slot #2 for channels 1-8. You setup the number of tracks in the CSI device preferences.
 
+**Pre-condition for both zone types:** the FX still need to be mapped with their own fx.zon files and those .zon files would need to use the SelectedTrackNavigator. See [FX Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/FX-Zones) for details on how to create fx.zon files.
+
 ## FXMenu Mapping and Unmapping Actions
 Depending on the type of FXMenu zone you are creating, you will need to create a CSI action to map the FXMenus. 
 
