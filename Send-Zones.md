@@ -9,7 +9,7 @@ As of CSI version 1.1, there are 3 different type of Send zones to choose from d
 
 **TrackSendSlot** is best used when you have a multiple channel surface, but you only want to see sends for the channel that corresponds to the track navigator. Example: you have an 8 channel MCU type device. Using the TrackSendSlot will show you Send Slot #1 for channels 1-8. If you want to see the send loaded in Send Slot #2, you will use SendSlotBank action to navigate to the next slot, at which point, you'll be looking at Send Slot #2 for channels 1-8. You setup the number of tracks in the CSI device preferences.
 
-**SelectedTrackSendSlot** works best with single fader surfaces like the X-Touch One or Presonus FaderPort 2. This allows you to control sends from the Selected Channel by using the SendSlotBank action. In this use-case, you would setup 1 sein the CSI device preferences.
+**SelectedTrackSendSlot** works best with single fader surfaces like the Behringer X-Touch One or Presonus FaderPort 2. This allows you to control sends from the Selected Channel by using the SendSlotBank action to navigate from send slot to send slot. In this use-case, you would setup 1 sein the CSI device preferences.
 
 ## Send Mapping and Unmapping Actions
 Depending on the type of send zone you are creating, you will need to create a CSI action to map the sends. 
