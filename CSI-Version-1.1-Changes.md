@@ -1,4 +1,4 @@
-CSI v1.1 was a very large change that introduced a whole lot of great new features and also some mandatory changes to zone files. If you're upgrading from a prior CSI 1.0 setup, you will need to make some changes to your .zon files to get things working in CSI 1.1. This section will outline the changes at a high level, with links for additional information.
+CSI v1.1 was a very large update that introduced a whole lot of great new features, some mandatory changes to zone files, and some performance and under the hood updates. If you're upgrading from a prior CSI 1.0 setup, you will need to make some changes to your .zon files to get things working in CSI 1.1. This section will outline the changes at a high level, with links for additional information.
 
 ## Changes in Version 1.1
 The changes in CSI 1.1 include:
