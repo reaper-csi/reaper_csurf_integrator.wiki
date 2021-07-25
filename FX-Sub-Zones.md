@@ -68,4 +68,3 @@ RotaryA4 FXParam 41 "HF Lim Dry Amt"
 /
 ZoneEnd
 ```
-**Note:** Only the initial [plugin].zon should include a navigator. Do not include a navigator in any Sub Zones.
