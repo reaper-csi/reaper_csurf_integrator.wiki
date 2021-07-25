@@ -15,7 +15,7 @@ In this example, I've mapped Limiter 6 GE from Tokyo Dawn Labs across 3 differen
 
 I have dedicated banking buttons on my surface (BankA, BankB, and BankC) that I will use to switch between each zone. You can see that each zone includes the GoZone  action to jump to the other Banks. You could of course assign different buttons to switch between zones.
 
-First file: VST__TDR_Limiter_6_GE__Tokyo_Dawn_Labs_.zon
+First file: **VST__TDR_Limiter_6_GE__Tokyo_Dawn_Labs_.zon**
 ```
 Zone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)" "Limiter6 GE"
 SelectedTrackNavigator
