@@ -1,26 +1,60 @@
-# Send Zones
-You can use CSI to create zones for any Sends on the selected track in Reaper. The idea with Send zones is that you'd use them on a multi-display+fader surface, and sends 1 through 8 on the actively selected track would cascade from channels 1 through 8 on your surface. So display 1 would show send slot 1 for the selected track, and you could use fader 1 to control the send level, and so on for Display 2 and fader 2 for send slot 2, etc. 
+## Three Different Send Zone Types
+As of CSI version 1.1, there are 3 different type of Send zones to choose from depending on your particular needs, workflow, and surface. They are:
 
-**Note:** You'll have to setup the number of Sends (example: I have 8 faders I want to map up to 8 sends to) in your CSI Device Preferences.
+* SelectedTrackSend
+* TrackSendSlot
+* SelectedTrackSendSlot
 
-## Send Mapping and Unmapping
-The CSI action MapSelectedTrackSendsToWidgets needs to be assigned to a widget (e.g. a button on your surface) or virtual widget (e.g. OnTrackSelection) to engage the sends. 
+SelectedTrackSend is best used when you have a surface with multiple channels and you want to map out the sends on the selected track, across those various channels. Example: you have an 8 channel MCU type device. Using a SelectedTrackSend zone will allow you to control up to 8 sends from the selected channel on each of the surface's channels. You setup the number of sends in the CSI device preferences.
+
+TrackSendSlot is best used when you have a multiple channel surface, but you only want to see sends for the channel that corresponds to the track navigator. Example: you have an 8 channel MCU type device. Using the TrackSendSlot will show you Send Slot #1 for channels 1-8. If you want to see the send loaded in Send Slot #2, you will use SendSlotBank action to navigate to the next slot, at which point, you'll be looking at Send Slot #2 for channels 1-8. You setup the number of tracks in the CSI device preferences.
+
+SelectedTrackSendSlot works best with single fader surfaces like the X-Touch One or Presonus FaderPort 2. This allows you to control sends from the Selected Channel by using the SendSlotBank action. In this use-case, you would setup 1 sein the CSI device preferences.
+
+## Send Mapping and Unmapping Actions
+Depending on the type of send zone you are creating, you will need to create a CSI action to map the sends. 
+
+SelectedTrackSend uses the CSI action **MapSelectedTrackSendsToWidgets** for mapping. 
+
+TrackSendSlot uses the CSI action **MapTrackSendsSlotToWidgets** for mapping.
+
+SelectedTrackSendSlot uses the CSI action **MapSelectedTrackSendsSlotToWidgets** for mapping.
+
+Each of those has a corresponding Unmap action.
+
+## Activating a Send Map
+You can activate the send map one of three ways. First, you can assign the mapping action above to a button like this...
 ```
 Zone "Buttons"
       Send     MapSelectedTrackSendsToWidgets
 ZoneEnd
 ```
 
-Or, if you want the act of selecting a track to automatically map your sends, you could set that up like this...
+Or, if you want the act of selecting a track to automatically map your sends (works with SelectedTrackSend and SelectedTrackSendSlot), you could set that up in your Home zone like this...
 ```
 Zone Home
-     IncludedZones
      OnTrackSelection MapSelectedTrackSendsToWidgets
+     IncludedZones
+          "Buttons"
+          "SelectedTrack"
      IncludedZonesEnd
 ZoneEnd
 ```
 
-Then you'll also need a GoZone "Home" somewhere in your surface zone file to un-map sends and get back Home.
+Or, if you can dedicate a portion of your surface to sends and always want them to appear as part of your Home zone, you can simply add the send zone to the IncludedZones like this...
+```
+Zone Home
+     OnTrackSelection MapSelectedTrackSendsToWidgets
+     IncludedZones
+          "Buttons"
+          "Channel"
+          "SelectedTrackSend"
+     IncludedZonesEnd
+ZoneEnd
+```
+
+## Unmapping Send Zones
+Assuming the Send zone does not live in your Home zone, you'll also need a GoZone "Home" somewhere in your surface zone file to un-map sends and get back Home.
 ```
 Zone "Buttons"
      Send        MapSelectedTrackSendsToWidgets
@@ -46,6 +80,38 @@ Zone "SelectedTrackSend"
      Fader|                             TrackSendVolume
      Rotary|                            TrackSendPan
      RotaryPush|                        NoAction
+ZoneEnd
+```
+
+## TrackSendSlot Zone Example
+**Note:** TrackSendSlot zones are a special type of zone so your send zone must be named "TrackSendSlot" (exactly) and must use the TrackSendSlotNavigator as shown below. 
+
+Here's an example of a typical TrackSendSlot zone.
+```
+Zone "TrackSendSlot"
+     TrackSendSlotNavigator
+     DisplayUpper|      TrackSendNameDisplay
+     DisplayLower|      TrackSendVolumeDisplay
+     Fader|             TraclSendVolume
+     BankLeft           SendSlotBank "-1"
+     BankRight          SendSlotBank "1"
+ZoneEnd
+```
+
+## SelectedTrackSendSlotNavigator Zone Example
+**Note:** SelectedTrackSendSlot zones are a special type of zone so your send zone must be named "SelectedTrackSendSlot" (exactly) and must use the SelectedTrackSendSlotNavigator as shown below. 
+
+```
+Zone "SelectedTrackSendSlot"
+     SelectedTrackSendSlotNavigator
+     DisplayUpper1                      TrackNameDisplay
+     DisplayLower1                      TrackSendNameDisplay
+     Fader1Touch+DisplayLower1          TrackSendVolumeDisplay
+     Fader1                             TrackSendVolume
+     Mute1                              TrackSendMute
+     Rotary1                            TrackSendPan
+     BankLeft                           SendSlotBank -1
+     BankRight                          SendSlotBank 1
 ZoneEnd
 ```
 
