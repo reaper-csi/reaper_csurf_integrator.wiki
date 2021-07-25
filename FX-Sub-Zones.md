@@ -8,12 +8,12 @@ For FX Sub Zones to work you basically need a few key elements:
 
 3. Instructions in the initial fx.zon file about which SubZones are to be included. See the "SubZones" and "SubZonesEnd" section in the example below.
 
-4. GoZone actions in all of the .zon files so CSI knows how to move from zone to zone.
+4. GoSubZone actions in all of the .zon files so CSI knows how to move from zone to zone.
 
 ## Example
 In this example, I've mapped Limiter 6 GE from Tokyo Dawn Labs across 3 different zones. The primary [plugin].zon has the Compressor controls, the first Sub Zone has the Peak Limiter controls, and the second Sub Zone has the High Frequency Limiter, Clip and Output controls.
 
-I have dedicated banking buttons on my surface (BankA, BankB, and BankC) that I will use to switch between each zone. You can see that each zone includes the GoZone  action to jump to the other Banks. You could of course assign different buttons to switch between zones.
+I have dedicated banking buttons on my surface (BankA, BankB, and BankC) that I will use to switch between each zone. You can see that each zone includes the GoSubZone  action to jump to the other Banks. You could of course assign different buttons to switch between zones.
 
 First file: **VST__TDR_Limiter_6_GE__Tokyo_Dawn_Labs_.zon**
 ```
