@@ -1,4 +1,4 @@
-CSI v1.1 introduced a whole lot of great new features and also some mandatory changes. If you're upgrading from a prior CSI 1.0 setup, you will need to make some changes to your .zon files to get things working in CSI 1.1. This section will outline the changes at a high level, with links for additional information.
+CSI v1.1 was a very large change that introduced a whole lot of great new features and also some mandatory changes to zone files. If you're upgrading from a prior CSI 1.0 setup, you will need to make some changes to your .zon files to get things working in CSI 1.1. This section will outline the changes at a high level, with links for additional information.
 
 ## Changes in Version 1.1
 The changes in CSI 1.1 include:
@@ -16,6 +16,9 @@ The changes in CSI 1.1 include:
 * [New CSI Action: NoFeedback](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/NoFeedback)
 *  [Added ability to broadcast and receive zone changes and mapping actions to and from different surfaces](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Broadcast-and-Receive-Actions)
 * FX zones now support SubZones
+* General performance improvements around loading times with large projects and large number of FX files
+* Under the hood changes to how widgets are assigned during zone changes to improve reliability
+* Improvements to FocusedFX handling
 
 ## Mandatory Changes if Upgrading From CSI v1.0
 Looking at the list above, there are only a small number of mandatory changes that anyone upgrading from CSI v1.0 will need to make to their files to seamlessly upgrade to CSI 1.1. Just to specifically call those out they are:
