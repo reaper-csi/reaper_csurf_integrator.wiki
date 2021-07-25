@@ -106,7 +106,7 @@
 * [[NextPage]]
 * [[GoPage]]
 * [[GoZone]]
-* [[GoSubZone]]
+* [[GoSubZone|FX-Sub-Zones]]
 * [[PageNameDisplay]]
 * [[SetBroadcastGoZone|Broadcast-and-Receive-Actions]]
 * [[SetReceiveGoZone|Broadcast-and-Receive-Actions]]
