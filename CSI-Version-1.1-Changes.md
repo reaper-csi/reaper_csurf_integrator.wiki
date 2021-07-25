@@ -18,7 +18,7 @@ The changes in CSI 1.1 include:
 * FX zones now support SubZones
 * General performance improvements around loading times with large projects and large number of FX files
 * Under the hood changes to how widgets are assigned during zone changes to improve reliability
-* Improvements to FocusedFX handling
+* Improvements to FocusedFX handling after loss of focus
 
 ## Mandatory Changes if Upgrading From CSI v1.0
 Looking at the list above, there are only a small number of mandatory changes that anyone upgrading from CSI v1.0 will need to make to their files to seamlessly upgrade to CSI 1.1. Just to specifically call those out they are:
