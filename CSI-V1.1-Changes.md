@@ -1,0 +1,17 @@
+CSI v1.1 introduced a lot of great new features and some important changes. If you're upgrading from a prior CSI 1.0 setup, you will need to make some changes to your .zon files to get things working in CSI 1.1. This section will outline the changes at a high level.
+
+## Changes in Version 1.1
+The changes in CSI 1.1 include:
+
+* [One zone per .zon file](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Zones#one-zone-per-file-csi-11-and-up)
+* [SendNavigator is now called SelectedTrackSendNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtracksendnavigator)
+* [FXMenu is now called SelectedTrackFXMenuNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackfxmenunavigator)
+* [Added SelectedTrackReceiveNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackreceivenavigator)
+* [Added SelectedTrackSendSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtracksendslotnavigator)
+* [Added SelectedTrackReceiveSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackreceiveslotnavigator)
+* [Added TrackSendSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#tracksendslotnavigator)
+* [Added TrackReceiveSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#trackreceiveslotnavigator)
+* [Added TrackFXMenuSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#trackfxmenuslotnavigator)
+* [Reintroduced Touch Modifier](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Modifiers#touch)
+* [New CSI Action: NoFeedback](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/NoFeedback)
+* Added ability to broadcast and receive zone changes to and from different surfaces to keep them in sync
