@@ -24,9 +24,9 @@ SelectedTrackNavigator
 	  "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-2"
      SubZonesEnd
 /
-BankA         GoZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)" "Compressor"
-BankB         GoZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-1" "Peak Lim"
-BankC         GoZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-2" "HF Lim+Clip"
+BankA         GoSubZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)" "Compressor"
+BankB         GoSubZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-1" "Peak Lim"
+BankC         GoSubZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-2" "HF Lim+Clip"
 / 
 RotaryA1 FXParam 6 "Comp Thresh"
 RotaryA2 FXParam 8 "Comp Ratio" 
@@ -40,9 +40,9 @@ First Sub Zone file: **VST__TDR_Limiter_6_GE__Tokyo_Dawn_Labs_-1.zon**
 ```
 Zone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-1" "Peak Lim"
 /
-BankA         GoZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)" "Compressor"
-BankB         GoZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-1" "Peak Lim"
-BankC         GoZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-2" "HF Lim+Clip"
+BankA         GoSubZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)" "Compressor"
+BankB         GoSubZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-1" "Peak Lim"
+BankC         GoSubZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-2" "HF Lim+Clip"
 /  
 RotaryA1 FXParam 18 "Peak Lim Gain"
 RotaryA2 FXParam 20 "Peak Lim Thresh"
@@ -57,9 +57,9 @@ Second Sub Zone file: **VST__TDR_Limiter_6_GE__Tokyo_Dawn_Labs_-2.zon**
 ```
 Zone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-2" "HF Lim+Clip"
 /
-BankA         GoZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)"   "Compressor"
-BankB         GoZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-1" "Peak Limiter"
-BankC         GoZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-2" "HF Lim+Clip"
+BankA         GoSubZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)"   "Compressor"
+BankB         GoSubZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-1" "Peak Limiter"
+BankC         GoSubZone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-2" "HF Lim+Clip"
 /  
 RotaryA1 FXParam 34  "HF Lim Threshold"
 RotaryA2 FXParam 38 "HF Lim Frequency"
