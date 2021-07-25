@@ -90,13 +90,12 @@ ZoneEnd
 ## FXMenu Actions
 The available FXMenu actions are shown below.
 ```
-TrackFXMenuVolume
-TrackFXMenuPan
-TrackFXMenuMute
-TrackFXMenuPrePost
-TrackFXMenuInvertPolarity
-TrackFXMenuNameDisplay
-TrackFXMenuVolumeDisplay
-TrackFXMenuPanDisplay
-TrackFXMenuPrePostDisplay
+FXMenuNameDisplay
+MapSelectedTrackFXToMenu
+UnmapSelectedTrackFXFromMenu
+MapTrackFXMenusSlotToWidgets
+UnmapTrackFXMenusSlotFromWidgets
+GoFXSlot (used with SelectedTrackFXMenu)
+GoCurrentFXSlot (used with TrackFXMenuSlot)
+FXMenuSlotBank (used with TrackFXMenuSlot)
 ```
