@@ -6,7 +6,7 @@ It's ultimately a much more efficient way of controlling multiple send levels fe
 ## Three Different Receive Zone Types
 As of CSI version 1.1, there are 3 different type of Receive zones to choose from depending on your particular needs, workflow, and surface. They are:
 
-* SelectedTrackReceive (Note: prior to CSI version 1.1, this was the only type of Receive zone and simple called "Receive")
+* SelectedTrackReceive
 * TrackReceiveSlot
 * SelectedTrackReceiveSlot
 
