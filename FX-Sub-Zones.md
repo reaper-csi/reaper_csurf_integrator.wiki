@@ -36,8 +36,7 @@ RotaryA4 FXParam 10 "Comp Release"
 ZoneEnd
 ```
 
-First Sub Zone file: VST__TDR_Limiter_6_GE__Tokyo_Dawn_Labs_-1.zon
-**Note:** Only the initial [plugin].zon should include a navigator. Do not include a navigator in any Sub Zones.
+First Sub Zone file: **VST__TDR_Limiter_6_GE__Tokyo_Dawn_Labs_-1.zon**
 ```
 Zone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-1" "Peak Lim"
 /
@@ -52,9 +51,9 @@ RotaryA4 FXParam 26 "Peak Lim Release"
 /
 ZoneEnd
 ```
-
-Second Sub Zone file: VST__TDR_Limiter_6_GE__Tokyo_Dawn_Labs_-2.zon
 **Note:** Only the initial [plugin].zon should include a navigator. Do not include a navigator in any Sub Zones.
+
+Second Sub Zone file: **VST__TDR_Limiter_6_GE__Tokyo_Dawn_Labs_-2.zon**
 ```
 Zone "VST: TDR Limiter 6 GE (Tokyo Dawn Labs)-2" "HF Lim+Clip"
 /
@@ -69,3 +68,4 @@ RotaryA4 FXParam 41 "HF Lim Dry Amt"
 /
 ZoneEnd
 ```
+**Note:** Only the initial [plugin].zon should include a navigator. Do not include a navigator in any Sub Zones.
