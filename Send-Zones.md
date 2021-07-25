@@ -98,7 +98,7 @@ Zone "TrackSendSlot"
 ZoneEnd
 ```
 
-## SelectedTrackSendSlotNavigator Zone Example
+## SelectedTrackSendSlot Zone Example
 **Note:** SelectedTrackSendSlot zones are a special type of zone so your send zone must be named "SelectedTrackSendSlot" (exactly) and must use the SelectedTrackSendSlotNavigator as shown below. 
 
 ```
