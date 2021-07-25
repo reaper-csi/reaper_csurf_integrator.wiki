@@ -44,7 +44,6 @@ ZoneEnd
 Or, if you can dedicate a portion of your surface to sends and always want them to appear as part of your Home zone, you can simply add the send zone to the IncludedZones like this...
 ```
 Zone Home
-     OnTrackSelection MapSelectedTrackSendsToWidgets
      IncludedZones
           "Buttons"
           "Channel"
