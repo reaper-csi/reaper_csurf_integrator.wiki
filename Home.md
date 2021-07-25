@@ -20,6 +20,7 @@ If you find something out of date, either comment to let us know, or even better
 * [[Defining Control Surface Behaviour]]
   * [[Zones]]
   * [[Send Zones]]
+  * [[Receive Zones|Receive-Zones]]
   * [[FX Zones]]
   * [[Action Reference]]
   * [[Modifiers]]
