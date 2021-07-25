@@ -1,7 +1,7 @@
 ## Three Different Send Zone Types
 As of CSI version 1.1, there are 3 different type of Send zones to choose from depending on your particular needs, workflow, and surface. They are:
 
-* SelectedTrackSend
+* SelectedTrackSend (Note: prior to CSI version 1.1, this was the only type of Send zone and simple called "Send")
 * TrackSendSlot
 * SelectedTrackSendSlot
 
