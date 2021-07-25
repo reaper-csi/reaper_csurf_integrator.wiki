@@ -5,7 +5,7 @@ The changes in CSI 1.1 include:
 
 * [One zone per .zon file](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Zones#one-zone-per-file-csi-11-and-up)
 * [SendNavigator is now called SelectedTrackSendNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtracksendnavigator)
-* [FXMenu is now called SelectedTrackFXMenuNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackfxmenunavigator)
+* [FXMenuNavigator is now called SelectedTrackFXMenuNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackfxmenunavigator)
 * [Added SelectedTrackReceiveNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackreceivenavigator)
 * [Added SelectedTrackSendSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtracksendslotnavigator)
 * [Added SelectedTrackReceiveSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackreceiveslotnavigator)
