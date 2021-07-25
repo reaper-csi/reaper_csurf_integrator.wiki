@@ -11,6 +11,7 @@ If you find something out of date, either comment to let us know, or even better
   * [[Eucon Installation|Installation#eucon-installation]]
   * [[CSI.INI]]
 * [[CSI Version 1.1 Changes|CSI-Version-1.1-Changes]]
+  * [[Mandatory Changes if Upgrading from CSI v1.0|CSI-Version-1.1-Changes#mandatory-changes-if-upgrading-from-csi-v10
 * [[Conceptual Overview]]
 * [[Defining Control Surface Capabilities]]
   * [[Message Generators]]
