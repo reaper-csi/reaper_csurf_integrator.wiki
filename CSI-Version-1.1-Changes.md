@@ -14,7 +14,7 @@ The changes in CSI 1.1 include:
 * [Added TrackFXMenuSlotNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#trackfxmenuslotnavigator)
 * [Reintroduced Touch Modifier](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Modifiers#touch)
 * [New CSI Action: NoFeedback](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/NoFeedback)
-* Added ability to broadcast and receive zone changes to and from different surfaces to keep them in sync
+* [Added ability to broadcast and receive zone changes and mapping actions to and from different surfaces](Added ability to broadcast and receive zone changes to and from different surfaces to keep them in sync)
 * FX zones now support SubZones
 
 ## Mandatory Changes if Upgrading From CSI v1.0
