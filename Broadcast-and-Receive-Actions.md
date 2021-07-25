@@ -3,7 +3,7 @@ CSI version 1.1 introduced a series of Broadcast and Receive actions designed to
 ## Example 1: Using Broadcast and Receive Actions for GoZone messages
 Rather than explain each broadcast and receive action individually, let's get into some real-world examples. Let's say I want to broadcast any GoZone changes in surface #1 to surface #2, so that when I go "Home" on suface #1, surface #2 follows along.
 
-First, we have to tell one surface that "when CSI initializes, this surface will broadcast GoZone changes." We do that in our home.zon of surface #1 using a combination of the OnInitialization virtual widget, with the SetBroadcastGoZone action. So the home.zon for surface 1 would look something like this:
+First, we have to tell one surface that "when CSI initializes, this surface will broadcast GoZone changes." We do that in our home.zon of surface #1 using a combination of the OnInitialization [virtual widget](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Virtual-Widgets), with the SetBroadcastGoZone action. So the home.zon for surface 1 would look something like this:
 
 ```
 Zone "Home"
