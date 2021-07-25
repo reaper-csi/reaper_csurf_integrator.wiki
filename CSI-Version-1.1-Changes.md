@@ -15,7 +15,7 @@ The changes in CSI 1.1 include:
 * [Reintroduced Touch Modifier](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Modifiers#touch)
 * [New CSI Action: NoFeedback](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/NoFeedback)
 *  [Added ability to broadcast and receive zone changes and mapping actions to and from different surfaces](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Broadcast-and-Receive-Actions)
-* FX zones now support SubZones
+* [FX Zones can now support Sub Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/FX-Sub-Zones)
 * General performance improvements around loading times with large projects and large number of FX files
 * Under the hood changes to how widgets are assigned during zone changes to improve reliability
 * Improvements to FocusedFX handling after loss of focus
