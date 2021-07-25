@@ -21,6 +21,7 @@ If you find something out of date, either comment to let us know, or even better
   * [[Zones]]
   * [[Send Zones]]
   * [[Receive Zones|Receive-Zones]]
+  * [[FX Menu Zones|FXMenu-Zones]]
   * [[FX Zones]]
   * [[Action Reference]]
   * [[Modifiers]]
