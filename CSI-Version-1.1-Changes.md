@@ -24,7 +24,9 @@ The changes in CSI 1.1 include:
 Looking at the list above, there are only a small number of mandatory changes that anyone upgrading from CSI v1.0 will need to make to their files to seamlessly upgrade to CSI 1.1. Just to specifically call those out they are:
 
 * One zone per file
+
 * Any zones that used SendNavigator need the navigator renamed to SelectedTrackSendNavigator
   * The zone name also needs to change from Send to SelectedTrackSend
+
 * Any zones that used FXMenuNavigator need the navigator renamed to SelectedTrackFXMenuNavigator
   * The zone name needs to change from FXMenu to SelectedTrackFXMenu.
