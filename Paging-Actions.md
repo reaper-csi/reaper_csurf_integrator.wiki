@@ -1,7 +1,7 @@
-## GoPage
-Use "GoPage" to switch between Pages in CSI
+## GoPage and NextPage
+Use "GoPage" to jump between Pages in CSI. Use NextPage to cycle between Pages.
 
-The Pages are already setup in CSI's preferences, buttons on surface are assigned to switch between Pages. This is similar to GoZone, but can impact multiple surfaces in CSI.
+The Pages need to already be setup in CSI's preferences, and then buttons on surface can be assigned to switch between Pages. This is similar to GoZone, but can impact multiple surfaces in CSI.
 
 ````
 Zone "Buttons|"
