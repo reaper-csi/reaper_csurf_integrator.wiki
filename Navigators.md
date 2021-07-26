@@ -69,6 +69,7 @@ Zone "TrackSendSlot"
      BankRight          SendSlotBank "1"
 ZoneEnd
 ```
+See [Send Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Send-Zones) for more details.
 
 ## TrackReceiveSlotNavigator
 Navigate receive slots for each channel on your surface (e.g. slot 1 on Channel 1, slot 1 on Channel 2, slot 1 on channel 3). Use the appropriate slot bank action to see the next set of receive slots.  
@@ -83,6 +84,7 @@ Zone "TrackReceiveSlot"
      BankRight          RecieveSlotBank "1"
 ZoneEnd
 ```
+See [Receive Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Receive-Zones) for more information.
 
 ## TrackFXMenuSlotNavigator
 Navigate FX Menu slots for each channel on your surface (e.g. slot 1 on Channel 1, slot 1 on Channel 2, slot 1 on channel 3). Use the appropriate slot bank action to see the next set of FX Menu slots.  
@@ -98,6 +100,8 @@ Zone "TrackFXMenuSlot"
 ZoneEnd
 ```
 
+See [FX Menu Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/FXMenu-Zones) for more information.
+
 ## SelectedTrackSendNavigator
 Selected channel's sends  mapped across surface channels (e.g. slot 1 for selected track, slot 2 for selected track). Select a different track to see that track's sends.
 
@@ -109,6 +113,7 @@ Zone "SelectedTrackSend"
      Rotary|            TrackSendVolume
 ZoneEnd
 ```
+See [Send Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Send-Zones) for more details.
 
 ## SelectedTrackReceiveNavigator
 Selected channel's receives mapped across surface channels (e.g. slot 1 for selected track, slot 2 for selected track). Select a different track to see that track's receives.
@@ -121,6 +126,7 @@ Zone "SelectedTrackReceive"
      RotaryE|           TrackReceiveVolume
 ZoneEnd
 ```
+See [Receive Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Receive-Zones) for more information.
 
 ## SelectedTrackFXMenuNavigator
 Selected channel's FX Menu mapped across surface channels (e.g. slot 1 for selected track, slot 2 for selected track).
@@ -132,6 +138,8 @@ Zone "SelectedTrackFXMenu"
     RotaryPushA|                GoFXSlot
 ZoneEnd
 ```
+
+See [FX Menu Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/FXMenu-Zones) for more information.
 
 ## SelectedTrackSendSlotNavigator
 Navigate up/down Selected Track Send Slots. This is particularly useful for single fader surfaces where you've got one fader and one menu, but still want to be able to use that fader or rotary to control sends. Use the appropriate SendSlotBank action to navigate sends.
@@ -149,6 +157,7 @@ Zone "SelectedTrackSendSlot"
      BankRight                          SendSlotBank 1
 ZoneEnd
 ```
+See [Send Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Send-Zones) for more details.
 
 ## SelectedTrackReceiveSlotNavigator
 Navigate up/down Selected Track Receive Slots. This is particularly useful for single fader surfaces where you've got one fader and one menu, but still want to be able to use that fader or rotary to control receives. Use the appropriate ReceiveSlotBank action to navigate receives.
@@ -166,6 +175,7 @@ Zone "SelectedTrackReceiveSlot"
      BankRight                          ReceiveSlotBank 1
 ZoneEnd
 ```
+See [Receive Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Receive-Zones) for more information.
 
 ## FocusedFXNavigator
 Use this navigator for mapping FX when they gain focus in Reaper. See [MapFocusedFXToWidgets](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/MapFocusedFXToWidgets) for more details.
