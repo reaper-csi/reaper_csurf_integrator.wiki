@@ -34,7 +34,7 @@ Zone Home
      IncludedZones
           "Buttons"
           "SelectedTrack"
-     IncludedZoneFXMenu
+     IncludedZoneEnd
 ZoneEnd
 ```
 
