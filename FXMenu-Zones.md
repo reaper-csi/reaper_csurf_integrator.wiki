@@ -45,7 +45,7 @@ Zone Home
           "Buttons"
           "Channel"
           "SelectedTrackFXMenu"
-     IncludedZoneFXMenu
+     IncludedZoneEnd
 ZoneEnd
 ```
 
