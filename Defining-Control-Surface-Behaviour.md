@@ -8,11 +8,11 @@ In this example, the AlphaTrack.mst was where we defined what widgets were on th
 
 The next item to the right, in this case 'AlphaTrack' is the name of a Zones folder. Inside this folder, we should create whatever .zon files we want that relate to the widgets on this surface. We can also use subfolders, and subfolders of subfolders and so on, in order to organize our .zon files.
 
-CSI will read in all the .zon files it finds in this folder, including all subfolders, so don't store backups/unused here, they WILL get read in. 
+CSI will read in all the .zon files it finds in this folder, including all subfolders, so don't store backups/unused here, they WILL get pulled in. 
 
 Note: CSI expects ONE ZONE ONLY PER FILE. 
 
-Inside these .zon files, we can create as many [[Zones]] as we like, to map the widgets on this surface to the actions we want to trigger. As you'll see on [[that page|Zones]], we can also switch between currently active zones, compose zones out of other zones, etc. 
+Inside each .zon file we create a Zone to map the widgets on this surface to the actions we want to trigger. As you'll see on [[that page|Zones]], we can also switch between currently active zones, compose zones out of other zones, etc. 
 
 ## Types of Zones
 
