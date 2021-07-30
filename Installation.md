@@ -31,7 +31,7 @@ If you're already running a 1.x release of CSI or later **and currently have a w
 
 Unless instructed otherwise, updates usually involve no more than copying over the .dll or dylib to the appropriate UserPlugins folder. 
 
-## EuCon Installation
+## EuCon Installation (Depreciated in v1.1)
 **IMPORTANT NOTE:** CSI version 1.1 removed Eucon from CSI. A new Eucon project that can work side by side with CSI is underway. See the thread on the [new Eucon project](https://forum.cockos.com/showthread.php?t=255955) for additional details.
 
 The below instructions apply only to CSI version 1.0:
