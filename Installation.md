@@ -32,6 +32,10 @@ If you're already running a 1.x release of CSI or later **and currently have a w
 Unless instructed otherwise, updates usually involve no more than copying over the .dll or dylib to the appropriate UserPlugins folder. 
 
 ## EuCon Installation
+**IMPORTANT NOTE:** CSI version 1.1 removed Eucon from CSI. A new Eucon project that can work side by side with CSI is underway. See the thread on the [new Eucon project](https://forum.cockos.com/showthread.php?t=255955) for additional details.
+
+The below instructions apply only to CSI version 1.0:
+
 1. You can find the most recent version of CSI EuCon support here: https://stash.reaper.fm/v/37947/reaper_csurf_EuCon.zip -- for Catalina, Big Sur, etc., you will need a signed version: https://stash.reaper.fm/v/41218/reaper_csurf_eucon.dylib.zip
 2. With Reaper closed, install the reaper_csurf_eucon dylib/dll to the same location as the reaper_csurf_integrator.dylib/dll (e.g. UserPlugins\) 
 3. Start Reaper, and setup CSI as outlined above [this is a pre-condition for Eucon to work, so do the above first]
