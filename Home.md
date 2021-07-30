@@ -8,7 +8,6 @@ If you find something out of date, either comment to let us know, or even better
 
 * [[Installation]]
   * [[Updating CSI|Installation#Installing CSI Updates]]
-  * [[Eucon Installation|Installation#eucon-installation]]
   * [[CSI.INI]]
 * [[CSI Version 1.1 Changes|CSI-Version-1.1-Changes]]
   * [[Mandatory Changes if Upgrading from CSI v1.0|CSI-Version-1.1-Changes#mandatory-changes-if-upgrading-from-csi-v10]]
