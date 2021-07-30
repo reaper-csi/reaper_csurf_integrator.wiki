@@ -137,18 +137,6 @@
 * [[CycleTrackAutoMode|Automation-Actions#cycletrackautomode]]
 * [[TrackAutoModeDisplay|Automation-Actions#trackautomodedisplay]]
 
-### EuCon Specific
-* [[TrackVolumeDB|EuCon]]
-* [[TrackPanPercent|EuCon]]
-* [[TrackPanWidthPercent|EuCon]]
-* [[TrackPanLPercent|EuCon]]
-* [[TrackPanRPercent|EuCon]]
-* [[TrackSendVolumeDB|EuCon]]
-* [[TrackSendPanPercent|EuCon]]
-* [[TrackReceiveVolumeDB|EuCon]]
-* [[TrackReceivePanPercent|EuCon]]
-* [[EuConTimeDisplay|EuCon]]
-
 ### Other
 * [[NoAction]]
 * [[FixedTextDisplay]]
@@ -166,8 +154,6 @@
 * [[Hold|Modifiers#hold]]
 
 
-
-
 ## Reaper Actions
 ```    
 Button1 Reaper "40454"    
@@ -175,3 +161,16 @@ Button2 Reaper "_0e5b196e7f67994bab6de09c49f05926"
 Button3 Reaper "_SWSTL_SHOWALL"    
 ```
 Invokes the Reaper Action (custom or built in) specified by the ID in the argument
+
+### EuCon Specific (Depreciated with CSI version 1.1)
+* [[TrackVolumeDB|EuCon]]
+* [[TrackPanPercent|EuCon]]
+* [[TrackPanWidthPercent|EuCon]]
+* [[TrackPanLPercent|EuCon]]
+* [[TrackPanRPercent|EuCon]]
+* [[TrackSendVolumeDB|EuCon]]
+* [[TrackSendPanPercent|EuCon]]
+* [[TrackReceiveVolumeDB|EuCon]]
+* [[TrackReceivePanPercent|EuCon]]
+* [[EuConTimeDisplay|EuCon]]
+
