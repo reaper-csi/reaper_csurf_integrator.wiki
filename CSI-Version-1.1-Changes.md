@@ -3,6 +3,7 @@ CSI v1.1 was a very large update that introduced a whole lot of great new featur
 ## Changes in Version 1.1
 The changes in CSI 1.1 include:
 
+* Requires Reaper 6.16 or later (change is due to FocusedFX improvements)
 * [One zone per .zon file](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Zones#one-zone-per-file-csi-11-and-up)
 * [SendNavigator is now called SelectedTrackSendNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtracksendnavigator)
 * [FXMenuNavigator is now called SelectedTrackFXMenuNavigator](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Navigators#selectedtrackfxmenunavigator)
