@@ -1,3 +1,6 @@
+## Minimum Version
+CSI version 1.1 and greater requires Reaper version 6.16 or later. If running an older version of Reaper, CSI version 1.0 is still available on the Stash. Note: the information in the Wiki will be kept up to date with CSI 1.0.
+
 ## Download CSI
 You can find the most recent version of CSI here: https://stash.reaper.fm/v/42437/CSI%20v1_1.zip
 
