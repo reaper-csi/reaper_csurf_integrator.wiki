@@ -160,7 +160,7 @@ Button1 Reaper "40454"
 Button2 Reaper "_0e5b196e7f67994bab6de09c49f05926"    
 Button3 Reaper "_SWSTL_SHOWALL"    
 ```
-Invokes the Reaper Action (custom or built in) specified by the ID in the argument
+Invokes the Reaper Action (custom or built in) specified by the ID in the argument. The syntax is the word Reaper followed by the Command ID. How do you get the Command ID? Open the Reaper Action List, right-click on the action name, and select "Copy selected action command ID" which copies it to your clipboard. Paste the Command ID into the .zon file at the appropriate location.
 
 ### EuCon Specific (Depreciated with CSI version 1.1)
 * [[TrackVolumeDB|EuCon]]
