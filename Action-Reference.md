@@ -144,7 +144,7 @@
 * [[ClearAllSolo]]
 * [[NoFeedback]]
 
-## Modifiers
+### Modifiers
 * [[Shift|Modifiers#global-modifiers]]
 * [[Option|Modifiers#global-modifiers]]
 * [[Control|Modifiers#global-modifiers]]
