@@ -17,10 +17,11 @@ The changes in CSI 1.1 include:
 * [New CSI Action: NoFeedback](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/NoFeedback)
 *  [Added ability to broadcast and receive zone changes and mapping actions to and from different surfaces](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Broadcast-and-Receive-Actions)
 * [FX Zones can now support Sub Zones](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/FX-Sub-Zones)
+* [Added SelectedTrackBank action](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/SelectedTrackBank)
 * General performance improvements around loading times with large projects and large number of FX files
 * Under the hood changes to how widgets are assigned during zone changes to improve reliability
 * Improvements to FocusedFX handling after loss of focus
-* [Added SelectedTrackBank action](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/SelectedTrackBank)
+
 
 ## Mandatory Changes if Upgrading From CSI v1.0
 Looking at the list above, there are only a small number of mandatory changes that anyone upgrading from CSI v1.0 will need to make to their files to seamlessly upgrade to CSI 1.1. Just to specifically call those out they are:
