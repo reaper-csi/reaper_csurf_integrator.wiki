@@ -42,6 +42,7 @@
 * [[TrackSendPan|Send-Zones#send-actions]]
 * [[TrackSendMute|Send-Zones#send-actions]]
 * [[TrackSendPrePost|Send-Zones#send-actions]]
+* [[TrackSendStereoMonoToggle|Send-Zones#send-actions]]
 * [[TrackSendInvertPolarity|Send-Zones#send-actions]]
 * [[TrackSendNameDisplay|Send-Zones#send-actions]]
 * [[TrackSendVolumeDisplay|Send-Zones#send-actions]]
@@ -126,6 +127,8 @@
 * [[SetReceiveMapTrackReceivesSlotToWidgets|Broadcast-and-Receive-Actions]]
 * [[SetBroadcastMapTrackFXMenusSlotToWidgets|Broadcast-and-Receive-Actions]]
 * [[SetReceiveMapTrackFXMenusSlotToWidgets|Broadcast-and-Receive-Actions]]
+* [[SetBroadcastMapFocusedFXToWidgets|Broadcast-and-Receive-Actions]]
+* [[SetReceiveMapFocusedFXToWidgets|Broadcast-and-Receive-Actions]]
 
 ### VCA
 * [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
