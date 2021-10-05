@@ -8,9 +8,6 @@ We don't have to define them in our MST files, as they are not coming from a con
 
 The Virtual Widgets currently defined are:
 * OnTrackSelection - fires when a track is selected in Reaper. 
-* OnFXFocus - fires when a VST plugin window receives focus in Reaper.
 * OnPageEnter - fires after a new Page has been entered.
 * OnPageLeave - fires before the the old Page has been exited.
 * OnInitialization -- fires when CSI initializes -- not valid for EuCon -- if needed for EuCon, will add later
-* OnEuConFXAreaGainedFocus -- fires when the INSERTS is selected.
-* OnEuConFXAreaLostFocus -- fires when the INSERTS is deselected.
