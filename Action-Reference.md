@@ -82,8 +82,6 @@
 * [[FocusedFXParam]]
 * [[FocusedFXParamNameDisplay|FocusedFXParam#focusedfxparamnamedisplay-and-focusedfxparamvaluedisplay]]
 * [[FocusedFXParamValueDisplay|FocusedFXParam#focusedfxparamnamedisplay-and-focusedfxparamvaluedisplay]]
-* [[MapFocusedFXToWidgets]] 
-* [[UnmapFocusedFXFromWidgets]] 
 * [[MapSelectedTrackFXToWidgets]]
 * [[UnmapSelectedTrackFXFromMenu]] 
 * [[MapSelectedTrackFXToMenu]] 
@@ -127,8 +125,6 @@
 * [[SetReceiveMapTrackReceivesSlotToWidgets|Broadcast-and-Receive-Actions]]
 * [[SetBroadcastMapTrackFXMenusSlotToWidgets|Broadcast-and-Receive-Actions]]
 * [[SetReceiveMapTrackFXMenusSlotToWidgets|Broadcast-and-Receive-Actions]]
-* [[SetBroadcastMapFocusedFXToWidgets|Broadcast-and-Receive-Actions]]
-* [[SetReceiveMapFocusedFXToWidgets|Broadcast-and-Receive-Actions]]
 
 ### VCA
 * [[TrackToggleVCASpill|VCA's-and-VCA-Spill#togglevcamode]]
