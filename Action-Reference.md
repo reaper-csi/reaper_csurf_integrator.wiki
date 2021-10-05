@@ -166,15 +166,4 @@ As a best practice, you can label the command ID in your .zon using two forward 
 Button1 "_S&M_FXBYPLAST"     // Bypasses last touched FX on the selected track
 ```
 
-### EuCon Specific (Depreciated with CSI version 1.1)
-* [[TrackVolumeDB|EuCon]]
-* [[TrackPanPercent|EuCon]]
-* [[TrackPanWidthPercent|EuCon]]
-* [[TrackPanLPercent|EuCon]]
-* [[TrackPanRPercent|EuCon]]
-* [[TrackSendVolumeDB|EuCon]]
-* [[TrackSendPanPercent|EuCon]]
-* [[TrackReceiveVolumeDB|EuCon]]
-* [[TrackReceivePanPercent|EuCon]]
-* [[EuConTimeDisplay|EuCon]]
 
