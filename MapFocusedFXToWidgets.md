@@ -14,5 +14,5 @@ Zone "VST: ReaEQ (Cockos)" ReaEQ
 
 It currently says ``FocusedFXNavigator``. This is what we want, not ``SelectedTrackNavigator``.
 
-### Notes:
+Notes:
 * Like [[MapSelectedTrackFXToWidgets]], remember to give yourself a way back to your Home Zone. A widget somewhere mapped to GoZone Home will let you exit the FX Zone when you're done and get back to controlling the rest of Reaper. 
