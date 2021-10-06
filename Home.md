@@ -6,12 +6,12 @@ If you'd like to contribute to the docs, let us know on the Reaper forums.
  
 If you find something out of date, either comment to let us know, or even better, edit the page and fix it. Comments/Corrections/Additions are very welcome. 
 
+* [[Conceptual Overview]]
 * [[Installation]]
   * [[Updating CSI|Installation#Installing CSI Updates]]
   * [[CSI.INI]]
 * [[CSI Version 1.1 Changes|CSI-Version-1.1-Changes]]
   * [[Mandatory Changes if Upgrading from CSI v1.0|CSI-Version-1.1-Changes#mandatory-changes-if-upgrading-from-csi-v10]]
-* [[Conceptual Overview]]
 * [[Defining Control Surface Capabilities]]
   * [[Message Generators]]
   * [[Feedback Processors]]
