@@ -4,7 +4,7 @@ This Wiki serves as the official documentation project for the [CSI project for 
 
 This started out as a wiki project by Malcolm Groves, but several people are now helping to fill out the docs, including [Geoff, the developer of CSI](https://forum.cockos.com/member.php?u=12770) and also [Funkybot](https://forum.cockos.com/member.php?u=5889).If you'd like to contribute to the docs, let us know on the Reaper forums. 
  
-If you find something out of date, either comment to let us know, or even better, edit the page and fix it. Comments/Corrections/Additions are very welcome. 
+If you find something out of date, either comment to let us know, or even better, edit the page and fix it. Comments, corrections, additions are very welcome. 
 
 * [[Conceptual Overview]]
 * [[Installation]]
