@@ -1,6 +1,12 @@
-Within CSI's preferences, you can create one or more Pages, with each Page containing the configuration information for whatever Surfaces and Actions you want CSI to recognize. Only one Page can be active in Reaper at any time, but you can switch between Pages easily. So for example, you might have a Recording Page and a Mixing Page, with the physical elements on your Surfaces (eg. buttons, faders, etc) mapped to different actions in each. You can have surfaces included, left out, or even defined completely differently on each different Page. Example: maybe in one page, your Jogwheel acts as an encoder (e.g. to control master volume), and in another page it acts as a series of button presses to allow you to move the edit cursor forwards or backwards (e.g. the Jogwheel zone of the mcu_jogwheel.zon file). 
+In CSI, a Page is the highest level of the hierarchy - with each Page containing one or more surfaces, and each surface having an .mst file which defines how the hardware functions as well as a zone folder defining what that hardware will do in Reaper. CSI requires that at least one page exist (generally called "Home") so surfaces can be added to that page. 
 
-Switching pages is instantaneous and works similar to activating a zone. 
+But CSI allows you to create multiple Pages, with each Page containing the configuration information for whatever Surfaces and Actions you want CSI to recognize. Only one Page can be active in Reaper at any time, but you can switch between Pages easily and instantaneously similar to activating a zone. 
+
+Pages allow you to have....
+
+* Different surfaces enabled/disabled depending on what you're doing - i.e. different surfaces enabled on each Page
+* Different actions assigned to your surface depending on what your doing - i.e. different zone folders for one or more surfaces on each Page
+* Surface capabilities defined differently on each page - i.e. different .mst files for one or more on each Page
 
 To create a Page:
 
@@ -29,14 +35,27 @@ The Pages need to already be setup in CSI's preferences and then buttons on surf
 
 Use the CSI **GoPage** action to jump between Pages in CSI. Use **NextPage** to cycle between Pages.
 
-In the below example, the surface has a button called "All" which we're using to activate the Home page, and there's a second button called "Channel" which we're using to enter a page called Mix. The Cycle button would cycle between the pages
+In the below example, let's assume I have a Page called Home and another called Mix...
+
+On my Home page, I may want to utilize the "Channel" button on my surface to enter the Mix Page.
 ````
 Zone "Buttons|"
-	All             GoPage "Home" // Activates the Home page
         Channel         GoPage "Mix"  // Activates the Mix page
-        Cycle           NextPage      // Cycles through the Pages
 ZoneEnd
 ````
+
+But in order to get back to the Home page, I probably want to make sure I have the opposite happening when the Mix page is active so I can return to the Home page.
+````
+Zone "Buttons|"
+        Channel         GoPage "Home"  // Activates the Home page
+ZoneEnd
+````
+
+You could also use the NextPage action to just cycle through the Pages in your CSI setup. In a two page setup, this would essentially be a toggle, but if you had 3 or more pages, it will cycle through them.
+````
+Zone "Buttons|"
+        Channel         NextPage  // Cycles through the list of pages
+ZoneEnd
 
 ## PageNameDisplay
 This action can be assigned to a Display widget in order to show the name of the currently active Page.
