@@ -20,7 +20,7 @@ Pages allow you to have....
 
 As a best practice, your first page should be called "Home" (if anything just for consistency). Any pages you create beyond that can be named whatever you'd like.
 
-Now you can begin adding surfaces (Add MIDI or Add OSC buttons) and selecting which .mst/.osc and Zone folder each surface will use just like in a typical CSI setup. See [Installation](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Installation) for instructions on how to setup a surface.
+Now you can begin adding surfaces (Add MIDI or Add OSC buttons) and selecting which .mst/.osc and Zone folder each Page will utilize. See [Installation](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Installation) for instructions on how to setup a surface.
 
 ## **Page Settings**
 If you select a Page and click the **Edit **button, there are some options for...
