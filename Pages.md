@@ -1,4 +1,3 @@
-## Pages
 Within CSI's preferences, you can create one or more Pages, with each Page containing the configuration information for whatever Surfaces and Actions you want CSI to recognize. Only one Page can be active in Reaper at any time, but you can switch between Pages easily. So for example, you might have a Recording Page and a Mixing Page, with the physical elements on your Surfaces (eg. buttons, faders, etc) mapped to different actions in each. You can have surfaces included, left out, or even defined completely differently on each different Page. Example: maybe in one page, your Jogwheel acts as an encoder (e.g. to control master volume), and in another page it acts as a series of button presses to allow you to move the edit cursor forwards or backwards (e.g. the Jogwheel zone of the mcu_jogwheel.zon file). 
 
 Switching pages is instantaneous and works similar to activating a new zone. 
