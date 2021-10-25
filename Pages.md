@@ -37,3 +37,10 @@ Zone "Buttons|"
         Cycle           NextPage      // Cycles through the Pages
 ZoneEnd
 ````
+
+## PageNameDisplay
+This action can be assigned to a Display widget in order to show the name of the currently active Page.
+
+```
+MainDisplay     PageNameDisplay
+```
