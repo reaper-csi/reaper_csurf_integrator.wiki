@@ -8,7 +8,7 @@
 * [[Record|Transport Actions]]
 * [[CycleTimeline]]
 * [[TimeDisplay]]
-* [[CycleTimeDisplayModes]]
+* [[CycleTimeDisplayModes|TimeDisplay#cycletimedisplaymodes]]
 
 ### Tracks
 * [[TrackVolume]]
