@@ -106,7 +106,7 @@
 * [[GoPage|Pages#paging-actions]]
 * [[GoZone|Zones#changing-zones]]
 * [[GoSubZone|FX-Sub-Zones]]
-* [[PageNameDisplay]]
+* [[PageNameDisplay|Pages#pagenamedisplay]]
 * [[SetBroadcastGoZone|Broadcast-and-Receive-Actions]]
 * [[SetReceiveGoZone|Broadcast-and-Receive-Actions]]
 * [[SetBroadcastGoFXSlot|Broadcast-and-Receive-Actions]]
