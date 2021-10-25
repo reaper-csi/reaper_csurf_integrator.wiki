@@ -8,7 +8,7 @@ Pages allow you to have....
 * Different actions assigned to your surface depending on what your doing - i.e. different zone folders for one or more surfaces on each Page
 * Surface capabilities defined differently on each page - i.e. different .mst files for one or more on each Page
 
-To create a Page:
+## **To create a Page:**
 
 1. Open Reaper's Preferences -> Control/OSC/Web
 2. Select CSI
@@ -18,9 +18,10 @@ To create a Page:
 
 ![CSI Settings Add Page Image](https://i.imgur.com/GtvtjFF.png)
 
-CSI requires at least one page, and as a best practice, your first page should be called "Home" - any pages you create beyond that can be named whatever you'd like.
+As a best practice, your first page should be called "Home" (if anything just for consistency). Any pages you create beyond that can be named whatever you'd like.
 
-If you select a Page and click the Edit button, there are some options for...
+## **Page Settings**
+If you select a Page and click the **Edit **button, there are some options for...
 
 ![CSI Page Settings Image](https://i.imgur.com/sdKCT8V.png)
 
@@ -44,7 +45,7 @@ Zone "Buttons|"
 ZoneEnd
 ````
 
-But in order to get back to the Home page, I probably want to make sure I have the opposite happening when the Mix page is active so I can return to the Home page.
+But in order to get back to the Home page, I probably want to make sure I have the opposite happening when the Mix page is active.
 ````
 Zone "Buttons|"
         Channel         GoPage "Home"  // Activates the Home page
@@ -52,10 +53,11 @@ ZoneEnd
 ````
 
 You could also use the NextPage action to just cycle through the Pages in your CSI setup. In a two page setup, this would essentially be a toggle, but if you had 3 or more pages, it will cycle through them.
-````
+```
 Zone "Buttons|"
         Channel         NextPage  // Cycles through the list of pages
 ZoneEnd
+```
 
 ## PageNameDisplay
 This action can be assigned to a Display widget in order to show the name of the currently active Page.
