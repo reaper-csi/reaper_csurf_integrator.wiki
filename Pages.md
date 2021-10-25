@@ -7,19 +7,23 @@ To create a Page:
 
 1. Open Reaper's Preferences -> Control/OSC/Web
 2. Select CSI
-3. Click Edit to open the CSI Preferences
-4. On the left side of the CSI Preferences, you can add a Page by clicking the Add button
+3. Click Edit to open the CSI Settings
+4. On the left side of the CSI Settings, you can add a Page by clicking the Add button
 5. Highlight the name of the Page you want to edit from the left, and add or modify surfaces on the right-hand portion of the screen
+
+![CSI Settings Add Page Image](https://i.imgur.com/GtvtjFF.png)
 
 CSI requires at least one page, and as a best practice, your first page should be called "Home" - any pages you create beyond that can be named whatever you'd like.
 
 If you select a Page and click the Edit button, there are some options for...
 
-1. Track visibility on surface follows: select Mixer Control Panel to have the surface visibility follow Reaper's MCP or Track Control Panel to have it follow the TCP)
+![CSI Page Settings Image](https://i.imgur.com/sdKCT8V.png)
 
-2. Banks with other checked Pages: if checked, this will ensure your Pages will stay in 'sync'. So if you're banked to a particular place in the mixer and then change Pages, you stay in the same place.
+**Track visibility on surface follows**: select Mixer Control Panel to have the surface visibility follow Reaper's MCP or Track Control Panel to have it follow the TCP
 
-3. Reaper GUI follows surface: if checked, the on screen Mixer/Arrange window will bank with the surfaces. Can also be enabled/disabled with the ToggleScrollLink action.
+**Banks with other checked Pages**: if checked, this will ensure your Pages will stay in 'sync'. So if you're banked to a particular place in the mixer and then change Pages, you stay in the same place.
+
+**Reaper GUI follows surface**: if checked, the on screen Mixer/Arrange window will bank with the surfaces. Can also be enabled/disabled with the ToggleScrollLink action.
 
 ## Paging Actions
 Use "GoPage" to jump between Pages in CSI. Use NextPage to cycle between Pages.
