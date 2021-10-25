@@ -4,7 +4,7 @@ You can add comments to your .mst or .zon files to either leave notes for yourse
 If you want to comment out an entire line of code the first character of that row of text must be a slash /
 
 ```` 
-/Here's how I'd comment out a line of a text to add comments in an an .mst or .zon file.
+/ Here's how I'd comment out a line of a text to add comments in an an .mst or .zon file.
 ```` 
 
 Maybe you'd use this for instructions, or to help break out sections of an .mst file, or to tell CSI to ignore a particular row in a .zon file to comment that section of code out entirely.
