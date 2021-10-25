@@ -21,7 +21,7 @@ If you select a Page and click the Edit button, there are some options for...
 
 3. Reaper GUI follows surface: if checked, the on screen Mixer/Arrange window will bank with the surfaces. Can also be enabled/disabled with the ToggleScrollLink action.
 
-## GoPage and NextPage
+## Paging Actions
 Use "GoPage" to jump between Pages in CSI. Use NextPage to cycle between Pages.
 
 The Pages need to already be setup in CSI's preferences, and then buttons on surface can be assigned to switch between Pages. This is similar to GoZone, but can impact multiple surfaces in CSI.
