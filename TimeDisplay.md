@@ -1,5 +1,3 @@
-TimeDisplay
-
 ## TimeDisplay
 When paired with the appropriate display widget, the TimeDisplay action will display the time from Reaper, based on the time display mode.
 
