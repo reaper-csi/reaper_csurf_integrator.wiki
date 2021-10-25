@@ -6,7 +6,7 @@ Pages allow you to have....
 
 * Different surfaces enabled/disabled depending on what you're doing - i.e. different surfaces enabled on each Page
 * Different actions assigned to your surface depending on what your doing - i.e. different zone folders for one or more surfaces on each Page
-* Surface capabilities defined differently on each page - i.e. different .mst files for one or more on each Page
+* Surface capabilities defined differently on each page - i.e. different .mst and/or files for one or more on each Page
 
 ## **To create a Page:**
 
