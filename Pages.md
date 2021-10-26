@@ -27,7 +27,7 @@ If you select a Page and click the **Edit **button, there are some options for..
 
 ![CSI Page Settings Image](https://i.imgur.com/sdKCT8V.png)
 
-**Track visibility on surface follows**: select Mixer Control Panel to have the surface visibility follow Reaper's MCP or Track Control Panel to have it follow the TCP
+**Track visibility on surface follows**: select Mixer Control Panel to have the surface visibility follow Reaper's MCP or Track Control Panel to have it follow the TCP. Example: Reaper allows you to hide a track in Reaper's Mixer (MCP) but still keep it visible in the TCP. Would you want to see that track on your control surface? If no, because it's hidden in the mixer and therefore should be on the surface, set track visibility on the surface to follow the Mixer Control Panel. If you'd prefer, you can have surface visibility follow the TCP view. 
 
 **Banks with other checked Pages**: if checked, this will ensure your Pages will stay in 'sync'. So if you're banked to a particular place in the mixer and then change Pages, you stay in the same place.
 
