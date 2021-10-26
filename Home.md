@@ -17,6 +17,7 @@ If you find something out of date, either comment to let us know, or even better
   * [[Feedback Processors]]
   * [[Virtual Widgets]]
 * [[Defining Control Surface Behaviour]]
+  * [[Pages]]
   * [[Zones]]
   * [[Send Zones]]
   * [[Receive Zones|Receive-Zones]]
