@@ -7,12 +7,12 @@ Here is an example of buttons mapped to each of the 5 automation modes in Reaper
 
 ```` 
 Zone "Buttons"
-	Trim 				TrackAutoMode 0 	//Trim
-	Read 				TrackAutoMode 1 	//Read
-	Touch 				TrackAutoMode 2 	//Touch
-	Write 				TrackAutoMode 3 	//Write
-	Latch				TrackAutoMode 4 	//Latch
-        Drop                            TrackAutoMode 5 	//LatchPreview
+     Trim            TrackAutoMode 0      // Trim
+     Read            TrackAutoMode 1      // Read
+     Touch           TrackAutoMode 2      // Touch
+     Write           TrackAutoMode 3      // Write
+     Latch           TrackAutoMode 4      // Latch
+     Alt+Latch       TrackAutoMode 5 	  // LatchPreview
 ZoneEnd
 ```` 
 
@@ -21,17 +21,19 @@ GlobalAutoMode is used to set Reaper's Global Automation override mode. You may 
 
 ```
 Zone "Buttons"
-     Read     TrackAutoMode 1     // Read
-     Touch    TrackAutoMode 2     // Touch
-     Write    TrackAutoMode 3     // Write
-     Latch    TrackAutoMode 4     // Latch
-     Trim     TrackAutoMode 0     // Trim
+     Trim            TrackAutoMode 0      // Trim
+     Read            TrackAutoMode 1      // Read
+     Touch           TrackAutoMode 2      // Touch
+     Write           TrackAutoMode 3      // Write
+     Latch           TrackAutoMode 4      // Latch
+     Alt+Latch       TrackAutoMode 5 	  // Latch Preview
 
-     Shift+Trim     GlobalAutoMode 0     // Global Trim
-     Shift+Read     GlobalAutoMode 1     // Global Read
-     Shift+Touch    GlobalAutoMode 2     // Global Touch
-     Shift+Write    GlobalAutoMode 3     // Global Write
-     Shift+Latch    GlobalAutoMode 4     // Global Latch
+     Shift+Trim      GlobalAutoMode 0     // Global automation override off
+     Shift+Read      GlobalAutoMode 1     // Global Read
+     Shift+Touch     GlobalAutoMode 2     // Global Touch
+     Shift+Write     GlobalAutoMode 3     // Global Write
+     Shift+Latch     GlobalAutoMode 4     // Global Latch
+     Shift+Alt+Latch GlobalAutoMode 5     // Global Latch Preview
 ZoneEnd
 ```
 
