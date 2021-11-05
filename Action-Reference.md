@@ -34,8 +34,8 @@
 * [[TrackPanLeftDisplay]]
 * [[TrackPanRightDisplay]]
 * [[TrackOutputMeter]]
-* [[TrackOutputMeterAverageLR]]
-* [[TrackOutputMeterMaxPeakLR]]
+* [[TrackOutputMeterAverageLR|TrackOutputMeter#TrackOutputMeterAverageLR]]
+* [[TrackOutputMeterMaxPeakLR|TrackOutputMeter#TrackOutputMeterMaxPeakLR]]
 
 ### Track Sends
 * [[TrackSendVolume|Send-Zones#send-actions]]
