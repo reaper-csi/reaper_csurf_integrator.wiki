@@ -76,3 +76,12 @@ Shift+RotaryPush|     TrackPan [ 0.5 ]
 ```
 
 ...this tip could of course be expanded to any plugin parameter.
+
+## Resetting Track Volume
+Similar to the pan reset trick above, you can reset the Track Volume of a channel to unity gain by doing something like this:
+
+```
+Control+Select      TrackVolume 	 [ 0.716 ]
+```
+
+...in this case, I'm using a combination of the Control modifier plus the channel Select button to reset the track volume to unity gain (which is what the 0.716 represents).
