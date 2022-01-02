@@ -3,6 +3,8 @@ The CSI Project aims to let you integrate your hardware control surfaces into Re
 
 It supports MIDI, MCU and OSC. Eucon was supported in prior builds, but was removed as of CSI version 1.1. See this link for information on the [new Eucon project](https://forum.cockos.com/showthread.php?t=255955).
 
+PC and Intel Mac builds are supported, a recent version was also built for M1 Macs (Apple Silicon). Linux is not supported at this time. See the [Installation](https://github.com/GeoffAWaddington/reaper_csurf_integrator/wiki/Installation) page for links. 
+
 ## High-level Concepts
 
 ### Pages
