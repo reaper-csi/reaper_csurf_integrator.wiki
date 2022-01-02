@@ -36,7 +36,7 @@ At this time, there is no Linux build but the source code is available on this g
 ## Installing CSI Updates
 If you're already running a 1.x release of CSI or later **and currently have a working configuration**, do **NOT** overwrite your current CSI.ini with the one in the .zip folder when installing updates to CSI. By the same token, do not overwrite any .zon files or zone folders you may have customized as you would be replacing your customized files and going back to stock.
 
-Unless instructed otherwise, updates usually involve no more than copying over the .dll or dylib to the appropriate UserPlugins folder. 
+Unless instructed otherwise, updates usually involve no more than copying over the .dll or dylib to the appropriate UserPlugins folder with Reaper closed, then launching Reaper. 
 
 ## EuCon Installation (Depreciated in v1.1)
 **IMPORTANT NOTE:** CSI version 1.1 removed Eucon from CSI. A new Eucon project that can work side by side with CSI is underway. See the thread on the [new Eucon project](https://forum.cockos.com/showthread.php?t=255955) for additional details.
