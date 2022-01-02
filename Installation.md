@@ -2,7 +2,9 @@
 CSI version 1.1 and greater requires Reaper version 6.16 or later. If running an older version of Reaper, CSI version 1.0 is still available on the Stash. Note: the information in the Wiki will be kept up to date for the latest CSI version.
 
 ## Download CSI
-You can find the most recent version of CSI here: https://stash.reaper.fm/v/42437/CSI%20v1_1.zip
+You can find the most recent [PC and Intel Mac] version of CSI here: https://stash.reaper.fm/v/42437/CSI%20v1_1.zip
+
+An M1 compatible .dylib can be found here but please note, you will need to download the main PC/Mac files above to get the CSI folder with the surface and zone files to get started: https://stash.reaper.fm/v/43340/reaper_csurf_integratorM1.dylib.zip 
 
 ## CSI Installation
 1. Find the Reaper resource path by running the Reaper Action: Show REAPER resource path in finder (or Windows equivalent). This is important as the folder may be different between different installs, Portable installs, etc.
