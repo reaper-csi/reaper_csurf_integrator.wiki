@@ -745,16 +745,16 @@ private:
     
     vector<Zone*> fxZones_;
     
+    vector<Zone*> selectedTrackZones_;
+    
     vector<Zone*> selectedTrackFXMenuZones_;
     vector<Zone*> trackFXMenuZones_;
     
     vector<Zone*> selectedTrackReceivesZones_;
-    vector<Zone*> selectedTrackReceivesSlotZones_;
-    vector<Zone*> trackReceivesSlotZones_;
+    vector<Zone*> trackReceivesZones_;
     
     vector<Zone*> selectedTrackSendsZones_;
-    vector<Zone*> selectedTrackSendsSlotZones_;
-    vector<Zone*> trackSendsSlotZones_;
+    vector<Zone*> trackSendsZones_;
 
     vector<Zone*> homeZone_;
     
@@ -764,7 +764,6 @@ private:
     
     
     map<int, Navigator*> navigators_;
-    
 
     map<string, CSIZoneInfo> zoneFilePaths_;
     
@@ -841,43 +840,25 @@ private:
         for(string zoneType : zoneTypes)
         {
             if(zoneType == "FocusedFX")
-            {
                 MapFocusedFXToWidgets();
-            }
             else if(zoneType == "SelectedTrackFX")
-            {
-                MapSelectedTrackFXToWidgets(); 
-            }
+                MapSelectedTrackFXToWidgets();
+            
+            else if(zoneType == "SelectedTrack")
+                 Activate(activationType, selectedTrackZones_);
+            
             else if(zoneType == "SelectedTrackFXMenu")
-            {
-                 
-            }
-            else if(zoneType == "SelectedTrackFXMenuSlot")
-            {
-                 
-            }
+                Activate(activationType, selectedTrackFXMenuZones_);
             else if(zoneType == "TrackFXMenu")
-            {
-                 
-            }
-            else if(zoneType == "TrackFXMenusSlot")
-            {
-                 
-            }
-             
+                Activate(activationType, trackFXMenuZones_);
             else if(zoneType == "SelectedTrackReceives")
                 Activate(activationType, selectedTrackReceivesZones_);
-            else if(zoneType == "SelectedTrackReceivesSlot")
-                Activate(activationType, selectedTrackReceivesSlotZones_);
-            else if(zoneType == "TrackReceivesSlot")
-                Activate(activationType, trackReceivesSlotZones_);
-             
+            else if(zoneType == "TrackReceives")
+                Activate(activationType, trackReceivesZones_);
             else if(zoneType == "SelectedTrackSends")
                 Activate(activationType, selectedTrackSendsZones_);
-            else if(zoneType == "SelectedTrackSendsSlot")
-                Activate(activationType, selectedTrackSendsSlotZones_);
-            else if(zoneType == "TrackSendsSlot")
-                Activate(activationType, trackSendsSlotZones_);
+            else if(zoneType == "TrackSends")
+                Activate(activationType, trackSendsZones_);
          }
      }
         
@@ -960,7 +941,7 @@ public:
         if(name == basedOnZone)
         {
             vector<Zone*> *zones =  new vector<Zone*>();
-            
+
             fixedZones_.push_back(*zones);
             return fixedZones_.back();
         }
