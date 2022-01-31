@@ -715,6 +715,14 @@ struct CSIZoneInfo
     string navigator = "NotFocusedFXNavigator";
 };
 
+struct CSIZoneAssociation
+{
+    string name = "";
+    string basedOnZone = "";
+
+    CSIZoneAssociation ( string aName, string aBasedOnZone ): name(aName), basedOnZone(aBasedOnZone) {}
+};
+
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 class ZoneManager
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -729,11 +737,7 @@ private:
     int const numChannels_ = 0;
     int const numSends_ = 0;
     int const numFXSlots_ = 0;
-      
-    vector<string> associatedZoneNames_;
-    
-    
-    
+       
     map<Widget*, bool> usedWidgets_;
 
     vector<Zone*> focusedFXZones_;
@@ -755,11 +759,14 @@ private:
     vector<Zone*> homeZone_;
     
     vector<vector<Zone*>> fixedZones_;
+       
+    map<string, map<string, vector<Zone*>*>*> associatedZones_;
+    
     
     map<int, Navigator*> navigators_;
 
     map<string, CSIZoneInfo> zoneFilePaths_;
-       
+    
     void DeactivateZones(vector<Zone*> &zones)
     {
         for(auto zone : zones)
@@ -838,18 +845,16 @@ private:
                 MapSelectedTrackFXToWidgets();
             
             else if(zoneType == "SelectedTrack")
-                Activate(activationType, selectedTrackZones_);
+                 Activate(activationType, selectedTrackZones_);
             
             else if(zoneType == "SelectedTrackFXMenu")
                 Activate(activationType, selectedTrackFXMenuZones_);
             else if(zoneType == "TrackFXMenu")
                 Activate(activationType, trackFXMenuZones_);
-            
             else if(zoneType == "SelectedTrackReceives")
                 Activate(activationType, selectedTrackReceivesZones_);
             else if(zoneType == "TrackReceives")
                 Activate(activationType, trackReceivesZones_);
-            
             else if(zoneType == "SelectedTrackSends")
                 Activate(activationType, selectedTrackSendsZones_);
             else if(zoneType == "TrackSends")
@@ -881,13 +886,31 @@ private:
 public:
     ZoneManager(ControlSurface* surface, string zoneFolder, int numChannels, int numSends, int numFX, int channelOffset);
     
+    virtual ~ZoneManager()
+    {
+        for(auto [key, value] : associatedZones_)
+        {
+            for(auto [subKey, subValue] : *value)
+            {
+                for(Zone* zone : *subValue)
+                    delete zone;
+                
+                subValue->clear();
+                
+                delete subValue;
+            }
+            
+            delete value;
+        }
+    }
+    
     void ForceClearAllWidgets() { } // GAW clear all widgets in context
     
     void Initialize();
    
     void RequestUpdate();
     
-    void PreProcessZones();
+    void InitZones();
     
     Navigator* GetMasterTrackNavigator();
     Navigator* GetSelectedTrackNavigator();
@@ -913,12 +936,27 @@ public:
     map<string, CSIZoneInfo> &GetZoneFilePaths() { return zoneFilePaths_; }
     ControlSurface* GetSurface() { return surface_; }
     
-    
-    void AddAssociatedZoneName(string name)
+    vector<Zone*> &GetAssociatedZones(string name, string basedOnZone)
     {
-        associatedZoneNames_.push_back(name);
+        if(name == basedOnZone)
+        {
+            vector<Zone*> *zones =  new vector<Zone*>();
+
+            fixedZones_.push_back(*zones);
+            return fixedZones_.back();
+        }
+        else
+        {
+            if(associatedZones_.count(basedOnZone) == 0)
+                associatedZones_[basedOnZone] = new map<string, vector<Zone*>*>();
+            
+            if(associatedZones_[basedOnZone]->count(name) == 0)
+                associatedZones_[basedOnZone]->at(name) = new vector<Zone*>();
+            
+            return *associatedZones_[basedOnZone]->at(name);
+        }
     }
-    
+
     void AddWidget(Widget* widget)
     {
         usedWidgets_[widget] = false;
