@@ -315,7 +315,6 @@ static void ProcessZoneFile(string zoneNameToProcess, string basedOnZone, ZoneMa
     
     string filePath = zoneManager->GetZoneFilePaths()[zoneNameToProcess].filePath;
        
-    vector<CSIZoneAssociation> associatedZones;
     bool isInIncludedZonesSection = false;
     vector<string> includedZones;
     bool isInAssociatedZonesSection = false;
@@ -437,9 +436,6 @@ static void ProcessZoneFile(string zoneNameToProcess, string basedOnZone, ZoneMa
                         
                         for(auto includedZoneName : includedZones)
                             ProcessZoneFile(includedZoneName, includedZoneName, zoneManager, zone->GetIncludedZones());
-                        
-                        for(auto associate : associatedZones)
-                            ProcessZoneFile(associate.name, associate.basedOnZone, zoneManager, zoneManager->GetAssociatedZones(associate.name, associate.basedOnZone));
 
                         for(auto [widgetName, modifierActions] : widgetActions)
                         {
@@ -503,10 +499,6 @@ static void ProcessZoneFile(string zoneNameToProcess, string basedOnZone, ZoneMa
                 else if(isInIncludedZonesSection)
                 {
                     includedZones.push_back(tokens[0]);
-                    
-                    if(tokens.size() > 1)
-                        for(int i = 1; i < tokens.size(); i++)
-                            associatedZones.push_back(CSIZoneAssociation (tokens[0],  tokens[i]));
                 }
                  
                 else if(tokens[0] == "AssociatedZones")
@@ -517,8 +509,7 @@ static void ProcessZoneFile(string zoneNameToProcess, string basedOnZone, ZoneMa
                 
                 else if(isInAssociatedZonesSection)
                 {
-                    for(int i = 0; i < tokens.size(); i++)
-                        associatedZones.push_back(CSIZoneAssociation (tokens[0],  tokens[i]));
+                    zoneManager->AddAssociatedZoneName(tokens[0]);
                 }
                  
                 else if(tokens.size() > 1)
@@ -2078,10 +2069,9 @@ ZoneManager::ZoneManager(ControlSurface* surface, string zoneFolder, int numChan
         navigators_[i] = surface->GetPage()->GetNavigatorForChannel(i + channelOffset);
 }
 
-
 void ZoneManager::Initialize()
 {
-    InitZones();
+    PreProcessZones();
       
     ProcessZoneFile("Home", "Home", this, homeZone_);
     
@@ -2091,6 +2081,61 @@ void ZoneManager::Initialize()
         return;
     }
 
+    for(auto zoneName : associatedZoneNames_)
+    {
+        if(zoneName == "SelectedTrack")
+        {
+            ProcessZoneFile(zoneName, zoneName, this, selectedTrackZones_);
+            if(selectedTrackZones_.size() > 0)
+                fixedZones_.push_back(selectedTrackZones_);
+        }
+        
+        
+        else if(zoneName == "SelectedTrackFXMenu")
+        {
+            ProcessZoneFile(zoneName, zoneName, this, selectedTrackFXMenuZones_);
+            if(selectedTrackFXMenuZones_.size() > 0)
+                fixedZones_.push_back(selectedTrackFXMenuZones_);
+        }
+        
+        else if(zoneName == "TrackFXMenu")
+        {
+            ProcessZoneFile(zoneName, zoneName, this, trackFXMenuZones_);
+            if(trackFXMenuZones_.size() > 0)
+                fixedZones_.push_back(trackFXMenuZones_);
+        }
+        
+        
+        else if(zoneName == "SelectedTrackReceives")
+        {
+            ProcessZoneFile(zoneName, zoneName, this, selectedTrackReceivesZones_);
+            if(selectedTrackReceivesZones_.size() > 0)
+                fixedZones_.push_back(selectedTrackReceivesZones_);
+        }
+        
+        else if(zoneName == "TrackReceives")
+        {
+            ProcessZoneFile(zoneName, zoneName, this, trackReceivesZones_);
+            if(trackReceivesZones_.size() > 0)
+                fixedZones_.push_back(trackReceivesZones_);
+        }
+        
+        
+        else if(zoneName == "SelectedTrackSends")
+        {
+            ProcessZoneFile(zoneName, zoneName, this, selectedTrackSendsZones_);
+            if(selectedTrackSendsZones_.size() > 0)
+                fixedZones_.push_back(selectedTrackSendsZones_);
+        }
+        
+        else if(zoneName == "TrackSends")
+        {
+            ProcessZoneFile(zoneName, zoneName, this, trackSendsZones_);
+            if(trackSendsZones_.size() > 0)
+                fixedZones_.push_back(trackSendsZones_);
+        }
+    }
+    
     fixedZones_.push_back(homeZone_);
     
     GoHome();
@@ -2344,7 +2389,7 @@ void ZoneManager::MapSelectedTrackFXSlotToWidgets(vector<Zone*> &zones, int fxSl
 
 
 
-void ZoneManager::InitZones()
+void ZoneManager::PreProcessZones()
 {
     try
     {
