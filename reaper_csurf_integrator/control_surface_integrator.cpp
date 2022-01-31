@@ -2091,6 +2091,7 @@ void ZoneManager::Initialize()
         }
         
         
+        
         else if(zoneName == "SelectedTrackFXMenu")
         {
             ProcessZoneFile(zoneName, zoneName, this, selectedTrackFXMenuZones_);
@@ -2106,6 +2107,7 @@ void ZoneManager::Initialize()
         }
         
         
+        
         else if(zoneName == "SelectedTrackReceives")
         {
             ProcessZoneFile(zoneName, zoneName, this, selectedTrackReceivesZones_);
@@ -2119,6 +2121,7 @@ void ZoneManager::Initialize()
             if(trackReceivesZones_.size() > 0)
                 fixedZones_.push_back(trackReceivesZones_);
         }
+        
         
         
         else if(zoneName == "SelectedTrackSends")
