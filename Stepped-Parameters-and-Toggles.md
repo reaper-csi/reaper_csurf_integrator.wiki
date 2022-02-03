@@ -38,3 +38,38 @@ Button1  FXParam 3 [ 0.0 0.34 0.67 1.0 ]      // Step up a list: this WILL loop
 Button2  FXParam 3 [ 1.0 0.67 0.34 0.0 ]      // Step down: this will NOT loop
 ZoneEnd
 ```
+
+## Stepped Parameter Reference Table
+Most developers will evenly distribute and normalize the number of parameter steps in their plugins. This won't always be true, but I'd say it's the case for around 98% of stepped parameters. As a result, you can try to reference the below list of parameter step sizes. Remember: only copy the stuff in the brackets, not the number that precedes them.
+
+```
+# of Steps: [ values ]
+2:  [ 0.0 1.0 ]
+3:  [ 0.0 0.50 1.0 ]
+4:  [ 0.0 0.34 0.67 1.0 ]
+5:  [ 0.0 0.25 0.50 0.75 1.0 ]
+6:  [ 0.0 0.20 0.40 0.60 0.80 1.0 ]
+7:  [ 0.0 0.17 0.33 0.50 0.67 0.83 1.0 ]
+8:  [ 0.0 0.14 0.29 0.43 0.57 0.71 0.86 1.0 ]
+9:  [ 0.0 0.12 0.25 0.37 0.50 0.62 0.75 0.87 1.0 ]
+10: [ 0.0 0.11 0.22 0.33 0.44 0.55 0.66 0.77 0.88 1.0 ]
+11: [ 0.0 0.10 0.20 0.30 0.40 0.50 0.60 0.70 0.80 0.90 1.0 ]
+12: [ 0.0 0.09 0.18 0.27 0.36 0.45 0.55 0.64 0.73 0.82 0.91 1.0 ]
+13: [ 0.0 0.05 0.13 0.21 0.30 0.38 0.46 0.55 0.63 0.71 0.80 0.88 1.0 ]
+14: [ 0.0 0.80 0.15 0.23 0.31 0.38 0.46 0.54 0.62 0.69 0.77 0.85 0.92 1.0 ]
+15: [ 0.0 0.07 0.14 0.21 0.29 0.36 0.43 0.50 0.57 0.64 0.71 0.79 0.86 0.93 1.0 ]
+16: [ 0.0 0.06 0.13 0.19 0.25 0.31 0.38 0.44 0.50 0.56 0.63 0.69 0.75 0.81 0.88 0.94 1.0 ]
+17: [ 0.0 0.06 0.12 0.18 0.24 0.29 0.35 0.41 0.47 0.53 0.59 0.65 0.71 0.76 0.82 0.88 0.94 1.0 ]
+19: [ 0.0 0.06 0.11 0.17 0.22 0.28 0.33 0.39 0.44 0.50 0.56 0.61 0.67 0.72 0.78 0.83 0.89 0.94 1.0 ]
+20: [ 0.0 0.05 0.11 0.16 0.21 0.26 0.32 0.37 0.42 0.47 0.53 0.58 0.63 0.68 0.74 0.79 0.84 0.89 0.95 1.0 ]
+21: [ 0.0 0.05 0.10 0.15 0.20 0.25 0.30 0.35 0.40 0.45 0.50 0.55 0.60 0.65 0.70 0.75 0.80 0.85 0.90 0.95 1.0 ]
+22: [ 0.0 0.05 0.10 0.14 0.19 0.24 0.29 0.33 0.38 0.43 0.48 0.52 0.57 0.62 0.67 0.71 0.76 0.81 0.86 0.90 0.95 1.0 ]
+23: [ 0.0 0.05 0.09 0.14 0.18 0.23 0.27 0.32 0.36 0.41 0.45 0.50 0.55 0.59 0.64 0.68 0.73 0.77 0.82 0.86 0.91 0.95 1.0 ]
+24: [ 0.0 0.04 0.09 0.13 0.17 0.22 0.26 0.30 0.35 0.39 0.43 0.48 0.52 0.57 0.61 0.65 0.70 0.74 0.78 0.83 0.87 0.91 0.96	1.0 ]
+25: [ 0.0 0.04 0.08 0.13 0.17 0.21 0.25 0.29 0.33 0.38 0.42 0.46 0.50 0.54 0.58 0.63 0.67 0.71 0.75 0.79 0.83 0.88 0.92 0.96 1.0 ]
+```
+
+**Important tip from Mixmonkey:**
+> If this doesn't work out and the control 'gets stuck' at a particular step [this is usually a rounding difference], try increasing the next step's value by a small amount, say 0.01 or 0.02.
+
+> Occasionally you come across plugins where the values are completely skewed and in those cases you'll have to do your best to work out what the steps actually are. I use BlueCat Patchwork, as it lets you assign a parameter to a control and then change the value in 1% increments, so you can see where the parameter changes.
